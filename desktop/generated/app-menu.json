@@ -1,0 +1,16 @@
+{
+  "about": {
+    "label": "About Loop"
+  },
+  "check-updates": {
+    "label": "Check for Updates…"
+  },
+  "settings": {
+    "label": "Settings…",
+    "accelerator": "CmdOrCtrl+,"
+  },
+  "quit": {
+    "label": "Quit Loop",
+    "accelerator": "CmdOrCtrl+Q"
+  }
+}
