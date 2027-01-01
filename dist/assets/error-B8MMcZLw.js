@@ -1,0 +1,1 @@
+var e=class extends Error{props;constructor(e,t){super(e),this.props=t,this.name=`ComponentRenderError`}};export{e as t};

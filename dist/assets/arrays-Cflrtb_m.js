@@ -1,0 +1,1 @@
+function e(e,t){for(let n of t)e.push(n)}function t(t,n,r){let i=t.splice(n);e(t,r),e(t,i)}function n(e){let t=-1/0;for(let n of e){if(Number.isNaN(n))return NaN;n>t&&(t=n)}return t}function r(e){let t=1/0;for(let n of e){if(Number.isNaN(n))return NaN;n<t&&(t=n)}return t}export{r as i,t as n,n as r,e as t};

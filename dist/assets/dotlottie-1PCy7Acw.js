@@ -1,0 +1,1 @@
+import{n as e}from"./dotlottie-B-f-Oqvw.js";export{e as dotLottieArchive};

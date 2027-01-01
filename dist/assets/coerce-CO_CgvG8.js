@@ -1,0 +1,1 @@
+import{a as e,z as t}from"./schemas-NHaiRdl9.js";function n(n){return t(e,n)}export{n as t};

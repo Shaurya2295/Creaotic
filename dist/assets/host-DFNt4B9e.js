@@ -1,0 +1,1 @@
+import{a as e,t}from"./host-CIeZ1BkS.js";export{t as componentHostName,e as projectHostName};

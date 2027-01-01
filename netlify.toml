@@ -1,0 +1,8 @@
+[build]
+  publish = "dist"
+  command = "echo 'Using prebuilt dist/'"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

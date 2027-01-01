@@ -1,0 +1,1 @@
+import{gn as e}from"./fields-Y2yzzmDt.js";import{w as t}from"./strokes-CKlkW5SK.js";function n(n,r,i){let a=n.getNode(r);if(!a)return{};let o=e(i,(e,t)=>a[t]===e);return t(o)||n.updateNode(r,o),o}export{n as t};

@@ -1,0 +1,1 @@
+function e(e){return e.visible&&e.opacity>0}function t(t){return e(t)?t.gradientStops?t.gradientStops.some(e=>e.color.a>0):t.type!==`SOLID`||t.color.a>0:!1}function n(e){return e.type===`CUSTOM`}function r(e){return e.visible&&!n(e)}export{t as i,n,e as r,r as t};

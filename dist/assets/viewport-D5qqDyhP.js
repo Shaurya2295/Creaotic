@@ -1,0 +1,1 @@
+import{fn as e,n as t,un as n}from"./fields-Y2yzzmDt.js";function r(e){return n(e.pluginData,t.webPage)??null}function i(n,r){return e(n.pluginData,t.webPage,r??void 0)}var a={width:1440,height:900};export{r as n,i as r,a as t};

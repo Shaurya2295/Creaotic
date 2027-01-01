@@ -1,0 +1,1 @@
+import{Gt as e,Kt as t,qt as n}from"./copy-CKDkJC1x.js";import{T as r}from"./fields-Y2yzzmDt.js";function i(){return{duration:.3,easing:r(`OUT_CUBIC`)}}function a(e,t,r){return t.transition&&n(e,t.transition,r)}function o(e){return e.transition?t(e.transition):[]}function s(t,n){return t.transition?{...t,transition:e(t.transition,n)}:t}export{o as i,s as n,a as r,i as t};
