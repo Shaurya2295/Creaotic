@@ -35,8 +35,8 @@ export function openPencilPwaPlugin({ disable = false }: { disable?: boolean } =
       globIgnores: ['assets/shiki/**']
     },
     manifest: {
-      name: 'Loop',
-      short_name: 'Loop',
+      name: 'Creaotic',
+      short_name: 'Creaotic',
       description: 'Open-source design editor',
       display: 'standalone',
       orientation: 'any',

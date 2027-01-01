@@ -89,7 +89,7 @@
   "libraryFileIsAnother": "해당 파일은 다른 라이브러리를 게시합니다: {name}",
   "libraryFileNameTaken": "이 브라우저는 이 라이브러리에 이미 다른 {name}을(를) 사용하고 있습니다. 둘 중 하나의 이름을 바꾸고 다시 시도하세요.",
   "communityLibraries": "커뮤니티",
-  "communityLibrariesDescription": "Loop Cloud 갤러리에서 게시하여 모든 문서에서 사용할 수 있습니다. 갤러리에 새 버전이 게시되면 업데이트로 표시됩니다.",
+  "communityLibrariesDescription": "Creaotic Cloud 갤러리에서 게시하여 모든 문서에서 사용할 수 있습니다. 갤러리에 새 버전이 게시되면 업데이트로 표시됩니다.",
   "preferLibrary": "이 라이브러리 우선 사용",
   "viewLibraryInCommunity": "커뮤니티에서 라이브러리 보기",
   "libraryPublishedNotSaved": "라이브러리가 게시되었지만 파일을 저장하지 못했습니다. 버전을 파일에 유지하려면 저장하세요.",

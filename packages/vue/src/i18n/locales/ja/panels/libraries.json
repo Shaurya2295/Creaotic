@@ -89,7 +89,7 @@
   "libraryFileIsAnother": "そのファイルは別のライブラリを公開しています: {name}",
   "libraryFileNameTaken": "このブラウザはこのライブラリに別の {name} をすでに使用しています。どちらかの名前を変更してもう一度お試しください。",
   "communityLibraries": "コミュニティ",
-  "communityLibrariesDescription": "Loop Cloud のギャラリーが公開し、どのドキュメントでも使えます。ギャラリーが公開した新しいバージョンは更新として表示されます。",
+  "communityLibrariesDescription": "Creaotic Cloud のギャラリーが公開し、どのドキュメントでも使えます。ギャラリーが公開した新しいバージョンは更新として表示されます。",
   "preferLibrary": "このライブラリを優先",
   "viewLibraryInCommunity": "コミュニティでライブラリを表示",
   "libraryPublishedNotSaved": "ライブラリは公開されましたが、ファイルを保存できませんでした。バージョンをファイルに残すには保存してください。",

@@ -19,7 +19,7 @@
   "drawsAsSaved": "kaydedildiği gibi görünüyor; düzenlemeler {family} yazı tipine geçer",
   "drawsAsSavedNoSubstitute": "kaydedildiği gibi görünüyor; düzenlemelerde yedek yok",
   "unsupportedFormatShort": "desteklenmeyen biçim",
-  "unsupportedFormat": "Yüklü, ancak Loop’ın henüz görüntüleyemediği bir biçimde",
+  "unsupportedFormat": "Yüklü, ancak Creaotic’ın henüz görüntüleyemediği bir biçimde",
   "affectedLayer": "1 etkilenen katman",
   "affectedLayerCount": {
     "one": "{count} etkilenen katman",

@@ -36,7 +36,7 @@ const BROWSER_LABELS = {
 
 export function requirementsSentence(): string {
   const { chrome, edge, firefox, safari } = BROWSER_BASELINE
-  return `Loop needs Chrome ${chrome}, Edge ${edge}, Firefox ${firefox}, or Safari ${safari} or later.`
+  return `Creaotic needs Chrome ${chrome}, Edge ${edge}, Firefox ${firefox}, or Safari ${safari} or later.`
 }
 
 function majorVersion(version: string | undefined): number | undefined {
@@ -135,42 +135,42 @@ function desktopAdvice(env: SupportEnvironment): Advice {
       const running = env.osVersion ? `This Mac is running macOS ${env.osVersion}. ` : ''
       if (major !== undefined && major < MINIMUM_MACOS_VERSION) {
         return {
-          heading: `Loop needs macOS ${MINIMUM_MACOS_VERSION} or later`,
+          heading: `Creaotic needs macOS ${MINIMUM_MACOS_VERSION} or later`,
           paragraphs: [
-            `${running}Loop renders with the WebKit engine that ships with macOS, and this version is too old to run it. Upgrade to macOS ${MINIMUM_MACOS_VERSION} or later to use Loop.`
+            `${running}Creaotic renders with the WebKit engine that ships with macOS, and this version is too old to run it. Upgrade to macOS ${MINIMUM_MACOS_VERSION} or later to use Creaotic.`
           ]
         }
       }
       return {
-        heading: 'Update macOS to run Loop',
+        heading: 'Update macOS to run Creaotic',
         paragraphs: [
-          `${running}Loop renders with the WebKit engine that ships with macOS, and this Mac's copy is older than Safari ${BROWSER_BASELINE.safari}.`,
-          'Open System Settings → General → Software Update, install the available macOS and Safari updates, then reopen Loop.'
+          `${running}Creaotic renders with the WebKit engine that ships with macOS, and this Mac's copy is older than Safari ${BROWSER_BASELINE.safari}.`,
+          'Open System Settings → General → Software Update, install the available macOS and Safari updates, then reopen Creaotic.'
         ]
       }
     }
     case 'linux':
       return {
-        heading: 'Update WebKitGTK to run Loop',
+        heading: 'Update WebKitGTK to run Creaotic',
         paragraphs: [
-          `Loop renders with WebKitGTK${env.webviewVersion ? ` ${env.webviewVersion}` : ''}, which is too old.`,
-          `Update the webkit2gtk-4.1 package to ${MINIMUM_WEBKITGTK_VERSION} or later with your distribution's package manager, then reopen Loop.`
+          `Creaotic renders with WebKitGTK${env.webviewVersion ? ` ${env.webviewVersion}` : ''}, which is too old.`,
+          `Update the webkit2gtk-4.1 package to ${MINIMUM_WEBKITGTK_VERSION} or later with your distribution's package manager, then reopen Creaotic.`
         ]
       }
     case 'windows':
       return {
-        heading: 'Update WebView2 to run Loop',
+        heading: 'Update WebView2 to run Creaotic',
         paragraphs: [
-          `Loop renders with the Microsoft Edge WebView2 Runtime${env.webviewVersion ? ` ${env.webviewVersion}` : ''}, which is too old.`,
-          'Install the latest Evergreen runtime from Microsoft, then reopen Loop.'
+          `Creaotic renders with the Microsoft Edge WebView2 Runtime${env.webviewVersion ? ` ${env.webviewVersion}` : ''}, which is too old.`,
+          'Install the latest Evergreen runtime from Microsoft, then reopen Creaotic.'
         ],
         extraLinks: [{ label: 'Download WebView2', url: WEBVIEW2_DOWNLOAD_URL }]
       }
     default:
       return {
-        heading: 'Loop needs a newer WebView',
+        heading: 'Creaotic needs a newer WebView',
         paragraphs: [
-          'The system WebView engine is too old to run Loop. Install your operating system updates, then reopen Loop.'
+          'The system WebView engine is too old to run Creaotic. Install your operating system updates, then reopen Creaotic.'
         ]
       }
   }
@@ -187,7 +187,7 @@ function browserUpdateSteps(env: SupportEnvironment): string {
     case 'firefox':
       return 'Open the Firefox menu → Help → About Firefox to install the update.'
     case 'safari':
-      return 'Update it through System Settings → General → Software Update, or open Loop in a current Chrome, Edge, or Firefox.'
+      return 'Update it through System Settings → General → Software Update, or open Creaotic in a current Chrome, Edge, or Firefox.'
     default:
       return requirementsSentence()
   }
@@ -196,16 +196,16 @@ function browserUpdateSteps(env: SupportEnvironment): string {
 function browserAdvice(env: SupportEnvironment): Advice {
   if (env.os === 'ios') {
     return {
-      heading: 'Update iOS to run Loop',
+      heading: 'Update iOS to run Creaotic',
       paragraphs: [
-        `Loop needs iOS ${BROWSER_BASELINE.ios} or later. Every browser on iPhone and iPad uses the system WebKit engine, so update in Settings → General → Software Update.`
+        `Creaotic needs iOS ${BROWSER_BASELINE.ios} or later. Every browser on iPhone and iPad uses the system WebKit engine, so update in Settings → General → Software Update.`
       ]
     }
   }
   const baseline = baselineBrowserFor(env)
   if (baseline === undefined) {
     return {
-      heading: "Loop can't run in this browser",
+      heading: "Creaotic can't run in this browser",
       paragraphs: [requirementsSentence()]
     }
   }
@@ -217,10 +217,10 @@ function browserAdvice(env: SupportEnvironment): Advice {
       : `${label} ${versionLabel(env.browserVersion)} detected. `
   const needs =
     env.browser === 'opera'
-      ? `Loop needs Opera built on Chrome ${minimum} or later.`
-      : `Loop needs ${label} ${minimum} or later.`
+      ? `Creaotic needs Opera built on Chrome ${minimum} or later.`
+      : `Creaotic needs ${label} ${minimum} or later.`
   return {
-    heading: `Update ${label} to run Loop`,
+    heading: `Update ${label} to run Creaotic`,
     paragraphs: [`${detected}${needs}`, browserUpdateSteps(env)]
   }
 }
@@ -247,7 +247,7 @@ export function unsupportedNotice(
     return {
       heading: 'A required browser feature is unavailable',
       paragraphs: [
-        `Your browser reports ${BROWSER_LABELS[env.browser]} ${versionLabel(env.browserVersion ?? 0)}, which should run Loop, but it is missing ${missing.join(', ')}.`,
+        `Your browser reports ${BROWSER_LABELS[env.browser]} ${versionLabel(env.browserVersion ?? 0)}, which should run Creaotic, but it is missing ${missing.join(', ')}.`,
         'A browser policy, an extension, or a preview build may have disabled it. Try a current release of Chrome, Edge, Firefox, or Safari.'
       ],
       details,
@@ -278,16 +278,16 @@ function errorDetails(error: unknown): string[] {
 function bootFailureHint(env: SupportEnvironment): string {
   if (env.host === 'browser') return requirementsSentence()
   if (env.os === 'macos') {
-    return 'Loop renders with the WebKit engine that ships with macOS. If this Mac has pending macOS or Safari updates, install them first.'
+    return 'Creaotic renders with the WebKit engine that ships with macOS. If this Mac has pending macOS or Safari updates, install them first.'
   }
-  return 'Loop renders with the system WebView engine. If your operating system has pending updates, install them first.'
+  return 'Creaotic renders with the system WebView engine. If your operating system has pending updates, install them first.'
 }
 
 /** Notice for an app that failed while loading and left the window blank. */
 export function bootFailureNotice(env: SupportEnvironment, error: unknown): SupportNotice {
   const details = [...errorDetails(error), ...environmentDetails(env)]
   return {
-    heading: "Loop couldn't start",
+    heading: "Creaotic couldn't start",
     paragraphs: [
       'Something failed while the app was loading, so nothing could be shown.',
       bootFailureHint(env),

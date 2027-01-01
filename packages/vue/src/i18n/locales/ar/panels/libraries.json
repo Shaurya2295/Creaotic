@@ -92,7 +92,7 @@
     "many": "تعذّرت قراءة {count} مكتبة. تُرسم مكوّناتها من النسخ الموجودة في هذا الملف.",
     "other": "تعذّرت قراءة {count} مكتبة. تُرسم مكوّناتها من النسخ الموجودة في هذا الملف."
   },
-  "libraryProblemAccess": "يحتاج Loop إلى إذنك لقراءة {file}",
+  "libraryProblemAccess": "يحتاج Creaotic إلى إذنك لقراءة {file}",
   "libraryProblemMissing": "{file} ليس حيث يتوقعه هذا الملف",
   "libraryProblemUnplaced": "لا يذكر هذا الملف مكان المكتبة",
   "libraryProblemGone": "لم تعد المكتبة في المكان الذي يتوقعه هذا الملف",
@@ -104,7 +104,7 @@
   "libraryFileIsAnother": "ينشر ذلك الملف مكتبة أخرى: {name}",
   "libraryFileNameTaken": "يستخدم هذا المتصفح بالفعل ملفًا آخر باسم {name} لهذه المكتبة. أعد تسمية أحدهما وحاول مجددًا.",
   "communityLibraries": "المجتمع",
-  "communityLibrariesDescription": "ينشرها معرض Loop Cloud ليستخدمها أي مستند. تظهر الإصدارات الجديدة التي ينشرها المعرض كتحديثات.",
+  "communityLibrariesDescription": "ينشرها معرض Creaotic Cloud ليستخدمها أي مستند. تظهر الإصدارات الجديدة التي ينشرها المعرض كتحديثات.",
   "preferLibrary": "تفضيل هذه المكتبة",
   "viewLibraryInCommunity": "عرض المكتبة في المجتمع",
   "libraryPublishedNotSaved": "تم نشر المكتبة، لكن تعذّر حفظ الملف. احفظه للاحتفاظ بالإصدار في الملف.",

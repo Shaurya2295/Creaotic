@@ -26,11 +26,11 @@
   "authorizeWarningTitle": "Yalnızca güvendiğiniz uygulamaları bağlayın",
   "authorizeWarningDescription": "Bir uygulama kendi adını kendisi seçer. Bağlı uygulamalar bölümünden bağlantısını kesene kadar çalışma alanında sizin adınıza çalışır.",
   "allow": "İzin ver",
-  "pairDescription": "Bu tarayıcıda hesap olmadan Loop’da tasarım yapmak istiyor.",
-  "pairAccess": "Bu tarayıcıda Loop’da açık tasarımları görme ve değiştirme",
+  "pairDescription": "Bu tarayıcıda hesap olmadan Creaotic’da tasarım yapmak istiyor.",
+  "pairAccess": "Bu tarayıcıda Creaotic’da açık tasarımları görme ve değiştirme",
   "pairReturns": "{host} adresine geri döner",
   "pairWarning": "Bir uygulama kendi adını kendisi seçer. Ayarlar → MCP bölümünden bağlantısını kesene kadar açık olan herhangi bir tasarımı değiştirebilir.",
-  "pairBlocked": "Tarayıcınız Loop penceresini engelledi. Bu site için açılır pencerelere izin verip yeniden deneyin.",
+  "pairBlocked": "Tarayıcınız Creaotic penceresini engelledi. Bu site için açılır pencerelere izin verip yeniden deneyin.",
   "authorizeExpiredTitle": "Bu isteğin süresi doldu",
   "authorizeExpiredDescription": "Uygulamaya dönüp yeniden bağlayın."
 }

@@ -59,7 +59,7 @@ export const diagnosticsMessageDefaults = {
   retentionRange: params('Enter a whole number from {min} to {max}.'),
   retentionDescription: 'Keep up to this many recent events locally.',
   description:
-    'Store technical events locally to help troubleshoot Loop. Prompts, design content, credentials, and API keys are excluded.',
+    'Store technical events locally to help troubleshoot Creaotic. Prompts, design content, credentials, and API keys are excluded.',
   localDiagnostics: 'Local diagnostics',
   localDiagnosticsDescription: 'Keep recent technical events on this device.',
   usageHistory: 'Usage history',
@@ -72,9 +72,9 @@ export const diagnosticsMessageDefaults = {
   cleared: 'Diagnostics cleared.',
   copyFailed: 'Could not copy diagnostics to the clipboard.',
   saveFailed: 'Could not save diagnostics.',
-  sharingTitle: 'Sharing with Loop',
+  sharingTitle: 'Sharing with Creaotic',
   sharingDescription:
-    'What this app sends to the Loop team. Your designs, file names, prompts, and keys are never sent.',
+    'What this app sends to the Creaotic team. Your designs, file names, prompts, and keys are never sent.',
   sharingPing: 'Daily anonymous ping',
   sharingPingDescription:
     'Once a day: the app version, operating system, and whether it runs on desktop or the web. No ID.',
@@ -83,19 +83,19 @@ export const diagnosticsMessageDefaults = {
     'Which features and file formats are used, under a random ID that names no person. Off unless you agree.',
   sharingDetails: 'What is sent',
   sharingUnofficialBuild:
-    'This build sends nothing. Only official Loop releases send pings or usage stats.',
+    'This build sends nothing. Only official Creaotic releases send pings or usage stats.',
   sharingDisabledByEnvironment:
     'Turned off by OPENPENCIL_TELEMETRY or DO_NOT_TRACK in your environment.',
-  sharingQuestionTitle: 'Help improve Loop?',
+  sharingQuestionTitle: 'Help improve Creaotic?',
   sharingQuestionDescription:
-    'Share anonymous usage stats: app launches, file formats, and features used. Never your designs, file names, or prompts. They show us what to build next and that Loop is used, which keeps it funded.',
+    'Share anonymous usage stats: app launches, file formats, and features used. Never your designs, file names, or prompts. They show us what to build next and that Creaotic is used, which keeps it funded.',
   sharingQuestionDecline: 'No thanks',
   sharingQuestionAccept: 'Share stats',
   sharingQuestionAccepted: 'Thank you. You can change this in Privacy settings.',
   sharingQuestionDeclined: 'Usage stats stay off. You can change this in Privacy settings.',
-  supportTitle: 'Support Loop',
+  supportTitle: 'Support Creaotic',
   supportDescription:
-    'Enjoying Loop? It’s free and open source, and a donation helps speed up its development and covers the servers and services it runs on.',
+    'Enjoying Creaotic? It’s free and open source, and a donation helps speed up its development and covers the servers and services it runs on.',
   supportNotNow: 'Not now',
   supportDonate: 'Donate',
   /** Puts off a message from OpenPencil, such as an offer or a donation ask, until later. */
@@ -106,9 +106,9 @@ export const diagnosticsMessageDefaults = {
   reportErrorTitle: 'Report this error',
   reportProblemTitle: 'Report a problem',
   reportErrorDescription:
-    'Send this error to the Loop team so it can be fixed. Nothing is sent until you choose Send report.',
+    'Send this error to the Creaotic team so it can be fixed. Nothing is sent until you choose Send report.',
   reportProblemDescription:
-    'Tell the Loop team what went wrong. Nothing is sent until you choose Send report.',
+    'Tell the Creaotic team what went wrong. Nothing is sent until you choose Send report.',
   reportNoteError: 'What were you doing? (optional)',
   reportNoteProblem: 'What happened?',
   reportNotePlaceholder: 'What you did, what happened, and what you expected instead.',
@@ -120,7 +120,7 @@ export const diagnosticsMessageDefaults = {
     'The last 50 events from Diagnostics, such as errors and timings. Never chat messages or tool output.',
   reportDocument: 'Attach this document',
   reportDocumentDescription:
-    'Uploads the whole design as a .fig file. Only the Loop team can open it, and it is deleted after 90 days.',
+    'Uploads the whole design as a .fig file. Only the Creaotic team can open it, and it is deleted after 90 days.',
   reportPreview: 'What will be sent',
   reportSend: 'Send report',
   reportSent: 'Report sent. Thank you.',
@@ -130,7 +130,7 @@ export const diagnosticsMessageDefaults = {
   reportDocumentTooLarge: params(
     'The document is larger than {limit}, so it cannot be attached. You can send the report without it.'
   ),
-  reportPanic: 'Loop hit an internal error the last time it ran.',
-  reportCrashed: 'Loop closed unexpectedly after an error.',
-  reportUnexpectedError: 'Something went wrong in Loop.'
+  reportPanic: 'Creaotic hit an internal error the last time it ran.',
+  reportCrashed: 'Creaotic closed unexpectedly after an error.',
+  reportUnexpectedError: 'Something went wrong in Creaotic.'
 } as const

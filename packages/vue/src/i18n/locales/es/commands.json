@@ -73,7 +73,7 @@
   "paletteSearchPlaceholder": "Escribe un comando o busca…",
   "paletteAriaLabel": "Paleta de comandos",
   "paletteSearchAriaLabel": "Buscar comandos",
-  "paletteDescription": "Busca y ejecuta comandos de Loop.",
+  "paletteDescription": "Busca y ejecuta comandos de Creaotic.",
   "paletteNoCommands": "No se encontraron comandos.",
   "paletteBack": "Atrás"
 }

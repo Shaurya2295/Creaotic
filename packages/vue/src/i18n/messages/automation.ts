@@ -9,17 +9,17 @@ export const automationMessageDefaults = {
     'Changes apply to your next message. Tool switches are not a sandbox: enabled script tools can still perform other design operations.',
   mcpFailureNotInstalled: 'MCP server is not installed',
   mcpFailureNotInstalledHint:
-    'To keep the Loop download small, the MCP server is installed separately.',
-  mcpFailureOutdated: 'MCP server does not match this version of Loop',
+    'To keep the Creaotic download small, the MCP server is installed separately.',
+  mcpFailureOutdated: 'MCP server does not match this version of Creaotic',
   mcpFailureOutdatedHint: params(
-    'The installed MCP server is {running}, and this version of Loop needs {version}. The server is installed separately to keep the download small, so it does not update with the app.'
+    'The installed MCP server is {running}, and this version of Creaotic needs {version}. The server is installed separately to keep the download small, so it does not update with the app.'
   ),
   mcpInstallByHand: 'Install it from a terminal, or copy a prompt that asks your agent to do it.',
   mcpCopyAgentPrompt: 'Copy prompt for your agent',
   mcpUpdating: 'Updating…',
-  mcpFailurePermission: 'Loop cannot start the MCP server',
+  mcpFailurePermission: 'Creaotic cannot start the MCP server',
   mcpFailurePermissionHint:
-    'The system denied the command. Reinstall Loop with its shell permissions, or start the server manually.',
+    'The system denied the command. Reinstall Creaotic with its shell permissions, or start the server manually.',
   mcpFailureExited: 'MCP server stopped during startup',
   mcpFailureExitedHint: 'The process exited before it became ready.',
   mcpFailureTimeout: 'MCP server did not respond in time',
@@ -42,21 +42,21 @@ export const automationMessageDefaults = {
   mcpFailureCopy: 'Copy details',
   localServer: 'Local server',
   localServerDesktopOnly:
-    'The local MCP server runs with the Loop desktop app. In the browser, use WebMCP below.',
+    'The local MCP server runs with the Creaotic desktop app. In the browser, use WebMCP below.',
   agentPairing: 'Agent in this browser',
   agentPairingDescription:
-    'Let a coding agent such as Claude Code, Codex, or Cursor design in Loop in this browser, without an account. It works on the documents you have open, and you watch it work.',
+    'Let a coding agent such as Claude Code, Codex, or Cursor design in Creaotic in this browser, without an account. It works on the documents you have open, and you watch it work.',
   agentPairingConnect: 'Connect an agent',
   agentPairingDisconnect: 'Disconnect',
   agentPairingConnecting: 'Connecting…',
   agentPairingWaiting: 'Waiting for your agent',
   agentPairingWorking: 'Your agent is working in this browser',
-  agentPairingFailed: 'Loop Cloud refused the connection. Connect again.',
+  agentPairingFailed: 'Creaotic Cloud refused the connection. Connect again.',
   agentPairingInstructions: 'Paste into your agent',
   agentPairingClaudeCode: 'Or run in a terminal, for Claude Code',
   agentPairingConfig: 'Or add to an MCP configuration, as in Cursor',
   agentPairingNote:
-    'Anyone with this connection can change the designs open in this browser. It pauses while Loop is closed and ends when you disconnect. Changes to local designs stay on this device until you save them; changes to Cloud documents reach everyone in them at once.',
+    'Anyone with this connection can change the designs open in this browser. It pauses while Creaotic is closed and ends when you disconnect. Changes to local designs stay on this device until you save them; changes to Cloud documents reach everyone in them at once.',
   agentPairingSignIn:
     'Add to your agent, for Claude Code, then sign in from it and choose Use without an account',
   webmcpDescription:
@@ -94,7 +94,7 @@ export const automationMessageDefaults = {
   bearerTokenRequired: 'Enter a bearer token before enabling this connection.',
   signInAccount: 'Account',
   signInHint:
-    'Sign in on the server’s own page. Loop registers itself there and keeps the sign-in on this device.',
+    'Sign in on the server’s own page. Creaotic registers itself there and keeps the sign-in on this device.',
   signInDone: 'Signed in.',
   signInWaiting: 'Finish signing in on the page that opened.',
   signIn: 'Sign in',

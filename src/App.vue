@@ -18,7 +18,7 @@ const { locale } = useLocale()
 const dir = useInterfaceDirection()
 
 useHead({
-  titleTemplate: (title) => (title ? `${title} — Loop` : 'Loop'),
+  titleTemplate: (title) => (title ? `${title} — Creaotic` : 'Creaotic'),
   htmlAttrs: {
     lang: locale,
     dir,

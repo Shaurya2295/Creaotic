@@ -6,6 +6,6 @@ export const cloudWidgetMessageDefaults = {
   exitFullScreen: 'Exit full screen',
   copyLink: 'Copy link',
   copied: 'Copied',
-  openInEditor: 'Open in Loop',
+  openInEditor: 'Open in Creaotic',
   linkFailed: 'The link didn’t open here. Copy it instead.'
 }

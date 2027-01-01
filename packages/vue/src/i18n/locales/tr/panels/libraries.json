@@ -80,7 +80,7 @@
     "one": "{count} kütüphane okunamıyor. Bileşenleri bu dosyadaki kopyalardan çizilir.",
     "many": "{count} kütüphane okunamıyor. Bileşenleri bu dosyadaki kopyalardan çizilir."
   },
-  "libraryProblemAccess": "Loop’ın {file} dosyasını okumak için izninize ihtiyacı var",
+  "libraryProblemAccess": "Creaotic’ın {file} dosyasını okumak için izninize ihtiyacı var",
   "libraryProblemMissing": "{file} bu dosyanın beklediği yerde değil",
   "libraryProblemUnplaced": "Bu dosya kütüphanenin nerede olduğunu belirtmiyor",
   "libraryProblemGone": "Kütüphane artık bu dosyanın beklediği yerde değil",
@@ -92,7 +92,7 @@
   "libraryFileIsAnother": "O dosya başka bir kütüphane yayımlıyor: {name}",
   "libraryFileNameTaken": "Bu tarayıcı bu kütüphane için zaten başka bir {name} kullanıyor. Birinin adını değiştirip yeniden deneyin.",
   "communityLibraries": "Topluluk",
-  "communityLibrariesDescription": "Her belgenin kullanabilmesi için Loop Cloud galerisi tarafından yayımlanır. Galerinin yayımladığı yeni sürümler güncelleme olarak görünür.",
+  "communityLibrariesDescription": "Her belgenin kullanabilmesi için Creaotic Cloud galerisi tarafından yayımlanır. Galerinin yayımladığı yeni sürümler güncelleme olarak görünür.",
   "preferLibrary": "Bu kütüphaneyi tercih et",
   "viewLibraryInCommunity": "Kütüphaneyi Topluluk’ta görüntüle",
   "libraryPublishedNotSaved": "Kütüphane yayımlandı ancak dosya kaydedilemedi. Sürümü dosyada tutmak için kaydedin.",

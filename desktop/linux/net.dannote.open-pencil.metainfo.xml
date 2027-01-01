@@ -4,18 +4,18 @@
   <id>net.dannote.open-pencil</id>
   <metadata_license>CC0-1.0</metadata_license>
   <project_license>MIT</project_license>
-  <name>Loop</name>
+  <name>Creaotic</name>
   <summary>Open-source design editor that opens and saves Figma files</summary>
   <developer id="net.dannote">
     <name>Danila Poyarkov</name>
   </developer>
   <!-- One line per paragraph: stores keep line breaks inside a paragraph. -->
   <description>
-    <p>Loop is an open-source design editor for interfaces. It opens and saves Figma .fig files, lays out with auto layout and grids, and works with components, variables, and prototypes.</p>
+    <p>Creaotic is an open-source design editor for interfaces. It opens and saves Figma .fig files, lays out with auto layout and grids, and works with components, variables, and prototypes.</p>
     <p>AI can edit the canvas and review designs with your own API keys or a ChatGPT subscription. Files stay on your computer unless you share them.</p>
   </description>
-  <launchable type="desktop-id">Loop.desktop</launchable>
-  <icon type="stock">Loop</icon>
+  <launchable type="desktop-id">Creaotic.desktop</launchable>
+  <icon type="stock">Creaotic</icon>
   <url type="homepage">https://openpencil.dev</url>
   <url type="bugtracker">https://github.com/open-pencil/open-pencil/issues</url>
   <url type="vcs-browser">https://github.com/open-pencil/open-pencil</url>

@@ -73,7 +73,7 @@ export const commandMessageDefaults = {
   paletteSearchPlaceholder: 'Type a command or search…',
   paletteAriaLabel: 'Command palette',
   paletteSearchAriaLabel: 'Search commands',
-  paletteDescription: 'Search and run Loop commands.',
+  paletteDescription: 'Search and run Creaotic commands.',
   paletteNoCommands: 'No commands found.',
   paletteBack: 'Back'
 } as const

@@ -158,7 +158,7 @@
   "swapEditedIconDescription": "Değiştirmek bu simgenin yerine {name} çizer ve yollarında yapılan değişiklikleri atar.",
   "iconSetMacAppOnly": "Mac uygulaması",
   "iconSetNeedsNewerMacOS": "macOS 14+",
-  "sfSymbolsNeedMacApp": "SF Symbols macOS tarafından çizilir; bu nedenle Mac için Loop uygulamasında sunulur.",
+  "sfSymbolsNeedMacApp": "SF Symbols macOS tarafından çizilir; bu nedenle Mac için Creaotic uygulamasında sunulur.",
   "sfSymbolsNeedNewerMacOS": "SF Symbols, bunları ana hat olarak çizen macOS 14 veya sonrasını gerektirir.",
   "redrawIcon": "Simgeyi yeniden çiz",
   "redrawEditedIconDescription": "Bu simgeyi başka bir seçenekle çizmek, yollarında yapılan değişiklikleri atar.",

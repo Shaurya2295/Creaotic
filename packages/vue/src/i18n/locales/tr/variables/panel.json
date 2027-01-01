@@ -138,7 +138,7 @@
   "formulaIf": "koşul, doğruysa, değilse",
   "formulaText": "sayı, metin olarak",
   "formulaTruthy": "değer, doğru veya yanlış olarak",
-  "unsupportedExpression": "Loop {name} ifadesini henüz değerlendiremiyor. Kaydetmek onu olduğu gibi korur.",
+  "unsupportedExpression": "Creaotic {name} ifadesini henüz değerlendiremiyor. Kaydetmek onu olduğu gibi korur.",
   "numberedCollection": "{name} ({number})",
   "appliedMode": "{collection}: {mode}"
 }

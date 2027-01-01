@@ -89,7 +89,7 @@
   "libraryFileIsAnother": "该文件发布了另一个库：{name}",
   "libraryFileNameTaken": "此浏览器已为该库使用另一个 {name}。请重命名其中一个后重试。",
   "communityLibraries": "社区",
-  "communityLibrariesDescription": "由 Loop Cloud 画廊发布，任何文档均可使用。画廊发布的新版本会显示为更新。",
+  "communityLibrariesDescription": "由 Creaotic Cloud 画廊发布，任何文档均可使用。画廊发布的新版本会显示为更新。",
   "preferLibrary": "优先使用此库",
   "viewLibraryInCommunity": "在社区中查看库",
   "libraryPublishedNotSaved": "库已发布，但无法保存文件。请保存文件以将该版本保留在文件中。",

@@ -80,7 +80,7 @@
     "one": "No se puede leer {count} biblioteca. Sus componentes se dibujan a partir de las copias de este archivo.",
     "many": "No se pueden leer {count} bibliotecas. Sus componentes se dibujan a partir de las copias de este archivo."
   },
-  "libraryProblemAccess": "Loop necesita tu permiso para leer {file}",
+  "libraryProblemAccess": "Creaotic necesita tu permiso para leer {file}",
   "libraryProblemMissing": "{file} no está donde este archivo lo espera",
   "libraryProblemUnplaced": "Este archivo no indica dónde está la biblioteca",
   "libraryProblemGone": "La biblioteca ya no está donde este archivo la espera",
@@ -92,7 +92,7 @@
   "libraryFileIsAnother": "Ese archivo publica otra biblioteca: {name}",
   "libraryFileNameTaken": "Este navegador ya usa otro {name} para esta biblioteca. Cambia el nombre de uno de ellos y vuelve a intentarlo.",
   "communityLibraries": "Comunidad",
-  "communityLibrariesDescription": "Publicadas por la galería de Loop Cloud para usarlas en cualquier documento. Las nuevas versiones que publica la galería aparecen como actualizaciones.",
+  "communityLibrariesDescription": "Publicadas por la galería de Creaotic Cloud para usarlas en cualquier documento. Las nuevas versiones que publica la galería aparecen como actualizaciones.",
   "preferLibrary": "Preferir esta biblioteca",
   "viewLibraryInCommunity": "Ver la biblioteca en la comunidad",
   "libraryPublishedNotSaved": "La biblioteca está publicada, pero no se pudo guardar el archivo. Guárdalo para conservar la versión en el archivo.",

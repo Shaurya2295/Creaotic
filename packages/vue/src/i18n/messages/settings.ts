@@ -12,7 +12,7 @@ export const settingsMessageDefaults = {
   animationsOff: 'Off',
   windowFrame: 'Title bar',
   windowFrameDescription:
-    'Compact puts the tabs in the title bar, with Loop’s own window buttons.',
+    'Compact puts the tabs in the title bar, with Creaotic’s own window buttons.',
   windowFrameCompact: 'Compact',
   windowFrameSystem: 'System',
   accentColor: 'Accent color',

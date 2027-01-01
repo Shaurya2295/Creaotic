@@ -2,7 +2,7 @@
   <img src="https://openpencil.dev/brand/app-icon.svg" width="72" height="72" alt="">
 </p>
 
-<h1 align="center">Loop</h1>
+<h1 align="center">Creaotic</h1>
 
 <p align="center">
   Open-source design editor. Opens <code>.fig</code>, <code>.pen</code>, and <code>.sketch</code> design files, includes built-in AI,<br>

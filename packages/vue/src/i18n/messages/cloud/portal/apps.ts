@@ -31,13 +31,13 @@ export const appPortalMessageDefaults = {
   authorizeWarningDescription:
     'An app chooses its own name. It works as you in the workspace until you disconnect it under Connected apps.',
   allow: 'Allow',
-  pairDescription: 'It asks to design in Loop in this browser, without an account.',
-  pairAccess: 'See and change the designs open in Loop in this browser',
+  pairDescription: 'It asks to design in Creaotic in this browser, without an account.',
+  pairAccess: 'See and change the designs open in Creaotic in this browser',
   pairReturns: params('Goes back to {host}'),
   pairWarning:
     'An app chooses its own name. It can change any design you have open until you disconnect it in Settings → MCP.',
   pairBlocked:
-    'Your browser blocked the Loop window. Allow pop-ups for this site and try again.',
+    'Your browser blocked the Creaotic window. Allow pop-ups for this site and try again.',
   authorizeExpiredTitle: 'This request has expired',
   authorizeExpiredDescription: 'Go back to the app and connect it again.'
 }

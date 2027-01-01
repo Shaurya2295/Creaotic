@@ -3,7 +3,7 @@
   "linkCopied": "Bağlantı panoya kopyalandı.",
   "clipboardMissingDesignData": "Pano tasarım verisi içermiyor.",
   "clipboardAccessBlocked": "Bu tarayıcı bağlamında pano erişimi engellendi.",
-  "clipboardNothingToPaste": "Panoda Loop’ın yapıştırabileceği bir şey yok.",
+  "clipboardNothingToPaste": "Panoda Creaotic’ın yapıştırabileceği bir şey yok.",
   "copiedAs": "{format} olarak kopyalandı.",
   "copiedProperties": "Özellikler kopyalandı.",
   "tokensLeftOut": "Stil sayfasında yer almayanlar: {names}.",
@@ -11,7 +11,7 @@
   "designTokensLeftOut": "Tasarım tokenlarında yer almayanlar: {names}.",
   "designTokensAmbiguous": "Bu stiller, yolunu başka bir koleksiyonun da içerdiği bir değişkene başvuruyor; bu nedenle diğer araçlar yanlış değişkeni okuyabilir: {names}.",
   "designTokensImported": "{count} tasarım tokenı içe aktarıldı.",
-  "unsupportedVariableExpressions": "Loop bu değişkenleri henüz değerlendiremiyor; bu nedenle katmanlar dosyada kayıtlı değerleri koruyor: {names}.",
+  "unsupportedVariableExpressions": "Creaotic bu değişkenleri henüz değerlendiremiyor; bu nedenle katmanlar dosyada kayıtlı değerleri koruyor: {names}.",
   "nodeID": "düğüm kimliği",
   "nodeIDs": "düğüm kimlikleri",
   "xPath": "XPath",
@@ -44,7 +44,7 @@
   "deepLinkPickerDismissed": "Bağlantı iptal edildi: dosya seçilmedi.",
   "deepLinkCancelled": "Bağlantı iptal edildi: “{file}” ile biten bir dosya bekleniyordu.",
   "deepLinkNodeNotFound": "“{node}” düğümü “{file}” içinde bulunamadı.",
-  "openQueuedFilesFailed": "Loop’a iletilen dosyalar açılamadı: {error}",
+  "openQueuedFilesFailed": "Creaotic’a iletilen dosyalar açılamadı: {error}",
   "unexpectedError": "Beklenmeyen bir hata oluştu",
   "fileTooLargeForMemory": "dosya {size} boyutunda ve kullanılabilir belleğe sığmıyor. Diğer belgeleri veya programları kapatıp yeniden deneyin."
 }

@@ -83,7 +83,7 @@
     "few": "Nie można odczytać {count} bibliotek. Ich komponenty są rysowane z kopii w tym pliku.",
     "many": "Nie można odczytać {count} bibliotek. Ich komponenty są rysowane z kopii w tym pliku."
   },
-  "libraryProblemAccess": "Loop potrzebuje Twojej zgody, aby odczytać {file}",
+  "libraryProblemAccess": "Creaotic potrzebuje Twojej zgody, aby odczytać {file}",
   "libraryProblemMissing": "{file} nie znajduje się tam, gdzie oczekuje tego ten plik",
   "libraryProblemUnplaced": "Ten plik nie podaje, gdzie jest biblioteka",
   "libraryProblemGone": "Biblioteki nie ma już tam, gdzie oczekuje jej ten plik",
@@ -95,7 +95,7 @@
   "libraryFileIsAnother": "Ten plik publikuje inną bibliotekę: {name}",
   "libraryFileNameTaken": "Ta przeglądarka używa już innego pliku {name} dla tej biblioteki. Zmień nazwę jednego z nich i spróbuj ponownie.",
   "communityLibraries": "Społeczność",
-  "communityLibrariesDescription": "Publikowane przez galerię Loop Cloud do użytku w dowolnym dokumencie. Nowe wersje publikowane przez galerię pojawiają się jako aktualizacje.",
+  "communityLibrariesDescription": "Publikowane przez galerię Creaotic Cloud do użytku w dowolnym dokumencie. Nowe wersje publikowane przez galerię pojawiają się jako aktualizacje.",
   "preferLibrary": "Preferuj tę bibliotekę",
   "viewLibraryInCommunity": "Zobacz bibliotekę w społeczności",
   "libraryPublishedNotSaved": "Biblioteka została opublikowana, ale nie udało się zapisać pliku. Zapisz go, aby zachować wersję w pliku.",

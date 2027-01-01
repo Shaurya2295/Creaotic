@@ -801,7 +801,7 @@
     "items": [
       {
         "id": "help-docs",
-        "label": "Loop Documentation"
+        "label": "Creaotic Documentation"
       },
       {
         "id": "help-shortcuts",
@@ -840,11 +840,11 @@
       },
       {
         "id": "help-github",
-        "label": "Loop on GitHub"
+        "label": "Creaotic on GitHub"
       },
       {
         "id": "support-openpencil",
-        "label": "Support Loop…",
+        "label": "Support Creaotic…",
         "feature": "donation"
       }
     ]

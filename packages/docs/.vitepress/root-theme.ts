@@ -14,7 +14,7 @@ import {
 const DEVELOPERS_NAV = { reference: 'Reference', development: 'Contributing' }
 
 export const rootThemeConfig = (): DefaultTheme.Config => ({
-  logo: { light: '/brand/mark.svg', dark: '/brand/mark-dark.svg', alt: 'Loop' },
+  logo: { light: '/brand/mark.svg', dark: '/brand/mark-dark.svg', alt: 'Creaotic' },
   search: { provider: 'local' },
   i18nRouting: localeLink,
 

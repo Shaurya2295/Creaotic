@@ -37,8 +37,8 @@ export const APP_MENU_SCHEMA = [
  * sit between them. Only the labels and shortcuts are shared here.
  */
 export const APP_MENU_APP_ITEMS = [
-  { id: 'about', label: 'About Loop' },
+  { id: 'about', label: 'About Creaotic' },
   CHECK_UPDATES_MENU_ITEM,
   SETTINGS_MENU_ITEM,
-  { id: 'quit', label: 'Quit Loop', shortcut: 'Mod+Q' }
+  { id: 'quit', label: 'Quit Creaotic', shortcut: 'Mod+Q' }
 ] satisfies AppMenuActionItem[]

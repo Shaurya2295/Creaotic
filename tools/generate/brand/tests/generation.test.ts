@@ -56,11 +56,11 @@ describe('brand generation', () => {
     }
   })
 
-  test('makes a BIMI logo in SVG Tiny Portable/Secure titled Loop', () => {
+  test('makes a BIMI logo in SVG Tiny Portable/Secure titled Creaotic', () => {
     const svg = file('brand/bimi.svg').toString('utf8')
     expect(svg).toContain('version="1.2"')
     expect(svg).toContain('baseProfile="tiny-ps"')
-    expect(svg).toContain('<title>Loop</title>')
+    expect(svg).toContain('<title>Creaotic</title>')
   })
 
   test('rejects a transparent maskable icon', async () => {

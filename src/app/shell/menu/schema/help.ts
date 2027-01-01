@@ -13,7 +13,7 @@ export const HELP_MENU: AppMenuGroupSchema = {
   items: [
     {
       id: 'help-docs',
-      label: 'Loop Documentation',
+      label: 'Creaotic Documentation',
       handler: 'shell',
       palette: { keywords: ['docs', 'guide', 'manual', 'help'] }
     },
@@ -58,14 +58,14 @@ export const HELP_MENU: AppMenuGroupSchema = {
     },
     {
       id: 'help-github',
-      label: 'Loop on GitHub',
+      label: 'Creaotic on GitHub',
       handler: 'shell',
       palette: { keywords: ['github', 'source', 'code', 'repository'] }
     },
     {
       id: 'support-openpencil',
       feature: 'donation',
-      label: 'Support Loop…',
+      label: 'Support Creaotic…',
       handler: 'shell',
       palette: { keywords: ['donate', 'donation', 'sponsor', 'fund', 'tip'] }
     }

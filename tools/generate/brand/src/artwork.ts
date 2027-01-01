@@ -18,7 +18,7 @@ function roundedMaskSvg(size: number, radius: number, inset = 0): Buffer {
   )
 }
 
-/** Render the canonical Loop icon as a PNG at the requested square size. */
+/** Render the canonical Creaotic icon as a PNG at the requested square size. */
 export async function renderIconPng(
   source: Buffer,
   size: number,
@@ -60,7 +60,7 @@ export async function renderIconPng(
     .toBuffer()
 }
 
-/** Wrap the Loop icon PNG inside a rounded-square SVG for web/app/favicon use. */
+/** Wrap the Creaotic icon PNG inside a rounded-square SVG for web/app/favicon use. */
 export function iconTileSvg(png: Buffer, size = 1024, inset = 0, radius = brand.tileRadius): string {
   const inner = size - inset * 2
   const dataUri = `data:image/png;base64,${png.toString('base64')}`
@@ -102,11 +102,11 @@ export function encodeIco(frames: readonly { size: number; png: Buffer }[]): Buf
   return Buffer.concat(parts)
 }
 
-/** SVG Tiny Portable/Secure BIMI logo for Loop. */
+/** SVG Tiny Portable/Secure BIMI logo for Creaotic. */
 export function bimiArtwork(): string {
   return [
     '<svg xmlns="http://www.w3.org/2000/svg" version="1.2" baseProfile="tiny-ps" viewBox="0 0 256 256">',
-    '<title>Loop</title>',
+    '<title>Creaotic</title>',
     `<rect width="256" height="256" fill="${brand.background}"/>`,
     '<path d="M59 175 L74 84 C77 65 96 58 111 69 L185 119 C198 128 202 146 193 160 L187 167 C177 142 153 125 126 125 C96 125 71 146 66 175 Z" fill="#FFFFFF"/>',
     '</svg>',

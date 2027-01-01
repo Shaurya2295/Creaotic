@@ -6,7 +6,7 @@
   "loadingDocuments": "Belgeler yükleniyor…",
   "notConfigured": "Bu çalışma alanını kullanmadan önce depolamayı yapılandırın.",
   "providerS3": "S3 kovası",
-  "notAServer": "Belgeler ve kütüphaneler, araya sunucu girmeden kendi kovanızda tutulur. Loop’ı bir ekip için barındırmak üzere Loop Cloud çalıştırın.",
+  "notAServer": "Belgeler ve kütüphaneler, araya sunucu girmeden kendi kovanızda tutulur. Creaotic’ı bir ekip için barındırmak üzere Creaotic Cloud çalıştırın.",
   "providerR2": "Cloudflare R2",
   "providerAmazonS3": "Amazon S3",
   "providerBackblaze": "Backblaze B2",
