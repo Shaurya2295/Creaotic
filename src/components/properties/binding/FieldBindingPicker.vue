@@ -143,7 +143,7 @@ function openPicker() {
         :disabled="property.available.value && !property.editable.value"
         :active="open"
       >
-        <icon-lucide-diamond-plus class="size-3.5" />
+        <icon-tabler-plus class="size-3.5" />
       </IconButton>
     </template>
     <template v-else #anchor>
@@ -168,7 +168,7 @@ function openPicker() {
         class="w-full justify-start"
         @click="detach"
       >
-        <template #leading><icon-lucide-unlink class="size-3" /></template>
+        <template #leading><icon-tabler-unlink class="size-3" /></template>
         {{ panels.detachVariable }}
       </AppButton>
       <AppButton
@@ -178,7 +178,7 @@ function openPicker() {
         :disabled="!property.editable.value"
         @click="createProperty"
       >
-        <template #leading><icon-lucide-plus class="size-3" /></template>
+        <template #leading><icon-tabler-plus class="size-3" /></template>
         {{ panels.createComponentProperty }}
       </AppButton>
     </template>

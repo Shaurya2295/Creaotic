@@ -1,9 +1,9 @@
 import { fn } from 'storybook/test'
 import { ref } from 'vue'
-import IconFolderOpen from '~icons/lucide/folder-open'
-import IconPlus from '~icons/lucide/plus'
-import IconSearch from '~icons/lucide/search'
-import IconUsers from '~icons/lucide/users'
+import IconFolderOpen from '~icons/tabler/folder-open'
+import IconPlus from '~icons/tabler/plus'
+import IconSearch from '~icons/tabler/search'
+import IconUsers from '~icons/tabler/users'
 
 import HomeLayout from '@/components/home/HomeLayout.vue'
 import HomeSearchActions from '@/components/home/search/HomeSearchActions.vue'

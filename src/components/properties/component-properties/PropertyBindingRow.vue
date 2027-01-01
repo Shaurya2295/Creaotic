@@ -30,7 +30,7 @@ const panels = useMessages('panels')
       :disabled="disabled"
       @click="$emit('unbind', binding)"
     >
-      <icon-lucide-unlink class="size-3.5" />
+      <icon-tabler-unlink class="size-3.5" />
     </IconButton>
   </div>
 </template>

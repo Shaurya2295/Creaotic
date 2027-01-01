@@ -66,28 +66,28 @@ const options = computed(() =>
     :description="appMessages.authorizeDescription({ email })"
   >
     <template #icon>
-      <span :class="layout.tile()" aria-hidden="true"><icon-lucide-plug class="size-6" /></span>
+      <span :class="layout.tile()" aria-hidden="true"><icon-tabler-plug class="size-6" /></span>
     </template>
     <ul class="flex flex-col gap-2 rounded-lg bg-panel-field px-4 py-3 text-sm">
       <li v-if="app.host" class="flex items-start gap-2.5">
-        <icon-lucide-globe class="mt-0.5 size-4 shrink-0 text-muted" aria-hidden="true" />
+        <icon-tabler-globe class="mt-0.5 size-4 shrink-0 text-muted" aria-hidden="true" />
         <span class="min-w-0 break-words">{{
           appMessages.authorizeAddress({ host: app.host })
         }}</span>
       </li>
       <li class="flex items-start gap-2.5">
-        <icon-lucide-pencil
+        <icon-tabler-pencil
           v-if="access === 'write'"
           class="mt-0.5 size-4 shrink-0 text-muted"
           aria-hidden="true"
         />
-        <icon-lucide-eye v-else class="mt-0.5 size-4 shrink-0 text-muted" aria-hidden="true" />
+        <icon-tabler-eye v-else class="mt-0.5 size-4 shrink-0 text-muted" aria-hidden="true" />
         <span>{{
           access === 'write' ? appMessages.authorizeWrite : appMessages.authorizeRead
         }}</span>
       </li>
       <li class="flex items-start gap-2.5">
-        <icon-lucide-clock class="mt-0.5 size-4 shrink-0 text-muted" aria-hidden="true" />
+        <icon-tabler-clock class="mt-0.5 size-4 shrink-0 text-muted" aria-hidden="true" />
         <span>{{ offline ? appMessages.authorizeOffline : appMessages.authorizeOnline }}</span>
       </li>
     </ul>

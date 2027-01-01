@@ -40,7 +40,7 @@ const options = computed(() => [
             v-else-if="option.value === 'AUTO_HEIGHT'"
             class="size-3.5"
           />
-          <icon-lucide-lock v-else class="size-3.5" />
+          <icon-tabler-lock v-else class="size-3.5" />
         </span>
       </template>
     </SegmentedControl>

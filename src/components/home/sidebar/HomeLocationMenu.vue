@@ -69,13 +69,13 @@ const isActive = (location: HomeLocation) =>
 <template>
   <AppDropdownMenuRoot>
     <DropdownMenuTrigger :class="ui.trigger()">
-      <icon-lucide-clock v-if="active.kind === 'recent'" :class="ui.icon()" />
-      <icon-lucide-users v-else-if="active.kind === 'shared'" :class="ui.icon()" />
-      <icon-lucide-trash-2 v-else-if="active.kind === 'trash'" :class="ui.icon()" />
-      <icon-lucide-database v-else-if="active.kind === 'storage'" :class="ui.icon()" />
-      <icon-lucide-layers v-else :class="ui.icon()" />
+      <icon-tabler-clock v-if="active.kind === 'recent'" :class="ui.icon()" />
+      <icon-tabler-users v-else-if="active.kind === 'shared'" :class="ui.icon()" />
+      <icon-tabler-trash v-else-if="active.kind === 'trash'" :class="ui.icon()" />
+      <icon-tabler-database v-else-if="active.kind === 'storage'" :class="ui.icon()" />
+      <icon-tabler-stack-2 v-else :class="ui.icon()" />
       <span :class="ui.label()">{{ current }}</span>
-      <icon-lucide-chevron-down :class="ui.chevron()" />
+      <icon-tabler-chevron-down :class="ui.chevron()" />
     </DropdownMenuTrigger>
     <DropdownMenuPortal>
       <DropdownMenuContent
@@ -88,9 +88,9 @@ const isActive = (location: HomeLocation) =>
           :class="menuUI.item({ justify: 'start' })"
           @select="emit('select', { kind: 'recent', id: 'recent' })"
         >
-          <icon-lucide-clock :class="menuUI.icon()" />
+          <icon-tabler-clock :class="menuUI.icon()" />
           <span :class="ui.itemLabel()">{{ t.homeRecent }}</span>
-          <icon-lucide-check
+          <icon-tabler-check
             v-if="isActive({ kind: 'recent', id: 'recent' })"
             :class="ui.check()"
           />
@@ -108,13 +108,13 @@ const isActive = (location: HomeLocation) =>
               :class="menuUI.item({ justify: 'start' })"
               @select="emit('select', { kind: 'workspace', id: workspace.id })"
             >
-              <icon-lucide-layers :class="menuUI.icon()" />
+              <icon-tabler-stack-2 :class="menuUI.icon()" />
               <span :class="ui.itemLabel()">{{ workspace.name }}</span>
-              <icon-lucide-check
+              <icon-tabler-check
                 v-if="isActive({ kind: 'workspace', id: workspace.id })"
                 :class="ui.check()"
               />
-              <icon-lucide-git-compare-arrows
+              <icon-tabler-git-compare
                 v-else-if="workspace.attention"
                 :class="ui.attention()"
                 role="img"
@@ -126,9 +126,9 @@ const isActive = (location: HomeLocation) =>
               :class="menuUI.item({ justify: 'start' })"
               @select="emit('select', { kind: 'shared', id: 'shared' })"
             >
-              <icon-lucide-users :class="menuUI.icon()" />
+              <icon-tabler-users :class="menuUI.icon()" />
               <span :class="ui.itemLabel()">{{ t.homeSharedWithYou }}</span>
-              <icon-lucide-check
+              <icon-tabler-check
                 v-if="isActive({ kind: 'shared', id: 'shared' })"
                 :class="ui.check()"
               />
@@ -138,9 +138,9 @@ const isActive = (location: HomeLocation) =>
               :class="menuUI.item({ justify: 'start' })"
               @select="emit('select', { kind: 'trash', id: 'trash' })"
             >
-              <icon-lucide-trash-2 :class="menuUI.icon()" />
+              <icon-tabler-trash :class="menuUI.icon()" />
               <span :class="ui.itemLabel()">{{ t.homeTrash }}</span>
-              <icon-lucide-check
+              <icon-tabler-check
                 v-if="isActive({ kind: 'trash', id: 'trash' })"
                 :class="ui.check()"
               />
@@ -149,7 +149,7 @@ const isActive = (location: HomeLocation) =>
               :class="menuUI.item({ justify: 'start' })"
               @select="emit('newWorkspace')"
             >
-              <icon-lucide-plus :class="menuUI.icon()" />
+              <icon-tabler-plus :class="menuUI.icon()" />
               <span :class="ui.itemLabel()">{{ t.homeNewWorkspace }}</span>
             </DropdownMenuItem>
           </template>
@@ -168,7 +168,7 @@ const isActive = (location: HomeLocation) =>
             :class="menuUI.item({ justify: 'start' })"
             @select="emit('connect')"
           >
-            <icon-lucide-log-in :class="menuUI.icon()" />
+            <icon-tabler-login-2 :class="menuUI.icon()" />
             {{ t.homeSignIn }}
           </DropdownMenuItem>
         </DropdownMenuGroup>
@@ -179,9 +179,9 @@ const isActive = (location: HomeLocation) =>
             :class="menuUI.item({ justify: 'start' })"
             @select="emit('select', { kind: 'storage', id: 'storage' })"
           >
-            <icon-lucide-database :class="menuUI.icon()" />
+            <icon-tabler-database :class="menuUI.icon()" />
             <span :class="ui.itemLabel()">{{ storage.label }}</span>
-            <icon-lucide-check
+            <icon-tabler-check
               v-if="isActive({ kind: 'storage', id: 'storage' })"
               :class="ui.check()"
             />

@@ -109,7 +109,7 @@ function closeMenu(event: Event) {
       <AppPopoverRoot v-model:open="open">
         <Tip :label="ai.chatHistory">
           <PopoverTrigger :class="triggerClass" :disabled="disabled" :aria-label="ai.chatHistory">
-            <icon-lucide-panel-left data-direction="reading" :class="styles.icon()" />
+            <icon-tabler-layout-sidebar data-direction="reading" :class="styles.icon()" />
           </PopoverTrigger>
         </Tip>
         <PopoverPortal>
@@ -157,7 +157,7 @@ function closeMenu(event: Event) {
                   ><span :class="styles.label()">{{ chat.title || ai.newChat }}</span
                   ><span v-if="all" :class="styles.detail()">{{ chat.documentName }}</span></span
                 >
-                <icon-lucide-check v-if="chat.id === selectedId" :class="styles.icon()" />
+                <icon-tabler-check v-if="chat.id === selectedId" :class="styles.icon()" />
               </button>
               <p v-if="!results.length" :class="styles.empty()">{{ ai.noChatsFound }}</p>
             </div>
@@ -169,7 +169,7 @@ function closeMenu(event: Event) {
       }}</span>
       <slot name="actions" />
       <IconButton :label="ai.newChat" :disabled="disabled" size="sm" @click="emit('create')"
-        ><icon-lucide-plus :class="styles.icon()"
+        ><icon-tabler-plus :class="styles.icon()"
       /></IconButton>
       <AppDropdownMenuRoot v-if="saved">
         <Tip :label="ai.chatActions">
@@ -178,7 +178,7 @@ function closeMenu(event: Event) {
             :aria-label="ai.chatActions"
             :disabled="disabled"
           >
-            <icon-lucide-ellipsis :class="styles.icon()" />
+            <icon-tabler-dots :class="styles.icon()" />
           </DropdownMenuTrigger>
         </Tip>
         <DropdownMenuPortal>

@@ -37,18 +37,18 @@ const styles = computed(() => {
     :aria-labelledby="`${id}-heading`"
     :aria-atomic="announcesWhole ? 'true' : undefined"
   >
-    <icon-lucide-circle-alert v-if="tone === 'error'" :class="styles.icon" aria-hidden="true" />
-    <icon-lucide-triangle-alert
+    <icon-tabler-alert-circle v-if="tone === 'error'" :class="styles.icon" aria-hidden="true" />
+    <icon-tabler-alert-triangle
       v-else-if="tone === 'warning'"
       :class="styles.icon"
       aria-hidden="true"
     />
-    <icon-lucide-circle-check
+    <icon-tabler-circle-check
       v-else-if="tone === 'success'"
       :class="styles.icon"
       aria-hidden="true"
     />
-    <icon-lucide-info v-else :class="styles.icon" aria-hidden="true" />
+    <icon-tabler-info-circle v-else :class="styles.icon" aria-hidden="true" />
     <div :class="styles.content">
       <p
         :id="`${id}-heading`"

@@ -78,15 +78,15 @@ const categoryOptions = computed(() => [
           class="flex w-full cursor-pointer items-center justify-between gap-3 px-3 py-2 text-start text-2xs hover:bg-hover"
         >
           <span class="flex min-w-0 items-center gap-2">
-            <icon-lucide-circle-alert
+            <icon-tabler-alert-circle
               v-if="event.level === 'error'"
               class="size-3.5 shrink-0 text-error"
             />
-            <icon-lucide-triangle-alert
+            <icon-tabler-alert-triangle
               v-else-if="event.level === 'warning'"
               class="size-3.5 shrink-0 text-warning"
             />
-            <icon-lucide-info v-else class="size-3.5 shrink-0 text-muted" />
+            <icon-tabler-info-circle v-else class="size-3.5 shrink-0 text-muted" />
             <span class="min-w-0">
               <span class="block truncate text-surface">{{ event.label }}</span>
               <span v-if="event.detail" class="block truncate text-2xs text-muted">{{

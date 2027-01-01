@@ -29,7 +29,7 @@ const current = computed(() => store.state.selectedIds.has(layer.node.id))
         "
         @click.stop="emit('toggle')"
       >
-        <icon-lucide-chevron-right data-direction="reading" :class="styles.disclosureIcon()" />
+        <icon-tabler-chevron-right data-direction="reading" :class="styles.disclosureIcon()" />
       </button>
       <component :is="nodeIcon(layer.node)" :class="styles.layerIcon()" />
       <span :class="styles.name()">{{ layer.node.name }}</span>

@@ -47,7 +47,7 @@ const follow = useSubagentFollow(() => transcript.value)
 <template>
   <div v-if="transcript && names" :class="ui.card()" data-test-id="chat-subagent-card">
     <button type="button" :class="ui.open()" :disabled="!open" @click="open?.(transcript.session)">
-      <icon-lucide-bot
+      <icon-tabler-robot
         :class="ui.icon()"
         :style="transcript.agent ? { color: transcript.agent.color } : undefined"
         aria-hidden="true"
@@ -61,10 +61,10 @@ const follow = useSubagentFollow(() => transcript.value)
         <span :class="ui.activity()">{{ activity ?? (working ? ai.subagentStarting : '') }}</span>
       </span>
       <span :class="ui.state()">
-        <icon-lucide-loader-circle v-if="working" :class="ui.spinner()" aria-hidden="true" />
+        <icon-tabler-loader-2 v-if="working" :class="ui.spinner()" aria-hidden="true" />
         {{ state }}
       </span>
-      <icon-lucide-chevron-right
+      <icon-tabler-chevron-right
         data-direction="reading"
         :class="ui.chevron()"
         aria-hidden="true"

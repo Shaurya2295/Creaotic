@@ -181,8 +181,8 @@ function onClose(e: MouseEvent, tabId: string) {
             :data-active="tab.isActive || undefined"
             :data-dirty="tab.isDirty || undefined"
           >
-            <icon-lucide-house v-if="tab.isHome" :class="baseStyles.icon()" />
-            <icon-lucide-layout-grid v-else-if="tab.isNewFile" :class="baseStyles.icon()" />
+            <icon-tabler-home v-if="tab.isHome" :class="baseStyles.icon()" />
+            <icon-tabler-layout-grid v-else-if="tab.isNewFile" :class="baseStyles.icon()" />
             <PreparationIndicator v-else-if="tab.isPreparing" :progress="tab.preparationProgress" />
             <AgentTabIndicator v-else-if="tab.agent" :activity="tab.agent" :kind="tab.fileKind" />
             <component
@@ -190,7 +190,7 @@ function onClose(e: MouseEvent, tabId: string) {
               v-else-if="tab.fileKind"
               :class="baseStyles.icon()"
             />
-            <icon-lucide-file v-else :class="baseStyles.icon()" />
+            <icon-tabler-file v-else :class="baseStyles.icon()" />
             <span v-if="!tab.isHome" :class="baseStyles.label()">{{
               tab.isNewFile ? files.newTab : tab.name
             }}</span>
@@ -212,7 +212,7 @@ function onClose(e: MouseEvent, tabId: string) {
               tabindex="-1"
               @click="onClose($event, tab.id)"
             >
-              <icon-lucide-x :class="baseStyles.closeIcon()" />
+              <icon-tabler-x :class="baseStyles.closeIcon()" />
             </button>
           </Tip>
         </div>
@@ -236,12 +236,12 @@ function onClose(e: MouseEvent, tabId: string) {
       :data-start="!overflowEnd || undefined"
       @click="scrollTowardHidden"
     >
-      <icon-lucide-chevron-right
+      <icon-tabler-chevron-right
         v-if="overflowEnd"
         data-direction="reading"
         :class="baseStyles.scrollIcon()"
       />
-      <icon-lucide-chevron-left v-else data-direction="reading" :class="baseStyles.scrollIcon()" />
+      <icon-tabler-chevron-left v-else data-direction="reading" :class="baseStyles.scrollIcon()" />
     </button>
     <Tip :label="files.newTab" side="bottom">
       <button
@@ -251,7 +251,7 @@ function onClose(e: MouseEvent, tabId: string) {
         :class="baseStyles.newTab()"
         @click="createNewTab"
       >
-        <icon-lucide-plus :class="baseStyles.newIcon()" />
+        <icon-tabler-plus :class="baseStyles.newIcon()" />
       </button>
     </Tip>
     <WindowControls

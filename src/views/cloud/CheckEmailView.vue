@@ -44,7 +44,7 @@ async function sendAgain() {
     :heading="messages.checkEmailTitle"
     :description="messages.checkEmailDescription({ email })"
   >
-    <template #icon><icon-lucide-mail-check class="size-6" /></template>
+    <template #icon><icon-tabler-mail-check class="size-6" /></template>
     <AppAlert v-if="error" tone="error" :heading="messages.errorTitle" :description="error" />
     <template #actions>
       <AppButton

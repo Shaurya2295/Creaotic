@@ -1,9 +1,9 @@
 <script setup lang="ts">
 import { tv } from 'tailwind-variants'
 import { computed } from 'vue'
-import IconBan from '~icons/lucide/ban'
-import IconMinus from '~icons/lucide/minus'
-import IconSeparator from '~icons/lucide/separator-horizontal'
+import IconBan from '~icons/tabler/ban'
+import IconMinus from '~icons/tabler/minus'
+import IconSeparator from '~icons/tabler/separator-horizontal'
 
 import type { FigJamColorName, FigJamLineStyle } from '@open-pencil/scene-graph/figjam'
 import { useMessages } from '@open-pencil/vue/i18n'
@@ -40,7 +40,7 @@ const options = computed<ToolbarOption<FigJamLineStyle>[]>(() => [
 <template>
   <ToolbarMenu :label="figjam.lineStyle" property="toolbar-line-style">
     <template #trigger>
-      <icon-lucide-menu class="size-4" />
+      <icon-tabler-menu class="size-4" />
     </template>
     <div :class="styles.group()">
       <ToolbarOptions

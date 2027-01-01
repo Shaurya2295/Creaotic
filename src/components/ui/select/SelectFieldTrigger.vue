@@ -23,6 +23,6 @@ const styles = computed(() => useSelectFieldTriggerUI({ labelled: Boolean(text) 
   <!-- The field around it scrubs on pointer down and steps on arrow keys; the button does neither. -->
   <SelectTrigger :aria-label="label" :class="styles.root" @pointerdown.stop @keydown.stop>
     <span v-if="text">{{ text }}</span>
-    <icon-lucide-chevron-down :class="styles.chevron" />
+    <icon-tabler-chevron-down :class="styles.chevron" />
   </SelectTrigger>
 </template>

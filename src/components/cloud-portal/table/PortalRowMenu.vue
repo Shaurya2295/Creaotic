@@ -38,7 +38,7 @@ const menuUI = menu()
   <AppDropdownMenuRoot :modal="false">
     <DropdownMenuTrigger as-child>
       <IconButton v-if="look === 'icon'" :label="label" :disabled="disabled || !items.length">
-        <icon-lucide-ellipsis class="size-3.5" />
+        <icon-tabler-dots class="size-3.5" />
       </IconButton>
       <AppButton
         v-else
@@ -47,7 +47,7 @@ const menuUI = menu()
         :aria-label="label"
         :disabled="disabled || !items.length"
       >
-        <icon-lucide-ellipsis class="size-3.5" />
+        <icon-tabler-dots class="size-3.5" />
       </AppButton>
     </DropdownMenuTrigger>
     <DropdownMenuPortal>

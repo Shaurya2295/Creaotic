@@ -4,8 +4,8 @@ import { AnimatePresence, motion } from 'motion-v'
 import { ToolbarRoot } from 'reka-ui'
 import { tv } from 'tailwind-variants'
 import { computed, shallowRef, useTemplateRef, watch } from 'vue'
-import IconChevronLeft from '~icons/lucide/chevron-left'
-import IconChevronRight from '~icons/lucide/chevron-right'
+import IconChevronLeft from '~icons/tabler/chevron-left'
+import IconChevronRight from '~icons/tabler/chevron-right'
 
 import type { EditorToolDef, Tool } from '@open-pencil/core'
 import {

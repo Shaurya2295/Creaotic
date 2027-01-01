@@ -46,7 +46,7 @@ const { available, updating, updateSelectedInstance } = useInstanceUpdate(
           :disabled="updating"
           :aria-label="libraryMessages.updateSelectedInstance"
         >
-          <icon-lucide-refresh-cw
+          <icon-tabler-refresh
             :data-loading="updating"
             class="size-3.5 data-[loading=true]:animate-spin motion-reduce:data-[loading=true]:animate-none"
           />

@@ -66,7 +66,7 @@ const playback = computed({
     <PopoverTrigger as-child>
       <ToolbarButton as-child>
         <IconButton :label="text.timelineSettings" :disabled="!frame">
-          <icon-lucide-settings-2 class="size-3.5" />
+          <icon-tabler-settings-2 class="size-3.5" />
         </IconButton>
       </ToolbarButton>
     </PopoverTrigger>
@@ -82,7 +82,7 @@ const playback = computed({
           <h3 :class="styles.settingsTitle()">{{ text.timelineTitle }}</h3>
           <PopoverClose as-child>
             <AppButton :aria-label="common.close" class="ms-auto">
-              <icon-lucide-x class="size-3.5" />
+              <icon-tabler-x class="size-3.5" />
             </AppButton>
           </PopoverClose>
         </div>
@@ -99,18 +99,18 @@ const playback = computed({
               @commit="setDuration"
               @cancel="liveDuration = null"
             >
-              <template #icon><icon-lucide-clock class="size-3.5" /></template>
+              <template #icon><icon-tabler-clock class="size-3.5" /></template>
             </NumberField>
           </PanelFieldGroup>
           <PanelFieldGroup :label="text.playback">
             <SegmentedControl v-model="playback" :options="playbackOptions" :label="text.playback">
               <template #option="{ option }">
-                <icon-lucide-arrow-right-to-line
+                <icon-tabler-arrow-bar-to-right
                   v-if="option.value === 'once'"
                   data-direction="physical"
                   class="size-3.5"
                 />
-                <icon-lucide-repeat v-else class="size-3.5" />
+                <icon-tabler-repeat v-else class="size-3.5" />
               </template>
             </SegmentedControl>
           </PanelFieldGroup>

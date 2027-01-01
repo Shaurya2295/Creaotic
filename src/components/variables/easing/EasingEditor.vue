@@ -206,7 +206,7 @@ const physicsFields = computed(() => {
       </AppSelect>
       <!-- As tall as the preset select beside it. -->
       <IconButton :label="text.close" size="sm" @click="emit('close')">
-        <icon-lucide-x class="size-3.5" />
+        <icon-tabler-x class="size-3.5" />
       </IconButton>
     </div>
     <SegmentedControl v-model="kind" :label="text.kind" :options="kindOptions" />
@@ -222,7 +222,7 @@ const physicsFields = computed(() => {
         @change="commitBezier"
       />
       <IconButton :label="text.flipCurve" data-test-id="easing-flip" @click="flip">
-        <icon-lucide-flip-horizontal-2 class="size-3.5" />
+        <icon-tabler-flip-horizontal class="size-3.5" />
       </IconButton>
     </div>
     <template v-else-if="spring">

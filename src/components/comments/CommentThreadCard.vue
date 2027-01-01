@@ -84,13 +84,13 @@ defineExpose({ focus: () => composer.value?.focus() })
     :class="ui.threadCard()"
   >
     <PanelHeader>
-      <template #icon><icon-lucide-message-circle class="size-3.5" /></template>
+      <template #icon><icon-tabler-message-circle class="size-3.5" /></template>
       {{ messages.comment }}
       <template #actions>
         <AppDropdownMenuRoot v-if="$slots.menu" :modal="false">
           <DropdownMenuTrigger as-child>
             <IconButton :label="messages.moreActions">
-              <icon-lucide-ellipsis class="size-3.5" />
+              <icon-tabler-dots class="size-3.5" />
             </IconButton>
           </DropdownMenuTrigger>
           <DropdownMenuPortal>
@@ -108,11 +108,11 @@ defineExpose({ focus: () => composer.value?.focus() })
           data-command="comment-resolve"
           @click="emit('resolve', thread.id, !thread.resolved)"
         >
-          <icon-lucide-circle-check-big v-if="thread.resolved" class="size-3.5" />
-          <icon-lucide-circle-check v-else class="size-3.5" />
+          <icon-tabler-circle-check v-if="thread.resolved" class="size-3.5" />
+          <icon-tabler-circle-check v-else class="size-3.5" />
         </IconButton>
         <IconButton :label="common.close" @click="emit('close')">
-          <icon-lucide-x class="size-3.5" />
+          <icon-tabler-x class="size-3.5" />
         </IconButton>
       </template>
     </PanelHeader>
@@ -137,7 +137,7 @@ defineExpose({ focus: () => composer.value?.focus() })
             :label="messages.deleteReply"
             @click="emit('deleteReply', thread.id, entry.id)"
           >
-            <icon-lucide-trash-2 class="size-3" />
+            <icon-tabler-trash class="size-3" />
           </IconButton>
         </template>
       </CommentMessage>

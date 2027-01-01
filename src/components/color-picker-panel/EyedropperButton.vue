@@ -56,6 +56,6 @@ onScopeDispose(() => {
     data-test-id="color-eyedropper"
     @click="pick"
   >
-    <icon-lucide-pipette class="size-3.5" />
+    <icon-tabler-color-picker class="size-3.5" />
   </IconButton>
 </template>

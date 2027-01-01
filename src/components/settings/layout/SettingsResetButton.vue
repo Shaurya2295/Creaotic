@@ -26,6 +26,6 @@ const settings = useMessages('settings')
     data-settings-reset
     @click.prevent="emit('reset')"
   >
-    <icon-lucide-rotate-ccw class="size-3.5" />
+    <icon-tabler-rotate-2 class="size-3.5" />
   </IconButton>
 </template>

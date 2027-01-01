@@ -78,14 +78,14 @@ const hiddenCount = computed(() => group.count - group.rows.length)
       <AppDropdownMenuRoot v-model:open="menuOpen" :modal="false">
         <DropdownMenuTrigger as-child>
           <IconButton size="xs" :label="messages.ruleActions">
-            <icon-lucide-ellipsis class="size-3.5" />
+            <icon-tabler-dots class="size-3.5" />
           </IconButton>
         </DropdownMenuTrigger>
         <DropdownMenuPortal>
           <DropdownMenuContent side="bottom" align="end" :side-offset="4" :class="menuCls.content">
             <MenuScrollArea>
               <DropdownMenuItem :class="itemCls" @select="emit('turnOff')">
-                <icon-lucide-eye-off class="size-3.5 text-muted" aria-hidden="true" />
+                <icon-tabler-eye-off class="size-3.5 text-muted" aria-hidden="true" />
                 {{ messages.turnOffRule }}
               </DropdownMenuItem>
             </MenuScrollArea>

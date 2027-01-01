@@ -64,7 +64,7 @@ watch(
     >
       <span :class="styles.preview()">
         <img v-if="previewURL" :src="previewURL" alt="" :class="styles.image()" />
-        <icon-lucide-file-image v-else :class="styles.fallback()" />
+        <icon-tabler-photo v-else :class="styles.fallback()" />
       </span>
       <span :class="styles.body()">
         <span data-slot="name" :class="styles.name()">{{ store.state.documentName }}</span>

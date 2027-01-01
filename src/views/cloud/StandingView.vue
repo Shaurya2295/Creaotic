@@ -33,8 +33,8 @@ async function signOut() {
     :description="pending ? messages.pendingDescription({ email }) : messages.closedDescription"
   >
     <template #icon>
-      <icon-lucide-clock v-if="pending" class="size-6" />
-      <icon-lucide-ban v-else class="size-6" />
+      <icon-tabler-clock v-if="pending" class="size-6" />
+      <icon-tabler-ban v-else class="size-6" />
     </template>
     <p v-if="pending && hiddenEmail" class="text-center text-xs text-muted">
       {{ messages.pendingHiddenEmail }}

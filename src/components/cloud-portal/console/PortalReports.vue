@@ -144,7 +144,7 @@ defineExpose({ reload: reports.reload })
     :empty-label="messages.noReports"
     :empty-description="messages.noReportsDescription"
   >
-    <template #icon><icon-lucide-flag class="size-5" /></template>
+    <template #icon><icon-tabler-flag class="size-5" /></template>
   </PortalTable>
   <PortalContentConfirm :pending="pending" @confirm="confirm" @cancel="pending = null" />
 </template>

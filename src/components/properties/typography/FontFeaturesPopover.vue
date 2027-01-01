@@ -146,7 +146,7 @@ const groups = computed(() => {
       ]"
     >
       <span>{{ typography.moreFeatures }}</span>
-      <icon-lucide-chevron-right data-direction="reading" class="size-3.5" />
+      <icon-tabler-chevron-right data-direction="reading" class="size-3.5" />
     </PopoverTrigger>
     <PopoverPortal v-if="portalActive">
       <PopoverContent
@@ -164,7 +164,7 @@ const groups = computed(() => {
           </h3>
           <PopoverClose as-child>
             <AppButton :aria-label="common.close" class="ms-auto">
-              <icon-lucide-x class="size-3.5" />
+              <icon-tabler-x class="size-3.5" />
             </AppButton>
           </PopoverClose>
         </div>

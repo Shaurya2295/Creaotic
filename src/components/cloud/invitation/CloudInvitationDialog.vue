@@ -85,14 +85,14 @@ const target = computed(() => {
 
     <AppDialogBody v-if="state === 'loading'">
       <p :class="ui.loading()" role="status">
-        <icon-lucide-loader-circle :class="ui.spinner()" aria-hidden="true" />
+        <icon-tabler-loader-2 :class="ui.spinner()" aria-hidden="true" />
         {{ t.invitationChecking }}
       </p>
     </AppDialogBody>
 
     <AppDialogBody v-else-if="state === 'unavailable'" data-test-id="cloud-invitation-unavailable">
       <div :class="ui.unavailable()">
-        <span :class="ui.unavailableIcon()"><icon-lucide-mail-x class="size-4" /></span>
+        <span :class="ui.unavailableIcon()"><icon-tabler-mail-x class="size-4" /></span>
         <p :class="ui.unavailableDescription()">
           {{
             invitation
@@ -107,8 +107,8 @@ const target = computed(() => {
       <div :class="ui.stack()">
         <div :class="ui.document()">
           <span :class="ui.documentIcon()">
-            <icon-lucide-layers v-if="invitation.kind === 'workspace'" class="size-4" />
-            <icon-lucide-file v-else class="size-4" />
+            <icon-tabler-stack-2 v-if="invitation.kind === 'workspace'" class="size-4" />
+            <icon-tabler-file v-else class="size-4" />
           </span>
           <span :class="ui.documentBody()">
             <span :class="ui.documentName()">{{ target?.name }}</span>
@@ -161,7 +161,7 @@ const target = computed(() => {
           :disabled="state === 'accepting'"
           @click="emit('openInDesktop')"
         >
-          <template #leading><icon-lucide-monitor class="size-3.5" /></template>
+          <template #leading><icon-tabler-device-desktop class="size-3.5" /></template>
           {{ t.openInDesktopApp }}
         </AppButton>
         <AppButton variant="ghost" @click="emit('cancel')">{{ t.notNow }}</AppButton>

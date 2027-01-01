@@ -21,7 +21,7 @@ const panels = useMessages('panels')
   >
     <header class="flex h-9 shrink-0 items-center justify-between border-b border-border px-2">
       <span class="flex items-center gap-1.5 text-xs font-medium text-surface">
-        <icon-lucide-sparkles class="size-3.5" aria-hidden="true" />
+        <icon-tabler-sparkles class="size-3.5" aria-hidden="true" />
         {{ panels.ai }}
       </span>
       <IconButton
@@ -29,7 +29,7 @@ const panels = useMessages('panels')
         data-test-id="floating-chat-close"
         @click="emit('close')"
       >
-        <icon-lucide-x class="size-3.5" />
+        <icon-tabler-x class="size-3.5" />
       </IconButton>
     </header>
     <ChatPanel />

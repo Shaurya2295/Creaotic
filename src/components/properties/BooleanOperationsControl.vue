@@ -5,11 +5,11 @@ import {
   DropdownMenuPortal,
   DropdownMenuTrigger
 } from 'reka-ui'
-import IconCombine from '~icons/lucide/combine'
-import IconCopyMinus from '~icons/lucide/copy-minus'
-import IconCopyX from '~icons/lucide/copy-x'
-import IconListCollapse from '~icons/lucide/list-collapse'
-import IconSquaresIntersect from '~icons/lucide/squares-intersect'
+import IconCombine from '~icons/tabler/layers-union'
+import IconCopyMinus from '~icons/tabler/copy-minus'
+import IconCopyX from '~icons/tabler/copy-x'
+import IconListCollapse from '~icons/tabler/layout-list'
+import IconSquaresIntersect from '~icons/tabler/layers-intersect'
 
 import {
   editorCommandMetadata,

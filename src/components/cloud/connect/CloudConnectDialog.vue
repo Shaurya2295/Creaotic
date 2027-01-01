@@ -190,7 +190,7 @@ function submitAccount(credentials: CloudAccountCredentials) {
         @update:model-value="chooseKind"
       >
         <RadioGroupItem value="official" :class="ui.choice()">
-          <span :class="ui.choiceIcon()"><icon-lucide-cloud class="size-4" /></span>
+          <span :class="ui.choiceIcon()"><icon-tabler-cloud class="size-4" /></span>
           <span :class="ui.choiceBody()">
             <span :class="ui.choiceLabel()">{{ t.productName }}</span>
             <span :class="ui.choiceDescription()">{{
@@ -200,7 +200,7 @@ function submitAccount(credentials: CloudAccountCredentials) {
           <span :class="ui.choiceMark()" aria-hidden="true" />
         </RadioGroupItem>
         <RadioGroupItem value="self-hosted" :class="ui.choice()">
-          <span :class="ui.choiceIcon()"><icon-lucide-server class="size-4" /></span>
+          <span :class="ui.choiceIcon()"><icon-tabler-server class="size-4" /></span>
           <span :class="ui.choiceBody()">
             <span :class="ui.choiceLabel()">{{ t.selfHostedLabel }}</span>
             <span :class="ui.choiceDescription()">{{ t.selfHostedDescription }}</span>
@@ -226,11 +226,11 @@ function submitAccount(credentials: CloudAccountCredentials) {
           :disabled="step === 'checking'"
           :aria-invalid="error ? true : undefined"
         >
-          <template #leading><icon-lucide-globe class="size-3.5" /></template>
+          <template #leading><icon-tabler-globe class="size-3.5" /></template>
         </AppInput>
       </form>
       <p v-else-if="!choosing && step === 'checking'" :class="ui.deviceStatus()" role="status">
-        <icon-lucide-loader-circle :class="ui.spinner()" aria-hidden="true" />
+        <icon-tabler-loader-2 :class="ui.spinner()" aria-hidden="true" />
         {{ t.checkingServer }}
       </p>
       <AppAlert
@@ -265,13 +265,13 @@ function submitAccount(credentials: CloudAccountCredentials) {
             @click="emit('signIn', method)"
           >
             <template #leading>
-              <icon-lucide-mail v-if="method === 'email'" class="size-4 text-surface" />
+              <icon-tabler-mail v-if="method === 'email'" class="size-4 text-surface" />
               <CloudProviderLogo v-else :provider="method" class="size-4 text-surface" />
             </template>
             {{ methodLabel(method) }}
             <template #trailing>
-              <icon-lucide-arrow-up-right v-if="desktop" class="size-3.5" />
-              <icon-lucide-chevron-right data-direction="reading" v-else class="size-3.5" />
+              <icon-tabler-arrow-up-right v-if="desktop" class="size-3.5" />
+              <icon-tabler-chevron-right data-direction="reading" v-else class="size-3.5" />
             </template>
           </AppActionRow>
         </div>
@@ -310,7 +310,7 @@ function submitAccount(credentials: CloudAccountCredentials) {
     <AppDialogBody v-else-if="step === 'verify'">
       <div :class="ui.stack()">
         <div :class="ui.verify()">
-          <span :class="ui.verifyIcon()"><icon-lucide-mail-check class="size-5" /></span>
+          <span :class="ui.verifyIcon()"><icon-tabler-mail-check class="size-5" /></span>
           <p :class="ui.verifyText()">{{ t.verifyNote }}</p>
         </div>
         <AppAlert
@@ -338,7 +338,7 @@ function submitAccount(credentials: CloudAccountCredentials) {
           look="code"
         />
         <p :class="ui.deviceStatus()" role="status">
-          <icon-lucide-loader-circle :class="ui.spinner()" aria-hidden="true" />
+          <icon-tabler-loader-2 :class="ui.spinner()" aria-hidden="true" />
           {{ t.deviceWaiting({ duration: device.expiresIn }) }}
         </p>
       </div>
@@ -351,7 +351,7 @@ function submitAccount(credentials: CloudAccountCredentials) {
       <AppButton v-else @click="emit('cancel')">{{ common.cancel }}</AppButton>
 
       <AppButton v-if="step === 'device'" variant="outline" @click="emit('reopenBrowser')">
-        <template #leading><icon-lucide-external-link class="size-3.5" /></template>
+        <template #leading><icon-tabler-external-link class="size-3.5" /></template>
         {{ t.openBrowserAgain }}
       </AppButton>
       <AppButton

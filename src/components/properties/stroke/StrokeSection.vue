@@ -141,12 +141,12 @@ function onToggleSides(nodes: readonly SceneNode[]) {
         >
           <template #trigger>
             <IconButton :label="strokeText.strokeStyle" data-property="stroke-style"
-              ><icon-lucide-layout-grid class="size-3.5"
+              ><icon-tabler-layout-grid class="size-3.5"
             /></IconButton>
           </template>
         </AppSelect>
         <IconButton :label="panels.addStroke" @click="actions.add(strokeCtx.defaultStroke)">
-          <icon-lucide-plus class="size-3.5" />
+          <icon-tabler-plus class="size-3.5" />
         </IconButton>
       </template>
 
@@ -301,7 +301,7 @@ function onToggleSides(nodes: readonly SceneNode[]) {
           data-property="stroke-sides"
           @click="onToggleSides(selectedNodes)"
         >
-          <icon-lucide-layout-grid class="size-3.5" />
+          <icon-tabler-layout-grid class="size-3.5" />
         </IconButton>
       </div>
 

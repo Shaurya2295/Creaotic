@@ -32,7 +32,7 @@ const messages = useMessages('panels/libraries/project-components')
     ]"
   >
     <span class="relative flex size-4 shrink-0 items-center justify-center">
-      <icon-lucide-braces
+      <icon-tabler-braces
         :class="[
           'size-3.5 text-component group-focus-within/component:opacity-0 group-hover/component:opacity-0',
           selecting && 'opacity-0'

@@ -103,7 +103,7 @@ function listStopClass(active: boolean) {
             data-test-id="fill-picker-add-stop"
             @click="root.actions.addStop"
           >
-            <icon-lucide-plus class="size-3" />
+            <icon-tabler-plus class="size-3" />
           </IconButton>
         </div>
         <GradientEditorStop
@@ -163,7 +163,7 @@ function listStopClass(active: boolean) {
             :label="editor.removeGradientStop"
             @click.stop="s.actions.remove"
           >
-            <icon-lucide-minus class="size-3" />
+            <icon-tabler-minus class="size-3" />
           </IconButton>
         </GradientEditorStop>
       </div>

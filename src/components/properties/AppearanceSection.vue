@@ -108,7 +108,7 @@ function blendModeGroups(value: BlendMode | typeof MIXED) {
             @cancel="actions.cancelProp('opacity')"
           >
             <template #icon>
-              <icon-lucide-blend class="size-3" />
+              <icon-tabler-blend-mode class="size-3" />
             </template>
           </VariableNumberField>
           <NumberField
@@ -124,7 +124,7 @@ function blendModeGroups(value: BlendMode | typeof MIXED) {
             @cancel="actions.cancelProp('opacity')"
           >
             <template #icon>
-              <icon-lucide-blend class="size-3" />
+              <icon-tabler-blend-mode class="size-3" />
             </template>
           </NumberField>
         </PanelFieldGroup>
@@ -146,7 +146,7 @@ function blendModeGroups(value: BlendMode | typeof MIXED) {
             @cancel="actions.cancelUniformRadius"
           >
             <template #icon>
-              <icon-lucide-square-round-corner class="size-3" />
+              <icon-tabler-border-radius class="size-3" />
             </template>
           </VariableNumberField>
           <NumberField
@@ -161,7 +161,7 @@ function blendModeGroups(value: BlendMode | typeof MIXED) {
             @cancel="actions.cancelUniformRadius"
           >
             <template #icon>
-              <icon-lucide-square-round-corner class="size-3" />
+              <icon-tabler-border-radius class="size-3" />
             </template>
           </NumberField>
         </PanelFieldGroup>
@@ -183,7 +183,7 @@ function blendModeGroups(value: BlendMode | typeof MIXED) {
             :disabled="cornerRadiusDisabled"
             @click="actions.toggleIndependentCorners"
           >
-            <icon-lucide-square-round-corner class="size-3" />
+            <icon-tabler-border-radius class="size-3" />
           </IconButton>
         </template>
       </PanelGrid>
@@ -256,7 +256,7 @@ function blendModeGroups(value: BlendMode | typeof MIXED) {
               active
               @click="actions.toggleIndependentCorners"
             >
-              <icon-lucide-square-round-corner class="size-3" />
+              <icon-tabler-border-radius class="size-3" />
             </IconButton>
           </template>
         </PanelGrid>
@@ -275,7 +275,7 @@ function blendModeGroups(value: BlendMode | typeof MIXED) {
             @cancel="actions.cancelProp('pointCount')"
           >
             <template #icon>
-              <icon-lucide-asterisk class="size-3" />
+              <icon-tabler-asterisk class="size-3" />
             </template>
           </NumberField>
         </PanelFieldGroup>
@@ -295,7 +295,7 @@ function blendModeGroups(value: BlendMode | typeof MIXED) {
             @cancel="actions.cancelProp('starInnerRadius')"
           >
             <template #icon>
-              <icon-lucide-star class="size-3" />
+              <icon-tabler-star class="size-3" />
             </template>
           </NumberField>
         </PanelFieldGroup>

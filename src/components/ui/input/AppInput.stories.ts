@@ -1,6 +1,6 @@
 import { computed, ref } from 'vue'
-import IconSearch from '~icons/lucide/search'
-import IconX from '~icons/lucide/x'
+import IconSearch from '~icons/tabler/search'
+import IconX from '~icons/tabler/x'
 
 import { inputTheme } from '@open-pencil/theme'
 

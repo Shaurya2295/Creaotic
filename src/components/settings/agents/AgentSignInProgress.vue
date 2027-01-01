@@ -28,7 +28,7 @@ function submit() {
 <template>
   <div :class="styles.signIn()">
     <p role="status" :class="styles.status()">
-      <icon-lucide-loader-2 :class="styles.spinner()" aria-hidden="true" />
+      <icon-tabler-loader-2 :class="styles.spinner()" aria-hidden="true" />
       {{ ai.aiSetupAgentSignInBrowser }}
     </p>
     <SettingsLink v-if="account.signInURL" :href="account.signInURL">

@@ -45,7 +45,7 @@ const setFor = computed(() =>
         data-test-id="status-edit"
         @click="openStatusesDialog(store)"
       >
-        <icon-lucide-settings-2 class="size-3.5" />
+        <icon-tabler-settings-2 class="size-3.5" />
       </IconButton>
       <IconButton
         v-if="hasStatus"
@@ -53,7 +53,7 @@ const setFor = computed(() =>
         data-test-id="status-remove"
         @click="remove"
       >
-        <icon-lucide-minus class="size-3.5" />
+        <icon-tabler-minus class="size-3.5" />
       </IconButton>
       <AppSelect
         v-else-if="eligible.length > 0"
@@ -64,7 +64,7 @@ const setFor = computed(() =>
       >
         <template #trigger>
           <IconButton :label="messages.addStatus" data-test-id="status-add">
-            <icon-lucide-plus class="size-3.5" />
+            <icon-tabler-plus class="size-3.5" />
           </IconButton>
         </template>
         <template #option="{ option }">

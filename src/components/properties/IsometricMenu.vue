@@ -55,7 +55,7 @@ function closed(event: Event) {
   <AppDropdownMenuRoot v-model:open="popupOpen">
     <DropdownMenuTrigger as-child>
       <IconButton :label="panels.isometric" size="xs" :active="face !== null">
-        <icon-lucide-box class="size-3.5" />
+        <icon-tabler-box class="size-3.5" />
       </IconButton>
     </DropdownMenuTrigger>
     <DropdownMenuPortal v-if="portalActive">
@@ -76,7 +76,7 @@ function closed(event: Event) {
               @select="emit('select', item.face)"
             >
               <DropdownMenuItemIndicator class="absolute inset-s-2">
-                <icon-lucide-check class="size-3.5" />
+                <icon-tabler-check class="size-3.5" />
               </DropdownMenuItemIndicator>
               <component :is="ISOMETRIC_FACE_ICONS[item.face]" class="size-3.5" />
               {{ commands[item.label] }}
@@ -84,7 +84,7 @@ function closed(event: Event) {
           </DropdownMenuRadioGroup>
           <DropdownMenuSeparator :class="menuCls.separator" />
           <DropdownMenuItem :class="itemCls" :disabled="!skewed" @select="emit('select', null)">
-            <icon-lucide-square class="size-3.5" />
+            <icon-tabler-square class="size-3.5" />
             {{ commands.isometricFlat }}
           </DropdownMenuItem>
           <DropdownMenuItem v-if="!skewShown" :class="itemCls" @select="wantsSkew = true">

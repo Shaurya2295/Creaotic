@@ -22,7 +22,7 @@ watch(input, (element) => {
 
 <template>
   <div :class="ui.row">
-    <icon-lucide-file :class="ui.icon" />
+    <icon-tabler-file :class="ui.icon" />
     <input
       ref="input"
       data-test-id="pages-item-input"

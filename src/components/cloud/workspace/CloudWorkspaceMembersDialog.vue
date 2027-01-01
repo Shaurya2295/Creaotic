@@ -264,7 +264,7 @@ function invite() {
                   size="sm"
                   variant="outline"
                 >
-                  <template #icon><icon-lucide-link aria-hidden="true" /></template>
+                  <template #icon><icon-tabler-link aria-hidden="true" /></template>
                 </AppCopyButton>
               </div>
             </section>
@@ -278,7 +278,7 @@ function invite() {
                 :placeholder="t.searchMembers"
                 :aria-label="t.searchMembers"
               >
-                <template #leading><icon-lucide-search class="size-3.5" /></template>
+                <template #leading><icon-tabler-search class="size-3.5" /></template>
               </AppInput>
               <p v-if="loading" :class="ui.note()" role="status">{{ t.membersLoading }}</p>
               <p v-else-if="search.trim() && shownMembers.length === 0" :class="ui.note()">
@@ -315,7 +315,7 @@ function invite() {
           <AppTabsContent v-if="canManage" value="invited" :class="[ui.stack(), 'pt-4']">
             <ul v-if="invitations.length" :class="ui.list()">
               <li v-for="invitation in invitations" :key="invitation.id" :class="ui.row()">
-                <span :class="ui.pendingIcon()"><icon-lucide-mail class="size-3.5" /></span>
+                <span :class="ui.pendingIcon()"><icon-tabler-mail class="size-3.5" /></span>
                 <span :class="ui.person()">
                   <span :class="ui.personName()">{{ invitation.email }}</span>
                   <span :class="ui.personDetail()">{{ invitationDetail(invitation) }}</span>
@@ -330,7 +330,7 @@ function invite() {
                     :copied-label="common.copied"
                   >
                     <template #icon
-                      ><icon-lucide-link class="size-3" aria-hidden="true"
+                      ><icon-tabler-link class="size-3" aria-hidden="true"
                     /></template>
                   </AppCopyButton>
                 </template>
@@ -360,7 +360,7 @@ function invite() {
               :label="t.noInvitations"
               :description="t.noInvitationsDescription"
             >
-              <template #icon><icon-lucide-mail class="size-5" /></template>
+              <template #icon><icon-tabler-mail class="size-5" /></template>
             </AppPlaceholder>
           </AppTabsContent>
 

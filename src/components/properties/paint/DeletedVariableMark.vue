@@ -15,7 +15,7 @@ const { label } = defineProps<{ label: string }>()
       role="img"
       :aria-label="label"
     >
-      <icon-lucide-circle-question-mark class="size-4" aria-hidden="true" />
+      <icon-tabler-help-circle class="size-4" aria-hidden="true" />
     </span>
   </Tip>
 </template>

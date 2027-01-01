@@ -139,6 +139,6 @@ defineExpose({ reload: emails.reload })
     :empty-label="messages.noEmailFound"
     :empty-description="messages.noEmailFoundDescription"
   >
-    <template #icon><icon-lucide-mail class="size-5" /></template>
+    <template #icon><icon-tabler-mail class="size-5" /></template>
   </PortalTable>
 </template>

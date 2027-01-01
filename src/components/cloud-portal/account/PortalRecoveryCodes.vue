@@ -56,7 +56,7 @@ function downloadCodes() {
           @copied="saved = true"
         />
         <AppButton variant="ghost" @click="downloadCodes">
-          <template #leading><icon-lucide-download class="size-3.5" /></template>
+          <template #leading><icon-tabler-download class="size-3.5" /></template>
           {{ messages.downloadCodes }}
         </AppButton>
       </template>

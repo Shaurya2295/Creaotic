@@ -98,5 +98,5 @@ const style = computed(() => (width.value ? { width: `${width.value}px` } : unde
       scale ? 'max-h-full max-w-full object-contain' : 'max-h-[60vh] max-w-[80%] object-contain'
     "
   />
-  <icon-lucide-loader-2 v-else class="size-5 animate-spin motion-reduce:animate-none text-muted" />
+  <icon-tabler-loader-2 v-else class="size-5 animate-spin motion-reduce:animate-none text-muted" />
 </template>

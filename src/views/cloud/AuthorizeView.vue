@@ -130,7 +130,7 @@ const app = computed(() =>
     :heading="messages.errorTitle"
     :description="lookupError"
   >
-    <template #icon><icon-lucide-cloud-off class="size-6" /></template>
+    <template #icon><icon-tabler-cloud-off class="size-6" /></template>
     <template #actions>
       <AppButton size="lg" variant="outline" class="w-full" @click="look">
         {{ messages.tryAgain }}
@@ -143,6 +143,6 @@ const app = computed(() =>
     :heading="appMessages.authorizeExpiredTitle"
     :description="appMessages.authorizeExpiredDescription"
   >
-    <template #icon><icon-lucide-timer-off class="size-6" /></template>
+    <template #icon><icon-tabler-clock-off class="size-6" /></template>
   </PortalNotice>
 </template>

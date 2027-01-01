@@ -6,9 +6,9 @@ const { kind } = defineProps<{ kind: AgentModeKind | null }>()
 </script>
 
 <template>
-  <icon-lucide-file-pen v-if="kind === 'edits'" aria-hidden="true" />
-  <icon-lucide-list-checks v-else-if="kind === 'plan'" aria-hidden="true" />
-  <icon-lucide-eye v-else-if="kind === 'reads'" aria-hidden="true" />
-  <icon-lucide-shield-alert v-else-if="kind === 'never-asks'" aria-hidden="true" />
-  <icon-lucide-shield v-else aria-hidden="true" />
+  <icon-tabler-file-pencil v-if="kind === 'edits'" aria-hidden="true" />
+  <icon-tabler-list-check v-else-if="kind === 'plan'" aria-hidden="true" />
+  <icon-tabler-eye v-else-if="kind === 'reads'" aria-hidden="true" />
+  <icon-tabler-shield-exclamation v-else-if="kind === 'never-asks'" aria-hidden="true" />
+  <icon-tabler-shield v-else aria-hidden="true" />
 </template>

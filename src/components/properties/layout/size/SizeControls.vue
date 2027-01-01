@@ -62,7 +62,7 @@ const visibleSizeLimits = computed(() =>
         data-test-id="aspect-ratio-lock"
         @click="ctx.toggleAspectRatioLock"
       >
-        <icon-lucide-proportions class="size-3" />
+        <icon-tabler-aspect-ratio class="size-3" />
       </IconButton>
     </template>
   </PanelGrid>

@@ -91,7 +91,7 @@ const menuUI = computed(() =>
         >
           <span v-if="view === 'grid'" data-slot="preview" :class="styles.preview()">
             <img v-if="previewURL" :src="previewURL" alt="" :class="styles.image()" />
-            <icon-lucide-file-image v-else :class="styles.fallback()" />
+            <icon-tabler-photo v-else :class="styles.fallback()" />
           </span>
           <component
             :is="DOCUMENT_KIND_ICONS[kind]"
@@ -99,7 +99,7 @@ const menuUI = computed(() =>
             :class="styles.icon()"
             aria-hidden="true"
           />
-          <icon-lucide-file-image v-else :class="styles.icon()" />
+          <icon-tabler-photo v-else :class="styles.icon()" />
           <span data-slot="body" :class="styles.body()">
             <span data-slot="title" :class="styles.title()">
               <component
@@ -127,7 +127,7 @@ const menuUI = computed(() =>
             data-test-id="home-document-actions"
             :class="iconButton({ size: 'xs', class: styles.menuTrigger() })"
           >
-            <icon-lucide-ellipsis class="size-3.5" />
+            <icon-tabler-dots class="size-3.5" />
           </DropdownMenuTrigger>
           <DropdownMenuPortal>
             <DropdownMenuContent align="end" :side-offset="4" :class="menuUI.content">
@@ -137,8 +137,8 @@ const menuUI = computed(() =>
                   data-test-id="home-document-delete"
                   @select="emit('delete')"
                 >
-                  <icon-lucide-trash-2 v-if="menu.destructive !== false" :class="menuUI.icon" />
-                  <icon-lucide-x v-else :class="menuUI.icon" />
+                  <icon-tabler-trash v-if="menu.destructive !== false" :class="menuUI.icon" />
+                  <icon-tabler-x v-else :class="menuUI.icon" />
                   {{ menu.delete }}
                 </DropdownMenuItem>
               </MenuScrollArea>
@@ -150,8 +150,8 @@ const menuUI = computed(() =>
         <ContextMenuContent :class="menuUI.content">
           <MenuScrollArea>
             <ContextMenuItem :class="menuUI.item" @select="emit('delete')">
-              <icon-lucide-trash-2 v-if="menu.destructive !== false" :class="menuUI.icon" />
-              <icon-lucide-x v-else :class="menuUI.icon" />
+              <icon-tabler-trash v-if="menu.destructive !== false" :class="menuUI.icon" />
+              <icon-tabler-x v-else :class="menuUI.icon" />
               {{ menu.delete }}
             </ContextMenuItem>
           </MenuScrollArea>

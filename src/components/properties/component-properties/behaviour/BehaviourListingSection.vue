@@ -31,7 +31,7 @@ const kind = computed(() => labels.value.kind(listing.kind).label)
   <PanelSection :label="behaviourMessages.behaviour">
     <div class="flex flex-col gap-2" data-property="behaviour-listing">
       <div class="flex items-center gap-1.5 text-xs text-surface">
-        <icon-lucide-mouse-pointer-click class="size-3.5 shrink-0 text-component" />
+        <icon-tabler-click class="size-3.5 shrink-0 text-component" />
         <span class="min-w-0 flex-1 truncate font-medium">{{ kind }}</span>
       </div>
       <PanelFieldGroup :label="behaviourMessages.listingRole">

@@ -52,7 +52,7 @@ const chip =
       <DropdownMenuContent side="bottom" align="end" :side-offset="4" :class="menu.content">
         <MenuScrollArea>
           <DropdownMenuItem :class="item" @select="binding.goToProperty()">
-            <icon-lucide-crosshair :class="menu.icon" />
+            <icon-tabler-crosshair :class="menu.icon" />
             {{ panels.goToComponentProperty }}
           </DropdownMenuItem>
           <DropdownMenuItem
@@ -60,7 +60,7 @@ const chip =
             :disabled="!binding.editable.value"
             @select="binding.bind(null)"
           >
-            <icon-lucide-unlink :class="menu.icon" />
+            <icon-tabler-unlink :class="menu.icon" />
             {{ panels.detachComponentProperty }}
           </DropdownMenuItem>
         </MenuScrollArea>
@@ -79,14 +79,14 @@ const chip =
     </template>
     <template #actions>
       <IconButton :label="panels.goToComponentProperty" @click="binding.goToProperty()">
-        <icon-lucide-crosshair class="size-3.5" />
+        <icon-tabler-crosshair class="size-3.5" />
       </IconButton>
       <IconButton
         :label="panels.detachComponentProperty"
         :disabled="!binding.editable.value"
         @click="binding.bind(null)"
       >
-        <icon-lucide-unlink class="size-3.5" />
+        <icon-tabler-unlink class="size-3.5" />
       </IconButton>
     </template>
   </BoundFieldRow>

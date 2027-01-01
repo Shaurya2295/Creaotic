@@ -48,7 +48,7 @@ function actionLabel(
   </p>
 
   <p v-if="setup.scanning && !setup.checked" role="status" :class="styles.status()">
-    <icon-lucide-loader-2 :class="styles.spinner()" aria-hidden="true" />
+    <icon-tabler-loader-2 :class="styles.spinner()" aria-hidden="true" />
     {{ ai.aiSetupAgentChecking }}
   </p>
   <ul v-else :class="styles.list()">

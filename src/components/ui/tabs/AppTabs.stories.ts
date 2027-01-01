@@ -1,6 +1,6 @@
 import { ref } from 'vue'
-import IconImage from '~icons/lucide/image'
-import IconSettings from '~icons/lucide/settings'
+import IconImage from '~icons/tabler/photo'
+import IconSettings from '~icons/tabler/settings'
 
 import preview from '#storybook/preview'
 import { useArgModel } from '#storybook/stories'

@@ -29,6 +29,6 @@ function toggleWrap() {
     :active="ctx.node.layoutWrap === 'WRAP'"
     @click="toggleWrap"
   >
-    <icon-lucide-wrap-text class="size-3.5" />
+    <icon-tabler-text-wrap class="size-3.5" />
   </IconButton>
 </template>

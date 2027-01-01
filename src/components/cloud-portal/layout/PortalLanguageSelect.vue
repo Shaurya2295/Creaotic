@@ -28,9 +28,9 @@ const trigger = [
   <AppSelect v-model="language" :label="menu.language" :options="options" placement="below">
     <template #trigger>
       <button type="button" :class="trigger">
-        <icon-lucide-languages class="size-3.5" aria-hidden="true" />
+        <icon-tabler-language class="size-3.5" aria-hidden="true" />
         {{ localeLabels[locale] }}
-        <icon-lucide-chevron-down class="size-3" aria-hidden="true" />
+        <icon-tabler-chevron-down class="size-3" aria-hidden="true" />
       </button>
     </template>
   </AppSelect>

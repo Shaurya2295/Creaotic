@@ -39,12 +39,12 @@ function setJoin(value: string) {
             v-else-if="option.value === 'SQUARE'"
             class="size-3.5"
           />
-          <icon-lucide-arrow-right
+          <icon-tabler-arrow-right
             v-else-if="option.value === 'ARROW_LINES'"
             data-direction="physical"
             class="size-3"
           />
-          <icon-lucide-triangle v-else class="size-2.5" />
+          <icon-tabler-triangle v-else class="size-2.5" />
         </template>
       </SegmentedControl>
     </PanelFieldGroup>
@@ -77,7 +77,7 @@ function setJoin(value: string) {
         @commit="controls.commitMiterLimit"
         @cancel="controls.cancelMiterLimit"
       >
-        <template #icon><icon-lucide-triangle-right class="size-3" /></template>
+        <template #icon><icon-tabler-triangle class="size-3" /></template>
       </NumberField>
     </PanelFieldGroup>
   </div>

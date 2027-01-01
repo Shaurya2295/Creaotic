@@ -57,7 +57,7 @@ function select(choice: VariableModeChoice, value: string) {
   <AppDropdownMenuRoot v-if="choices.length > 0">
     <DropdownMenuTrigger as-child>
       <IconButton :label="panels.applyVariableMode" data-variable-mode-menu>
-        <icon-lucide-swatch-book class="size-3.5" />
+        <icon-tabler-palette class="size-3.5" />
       </IconButton>
     </DropdownMenuTrigger>
     <DropdownMenuPortal>
@@ -71,7 +71,7 @@ function select(choice: VariableModeChoice, value: string) {
                 :class="[menu.subTrigger, 'justify-between data-[highlighted]:bg-hover']"
               >
                 {{ choice.label }}
-                <icon-lucide-chevron-right data-direction="reading" :class="menu.icon" />
+                <icon-tabler-chevron-right data-direction="reading" :class="menu.icon" />
               </DropdownMenuSubTrigger>
               <DropdownMenuPortal>
                 <DropdownMenuSubContent :side-offset="4" :class="menu.content">
@@ -84,7 +84,7 @@ function select(choice: VariableModeChoice, value: string) {
                     >
                       <DropdownMenuRadioItem :value="AUTO_MODE" :class="item">
                         <DropdownMenuItemIndicator class="absolute inset-s-1.5">
-                          <icon-lucide-check :class="menu.icon" />
+                          <icon-tabler-check :class="menu.icon" />
                         </DropdownMenuItemIndicator>
                         {{ autoModeLabel(panels, choice) }}
                       </DropdownMenuRadioItem>
@@ -99,7 +99,7 @@ function select(choice: VariableModeChoice, value: string) {
                         :class="item"
                       >
                         <DropdownMenuItemIndicator class="absolute inset-s-1.5">
-                          <icon-lucide-check :class="menu.icon" />
+                          <icon-tabler-check :class="menu.icon" />
                         </DropdownMenuItemIndicator>
                         {{ mode.name }}
                       </DropdownMenuRadioItem>

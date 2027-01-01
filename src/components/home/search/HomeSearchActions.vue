@@ -87,7 +87,7 @@ watch(
         data-test-id="home-search-open"
         @click="openSearch"
       >
-        <icon-lucide-search class="size-4" />
+        <icon-tabler-search class="size-4" />
       </IconButton>
       <IconButton
         :label="menu.open"
@@ -96,7 +96,7 @@ watch(
         data-test-id="home-open-file"
         @click="openFileDialog"
       >
-        <icon-lucide-folder-open class="size-4" />
+        <icon-tabler-folder-open class="size-4" />
       </IconButton>
       <HomeJoinRoom compact :size="isTouch ? 'lg' : 'md'" />
     </div>
@@ -113,7 +113,7 @@ watch(
       :aria-label="files.searchFiles"
       @blur="searchOpen = false"
     >
-      <template #leading><icon-lucide-search class="size-4" /></template>
+      <template #leading><icon-tabler-search class="size-4" /></template>
     </AppInput>
     <div class="grid grid-cols-3 gap-2">
       <button
@@ -146,7 +146,7 @@ watch(
       :placeholder="files.searchRecentAndStorageFiles"
       :aria-label="files.searchFiles"
     >
-      <template #leading><icon-lucide-search class="size-4" /></template>
+      <template #leading><icon-tabler-search class="size-4" /></template>
     </AppInput>
     <div class="grid grid-cols-2 gap-2 md:contents">
       <div class="col-span-2 grid md:contents">
@@ -159,7 +159,7 @@ watch(
         data-test-id="home-open-file"
         @click="openFileDialog"
       >
-        <template #leading><icon-lucide-folder-open class="size-3.5" /></template>
+        <template #leading><icon-tabler-folder-open class="size-3.5" /></template>
         {{ menu.open }}
       </AppButton>
       <Tip

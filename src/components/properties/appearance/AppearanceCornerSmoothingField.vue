@@ -34,7 +34,7 @@ const panels = useMessages('panels')
       @cancel="emit('cancel')"
     >
       <template #icon>
-        <icon-lucide-squircle class="size-3" />
+        <icon-tabler-square-rounded class="size-3" />
       </template>
     </NumberField>
   </PanelFieldGroup>

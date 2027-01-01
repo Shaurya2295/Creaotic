@@ -2,8 +2,8 @@
 import { useEventListener } from '@vueuse/core'
 import { tv } from 'tailwind-variants'
 import { computed, ref, watch } from 'vue'
-import IconBug from '~icons/lucide/bug'
-import IconMessageSquare from '~icons/lucide/message-square'
+import IconBug from '~icons/tabler/bug'
+import IconMessageSquare from '~icons/tabler/message'
 
 import {
   REPORT_FILE_RETENTION_DAYS,
@@ -164,7 +164,7 @@ const download = (url: string) => globalThis.location.assign(url)
         aria-keyshortcuts="R"
         @click="reply"
       >
-        <template #leading><icon-lucide-reply class="size-3.5" /></template>
+        <template #leading><icon-tabler-reply class="size-3.5" /></template>
         Reply
       </AppButton>
     </div>
@@ -218,7 +218,7 @@ const download = (url: string) => globalThis.location.assign(url)
             </div>
             <div v-if="!document.expired" :class="ui.documentActions()">
               <AppButton size="sm" variant="outline" @click="emit('preview', document.url)">
-                <template #leading><icon-lucide-eye class="size-3.5" /></template>
+                <template #leading><icon-tabler-eye class="size-3.5" /></template>
                 Open read-only
               </AppButton>
               <AppButton size="sm" variant="ghost" @click="download(document.url)">
@@ -291,7 +291,7 @@ const download = (url: string) => globalThis.location.assign(url)
         <div :class="ui.links()">
           <button type="button" :class="ui.link()" @click="openURL(report.eventURL)">
             Event in PostHog
-            <icon-lucide-external-link class="size-3" data-direction="physical" />
+            <icon-tabler-external-link class="size-3" data-direction="physical" />
           </button>
           <button
             v-if="detail?.issueURL"
@@ -300,7 +300,7 @@ const download = (url: string) => globalThis.location.assign(url)
             @click="openURL(detail.issueURL)"
           >
             Issue in error tracking
-            <icon-lucide-external-link class="size-3" data-direction="physical" />
+            <icon-tabler-external-link class="size-3" data-direction="physical" />
           </button>
         </div>
       </aside>

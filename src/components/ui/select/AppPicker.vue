@@ -236,7 +236,7 @@ function select(value: AcceptableValue) {
           <slot name="actions" />
           <PopoverClose as-child>
             <IconButton :label="closeLabel">
-              <icon-lucide-x class="size-3.5" />
+              <icon-tabler-x class="size-3.5" />
             </IconButton>
           </PopoverClose>
         </div>
@@ -254,7 +254,7 @@ function select(value: AcceptableValue) {
           @keydown="moveRow"
         >
           <div :class="styles.search({ class: ui?.search })">
-            <icon-lucide-search :class="styles.searchIcon({ class: ui?.searchIcon })" />
+            <icon-tabler-search :class="styles.searchIcon({ class: ui?.searchIcon })" />
             <ListboxFilter
               v-model="query"
               auto-focus
@@ -313,7 +313,7 @@ function select(value: AcceptableValue) {
                   </span>
                 </span>
                 <slot name="trailing" :item="item" />
-                <icon-lucide-check
+                <icon-tabler-check
                   v-if="item.value === selected"
                   :class="styles.check({ class: ui?.check })"
                 />

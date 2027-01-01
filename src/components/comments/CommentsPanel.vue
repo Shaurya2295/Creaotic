@@ -69,14 +69,14 @@ function setSort(value: unknown) {
 <template>
   <section :class="ui.panel()" :aria-label="messages.comments" data-slot="comments-panel">
     <PanelHeader>
-      <template #icon><icon-lucide-messages-square class="size-3.5" /></template>
+      <template #icon><icon-tabler-messages class="size-3.5" /></template>
       {{ messages.comments }}
       <template #actions>
         <ZoomDropdown />
         <AppDropdownMenuRoot :modal="false">
           <DropdownMenuTrigger as-child>
             <IconButton :label="messages.filterAndSort" :active="filtered">
-              <icon-lucide-list-filter class="size-3.5" />
+              <icon-tabler-filter class="size-3.5" />
             </IconButton>
           </DropdownMenuTrigger>
           <DropdownMenuPortal>
@@ -115,7 +115,7 @@ function setSort(value: unknown) {
         :aria-label="messages.searchComments"
         :placeholder="messages.searchComments"
       >
-        <template #leading><icon-lucide-search class="size-3.5" /></template>
+        <template #leading><icon-tabler-search class="size-3.5" /></template>
       </AppInput>
     </div>
 
@@ -139,7 +139,7 @@ function setSort(value: unknown) {
               <AppDropdownMenuRoot :modal="false">
                 <DropdownMenuTrigger as-child>
                   <IconButton :label="messages.moreActions">
-                    <icon-lucide-ellipsis class="size-3.5" />
+                    <icon-tabler-dots class="size-3.5" />
                   </IconButton>
                 </DropdownMenuTrigger>
                 <DropdownMenuPortal>
@@ -156,8 +156,8 @@ function setSort(value: unknown) {
                 data-command="comment-resolve"
                 @click="comments.setResolved(thread.id, !thread.resolved)"
               >
-                <icon-lucide-circle-check-big v-if="thread.resolved" class="size-3.5" />
-                <icon-lucide-circle-check v-else class="size-3.5" />
+                <icon-tabler-circle-check v-if="thread.resolved" class="size-3.5" />
+                <icon-tabler-circle-check v-else class="size-3.5" />
               </IconButton>
             </template>
           </CommentListItem>

@@ -29,12 +29,12 @@ const code = useMessages('code')
         :data-test-id="`code-slot-add-${name}`"
         @click="emit('add')"
       >
-        <icon-lucide-plus class="size-3.5" />
+        <icon-tabler-plus class="size-3.5" />
       </IconButton>
     </template>
     <template #actions="{ item, icon }">
       <DropdownMenuItem :class="item" :disabled="itemCount === 0" @select="emit('selectLayers')">
-        <icon-lucide-mouse-pointer-2 :class="icon" />
+        <icon-tabler-pointer :class="icon" />
         {{ panels.selectLayers }}
       </DropdownMenuItem>
     </template>

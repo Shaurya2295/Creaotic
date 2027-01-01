@@ -2,8 +2,8 @@
 import { useIntersectionObserver } from '@vueuse/core'
 import { tv } from 'tailwind-variants'
 import { computed, nextTick, useTemplateRef, watch } from 'vue'
-import IconBug from '~icons/lucide/bug'
-import IconMessageSquare from '~icons/lucide/message-square'
+import IconBug from '~icons/tabler/bug'
+import IconMessageSquare from '~icons/tabler/message'
 
 import {
   REPORT_INBOX_FILTERS,
@@ -128,7 +128,7 @@ watch(
       placeholder="Search notes, addresses, errors, versions"
       aria-label="Search reports"
     >
-      <template #leading><icon-lucide-search class="size-3.5" /></template>
+      <template #leading><icon-tabler-search class="size-3.5" /></template>
     </AppInput>
   </div>
   <div
@@ -184,7 +184,7 @@ watch(
       label="No reports"
       :description="query ? 'Nothing matches the search.' : 'Nothing here yet.'"
     >
-      <template #icon><icon-lucide-inbox class="size-5" /></template>
+      <template #icon><icon-tabler-inbox class="size-5" /></template>
     </AppPlaceholder>
   </div>
 </template>

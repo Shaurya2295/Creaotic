@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { computed } from 'vue'
-import IconSmilePlus from '~icons/lucide/smile-plus'
+import IconSmilePlus from '~icons/tabler/mood-plus'
 
 import { useMessages } from '@open-pencil/vue/i18n'
 import { toolbarPopupSide } from '@open-pencil/vue/primitives/Toolbar'

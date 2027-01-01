@@ -50,7 +50,7 @@ const editor = useMessages('editor')
       class="ms-1"
       @click="emit('showUi')"
     >
-      <icon-lucide-sidebar class="size-3.5" />
+      <icon-tabler-layout-sidebar class="size-3.5" />
     </IconButton>
     <IconButton
       v-if="mode === 'collapsed'"
@@ -60,13 +60,13 @@ const editor = useMessages('editor')
       data-test-id="editor-toggle-chat"
       @click="emit('toggleChat')"
     >
-      <icon-lucide-sparkles class="size-3.5" />
+      <icon-tabler-sparkles class="size-3.5" />
     </IconButton>
     <template v-else>
       <span
         class="ms-1 flex h-5 items-center gap-1 rounded bg-accent/15 px-1.5 text-3xs font-medium text-primary"
       >
-        <icon-lucide-play class="size-3" />
+        <icon-tabler-play class="size-3" />
         {{ editor.previewing }}
       </span>
       <IconButton
@@ -75,11 +75,11 @@ const editor = useMessages('editor')
         data-property="preview-motion"
         @click="emit('toggleMotion')"
       >
-        <icon-lucide-pause v-if="motion === 'playing'" class="size-3.5" />
-        <icon-lucide-play v-else class="size-3.5" />
+        <icon-tabler-pause v-if="motion === 'playing'" class="size-3.5" />
+        <icon-tabler-play v-else class="size-3.5" />
       </IconButton>
       <AppButton size="xs" variant="soft" data-property="preview-reset" @click="emit('reset')">
-        <icon-lucide-rotate-ccw class="size-3" />
+        <icon-tabler-rotate-2 class="size-3" />
         {{ editor.resetPreview }}
       </AppButton>
       <IconButton
@@ -87,7 +87,7 @@ const editor = useMessages('editor')
         data-property="preview-leave"
         @click="emit('leave')"
       >
-        <icon-lucide-x class="size-3.5" />
+        <icon-tabler-x class="size-3.5" />
       </IconButton>
     </template>
   </div>

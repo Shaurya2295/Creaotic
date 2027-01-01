@@ -1,8 +1,8 @@
 import { computed, toValue, type Component, type MaybeRefOrGetter } from 'vue'
-import IconPanelBottom from '~icons/lucide/panel-bottom'
-import IconPanelLeft from '~icons/lucide/panel-left'
-import IconPanelRight from '~icons/lucide/panel-right'
-import IconPanelTop from '~icons/lucide/panel-top'
+import IconPanelBottom from '~icons/tabler/layout-bottombar'
+import IconPanelLeft from '~icons/tabler/layout-sidebar'
+import IconPanelRight from '~icons/tabler/layout-sidebar-right'
+import IconPanelTop from '~icons/tabler/layout-navbar'
 
 import { useMessages } from '@open-pencil/vue/i18n'
 import { TOOLBAR_ALIGNS, toolbarOrientation } from '@open-pencil/vue/primitives/Toolbar'

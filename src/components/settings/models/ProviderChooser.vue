@@ -121,7 +121,7 @@ const groups = computed(() => {
             <AppBadge v-if="setUp.has(choice.id)" :ui="{ base: 'bg-hover text-surface' }">{{
               ai.modelProviderSetUp
             }}</AppBadge>
-            <icon-lucide-chevron-right data-direction="reading" class="size-3.5" />
+            <icon-tabler-chevron-right data-direction="reading" class="size-3.5" />
           </template>
         </AppActionRow>
       </div>

@@ -434,7 +434,7 @@ const groupOptions = computed(() => groupEntries.value.map((entry) => entry.path
       </div>
       <AppPlaceholder :label="messages.noVariableCollections">
         <template #icon>
-          <icon-lucide-folder class="size-5" />
+          <icon-tabler-folder class="size-5" />
         </template>
         <template #action>
           <AppButton
@@ -504,7 +504,7 @@ const groupOptions = computed(() => groupEntries.value.map((entry) => entry.path
             data-test-id="variables-add-collection"
             @click="ctx.addCollection"
           >
-            <icon-lucide-folder-plus class="size-4" />
+            <icon-tabler-folder-plus class="size-4" />
           </IconButton>
           <slot name="actions" />
         </div>
@@ -531,10 +531,10 @@ const groupOptions = computed(() => groupEntries.value.map((entry) => entry.path
             data-test-id="variables-collection-settings"
             @click="openDetail({ kind: 'collection' })"
           >
-            <icon-lucide-settings-2 class="size-4" />
+            <icon-tabler-settings-2 class="size-4" />
           </IconButton>
           <IconButton :label="messages.stylesheet" @click="openDetail({ kind: 'stylesheet' })">
-            <icon-lucide-braces class="size-4" />
+            <icon-tabler-braces class="size-4" />
           </IconButton>
         </div>
       </div>
@@ -581,7 +581,7 @@ const groupOptions = computed(() => groupEntries.value.map((entry) => entry.path
           data-test-id="variables-add-collection"
           @click="ctx.addCollection"
         >
-          <icon-lucide-folder-plus class="size-4" />
+          <icon-tabler-folder-plus class="size-4" />
         </IconButton>
         <TokenAddMenu :labelled="wide" :disabled="collectionLocked" @add="addToken" />
         <slot name="actions" />

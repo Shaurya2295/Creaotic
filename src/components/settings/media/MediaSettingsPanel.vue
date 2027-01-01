@@ -56,7 +56,7 @@ const vectorProvider = computed(() =>
             }}</template>
             <template #trailing
               >{{ settings.edit
-              }}<icon-lucide-chevron-right data-direction="reading" class="size-3.5"
+              }}<icon-tabler-chevron-right data-direction="reading" class="size-3.5"
             /></template>
           </AppActionRow>
         </SettingsSection>
@@ -71,7 +71,7 @@ const vectorProvider = computed(() =>
             }}</template>
             <template #trailing
               >{{ settings.edit
-              }}<icon-lucide-chevron-right data-direction="reading" class="size-3.5"
+              }}<icon-tabler-chevron-right data-direction="reading" class="size-3.5"
             /></template>
           </AppActionRow>
         </SettingsSection>
@@ -82,7 +82,7 @@ const vectorProvider = computed(() =>
             {{ vectorProvider?.name }}
             <template #trailing
               >{{ settings.edit
-              }}<icon-lucide-chevron-right data-direction="reading" class="size-3.5"
+              }}<icon-tabler-chevron-right data-direction="reading" class="size-3.5"
             /></template>
           </AppActionRow>
         </SettingsSection>

@@ -91,18 +91,18 @@ async function open() {
       :class="ui.icon()"
       aria-hidden="true"
     />
-    <icon-lucide-file v-else-if="reference.kind === 'page'" :class="ui.icon()" aria-hidden="true" />
-    <icon-lucide-book-open
+    <icon-tabler-file v-else-if="reference.kind === 'page'" :class="ui.icon()" aria-hidden="true" />
+    <icon-tabler-book
       v-else-if="reference.kind === 'skill'"
       :class="ui.icon()"
       aria-hidden="true"
     />
-    <icon-lucide-square-slash
+    <icon-tabler-slash
       v-else-if="reference.kind === 'command'"
       :class="ui.icon()"
       aria-hidden="true"
     />
-    <icon-lucide-crosshair v-else :class="ui.icon()" aria-hidden="true" />
+    <icon-tabler-crosshair v-else :class="ui.icon()" aria-hidden="true" />
     <span :class="ui.label()">{{ resolved.name }}</span>
   </component>
 </template>

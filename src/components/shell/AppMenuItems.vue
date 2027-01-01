@@ -9,7 +9,7 @@ import {
   MenubarSubContent,
   MenubarSubTrigger
 } from 'reka-ui'
-import IconChevronRight from '~icons/lucide/chevron-right'
+import IconChevronRight from '~icons/tabler/chevron-right'
 
 import type { MenuEntry } from '@open-pencil/vue/editor/menu-model'
 
@@ -64,7 +64,7 @@ const subMenuCls = useMenuUI({ content: 'min-w-44' })
     >
       <span class="flex-1">{{ menuLabel(item) }}</span>
       <MenubarItemIndicator class="text-surface">
-        <icon-lucide-check class="size-3.5" />
+        <icon-tabler-check class="size-3.5" />
       </MenubarItemIndicator>
     </MenubarCheckboxItem>
     <MenubarItem

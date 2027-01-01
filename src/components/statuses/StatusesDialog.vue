@@ -159,7 +159,7 @@ function discard() {
       </div>
       <div :class="rows.row()">
         <span aria-hidden="true" />
-        <span :class="rows.marker()"><icon-lucide-plus class="size-3.5" aria-hidden="true" /></span>
+        <span :class="rows.marker()"><icon-tabler-plus class="size-3.5" aria-hidden="true" /></span>
         <AppInput
           v-model="newName"
           size="sm"
@@ -203,7 +203,7 @@ function discard() {
           />
         </span>
         <IconButton :label="messages.restore" @click="editor.restore(state.id)">
-          <icon-lucide-undo-2 class="size-3.5" />
+          <icon-tabler-arrow-back-up class="size-3.5" />
         </IconButton>
       </div>
 
@@ -223,7 +223,7 @@ function discard() {
           <li v-for="(change, index) in impact" :key="index" class="flex items-center gap-1.5">
             <span class="tabular-nums">{{ messages.layerCount(change.count) }}</span>
             <span>{{ change.from }}</span>
-            <icon-lucide-arrow-right data-direction="reading" class="size-3" aria-hidden="true" />
+            <icon-tabler-arrow-right data-direction="reading" class="size-3" aria-hidden="true" />
             <span>{{ change.to ?? messages.noStatus }}</span>
           </li>
         </ul>

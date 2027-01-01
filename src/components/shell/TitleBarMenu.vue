@@ -9,7 +9,7 @@ import {
   MenubarTrigger
 } from 'reka-ui'
 import { computed, ref, useTemplateRef } from 'vue'
-import IconChevronRight from '~icons/lucide/chevron-right'
+import IconChevronRight from '~icons/tabler/chevron-right'
 
 import { useMessages } from '@open-pencil/vue/i18n'
 
@@ -59,7 +59,7 @@ function closed(event: Event) {
           data-test-id="titlebar-main-menu"
           @keydown.escape="leaveButton"
         >
-          <icon-lucide-menu class="size-4" />
+          <icon-tabler-menu class="size-4" />
         </IconButton>
       </MenubarTrigger>
       <MenubarPortal>

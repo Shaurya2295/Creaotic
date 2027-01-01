@@ -160,7 +160,7 @@ defineExpose({ reload: people.reload })
     :empty-label="messages.noPeopleFound"
     :empty-description="messages.noPeopleFoundDescription"
   >
-    <template #icon><icon-lucide-users class="size-5" /></template>
+    <template #icon><icon-tabler-users class="size-5" /></template>
     <template #toolbar>
       <AppSelect
         v-model="method"

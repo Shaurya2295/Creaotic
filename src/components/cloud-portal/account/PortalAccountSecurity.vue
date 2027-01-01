@@ -180,7 +180,7 @@ function confirm() {
       <template #description>{{ messages.passkeysDescription }}</template>
       <template #actions>
         <AppButton size="sm" variant="outline" :disabled="busy" @click="emit('addPasskey')">
-          <template #leading><icon-lucide-plus class="size-3.5" /></template>
+          <template #leading><icon-tabler-plus class="size-3.5" /></template>
           {{ messages.addPasskey }}
         </AppButton>
       </template>

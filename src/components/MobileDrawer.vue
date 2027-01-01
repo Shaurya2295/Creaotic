@@ -157,7 +157,7 @@ const drawerTransition = useMotionTransition({
             class="flex h-full cursor-pointer items-center justify-center gap-1.5 px-4 text-xs transition-colors outline-none select-none data-[state=active]:text-primary"
             @click="toggleTab('layers')"
           >
-            <icon-lucide-layers class="size-4" />
+            <icon-tabler-stack-2 class="size-4" />
           </TabsTrigger>
 
           <TabsTrigger
@@ -166,7 +166,7 @@ const drawerTransition = useMotionTransition({
             class="flex h-full cursor-pointer items-center justify-center gap-1.5 px-4 text-xs transition-colors outline-none select-none data-[state=active]:text-primary"
             @click="toggleTab('design')"
           >
-            <icon-lucide-sliders-horizontal class="size-4" />
+            <icon-tabler-adjustments-horizontal class="size-4" />
           </TabsTrigger>
 
           <div class="flex-1" />
@@ -177,7 +177,7 @@ const drawerTransition = useMotionTransition({
             class="flex h-full cursor-pointer items-center justify-center px-3 transition-colors outline-none select-none data-[state=active]:text-primary"
             @click="toggleTab('code')"
           >
-            <icon-lucide-code class="size-4" />
+            <icon-tabler-code class="size-4" />
           </TabsTrigger>
 
           <TabsTrigger
@@ -186,7 +186,7 @@ const drawerTransition = useMotionTransition({
             class="flex h-full cursor-pointer items-center justify-center px-3 transition-colors outline-none select-none data-[state=active]:text-primary"
             @click="toggleTab('ai')"
           >
-            <icon-lucide-sparkles class="size-4" />
+            <icon-tabler-sparkles class="size-4" />
           </TabsTrigger>
         </TabsList>
       </nav>

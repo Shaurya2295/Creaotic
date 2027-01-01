@@ -48,7 +48,7 @@ function commitName() {
 
 <template>
   <div :class="ui.row()" data-test-id="status-state-row" :data-state-id="state.id">
-    <icon-lucide-grip-vertical :class="ui.handle()" aria-hidden="true" />
+    <icon-tabler-grip-vertical :class="ui.handle()" aria-hidden="true" />
     <AppSelect
       :model-value="colorToHex(state.color)"
       :options="colorOptions"
@@ -84,7 +84,7 @@ function commitName() {
       :disabled="states.length < 2"
       @click="emit('remove')"
     >
-      <icon-lucide-minus class="size-3.5" />
+      <icon-tabler-minus class="size-3.5" />
     </IconButton>
     <p v-if="figma" :class="ui.hint()">{{ figma }}</p>
   </div>

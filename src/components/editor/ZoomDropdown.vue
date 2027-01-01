@@ -180,7 +180,7 @@ watch(open, (v) => {
             :class="itemCls"
             @select="store.zoomToLevel(preset.level)"
           >
-            <icon-lucide-check
+            <icon-tabler-check
               v-if="isActivePreset(preset.level)"
               class="absolute inset-s-2 size-3.5"
             />
@@ -191,7 +191,7 @@ watch(open, (v) => {
           <DropdownMenuSeparator :class="menuCls.separator" />
 
           <DropdownMenuItem :class="itemCls" @select.prevent="togglePixelGrid">
-            <icon-lucide-check
+            <icon-tabler-check
               v-if="store.state.showPixelGrid !== false"
               class="absolute inset-s-2 size-3.5"
             />
@@ -204,7 +204,7 @@ watch(open, (v) => {
               setSnappingPreference('pixelGrid', !store.state.snappingPreferences.pixelGrid)
             "
           >
-            <icon-lucide-check
+            <icon-tabler-check
               v-if="store.state.snappingPreferences.pixelGrid"
               class="absolute inset-s-2 size-3.5"
             />
@@ -212,7 +212,7 @@ watch(open, (v) => {
             <AppShortcutText>{{ appMenuShortcutLabel('snap-pixel-grid') }}</AppShortcutText>
           </DropdownMenuItem>
           <DropdownMenuItem v-if="offersRulers" :class="itemCls" @select.prevent="toggleRulers">
-            <icon-lucide-check v-if="store.state.showRulers" class="absolute inset-s-2 size-3.5" />
+            <icon-tabler-check v-if="store.state.showRulers" class="absolute inset-s-2 size-3.5" />
             <span class="flex-1">{{ panels.rulers }}</span>
             <AppShortcutText>{{ appMenuShortcutLabel('view-rulers') }}</AppShortcutText>
           </DropdownMenuItem>
@@ -222,14 +222,14 @@ watch(open, (v) => {
             data-test-id="zoom-menu-minimap"
             @select.prevent="setMinimapShown(!appPreferences.navigation.showMinimap)"
           >
-            <icon-lucide-check
+            <icon-tabler-check
               v-if="appPreferences.navigation.showMinimap"
               class="absolute inset-s-2 size-3.5"
             />
             <span class="flex-1">{{ menuText.minimap }}</span>
           </DropdownMenuItem>
           <DropdownMenuItem :class="itemCls" @select.prevent="toggleRemoteCursors">
-            <icon-lucide-check
+            <icon-tabler-check
               v-if="store.state.showRemoteCursors"
               class="absolute inset-s-2 size-3.5"
             />
@@ -242,7 +242,7 @@ watch(open, (v) => {
             :class="itemCls"
             @select.prevent="setDesignIssuesOnCanvas(!appPreferences.designCheck.showOnCanvas)"
           >
-            <icon-lucide-check
+            <icon-tabler-check
               v-if="appPreferences.designCheck.showOnCanvas"
               class="absolute inset-s-2 size-3.5"
             />
@@ -252,7 +252,7 @@ watch(open, (v) => {
             :class="itemCls"
             @select.prevent="setCommentsOnCanvas(!appPreferences.comments.showOnCanvas)"
           >
-            <icon-lucide-check
+            <icon-tabler-check
               v-if="appPreferences.comments.showOnCanvas"
               class="absolute inset-s-2 size-3.5"
             />

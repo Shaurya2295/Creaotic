@@ -24,7 +24,7 @@ useHead({
       :label="messages.unavailableTitle"
       :description="messages.unavailableDescription"
     >
-      <template #icon><icon-lucide-cloud-off class="size-5" /></template>
+      <template #icon><icon-tabler-cloud-off class="size-5" /></template>
       <template #action>
         <AppButton variant="outline" @click="reload">
           {{ messages.tryAgain }}

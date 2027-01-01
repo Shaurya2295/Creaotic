@@ -1,6 +1,6 @@
 import { ref } from 'vue'
-import GapIcon from '~icons/lucide/align-horizontal-space-between'
-import SlotIcon from '~icons/lucide/square-dashed'
+import GapIcon from '~icons/tabler/layout-distribute-vertical'
+import SlotIcon from '~icons/tabler/square-dashed'
 
 import AppSelectContent from '@/components/ui/select/AppSelectContent.vue'
 import AppSelectItem from '@/components/ui/select/AppSelectItem.vue'

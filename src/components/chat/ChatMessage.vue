@@ -254,7 +254,7 @@ function groupKey(group: MessagePartGroup): string {
             class="absolute top-1/2 -inset-s-7 -translate-y-1/2 opacity-0 focus-visible:opacity-100 group-hover/request:opacity-100"
             @click="editing = true"
           >
-            <icon-lucide-pencil class="size-3" />
+            <icon-tabler-pencil class="size-3" />
           </IconButton>
         </div>
         <div v-if="canRetry && !editing" class="flex justify-end">
@@ -264,7 +264,7 @@ function groupKey(group: MessagePartGroup): string {
             data-test-id="chat-retry"
             @click="emit('regenerate')"
           >
-            <template #leading><icon-lucide-refresh-cw aria-hidden="true" /></template>
+            <template #leading><icon-tabler-refresh aria-hidden="true" /></template>
             {{ ai.retryRequest }}
           </AppButton>
         </div>

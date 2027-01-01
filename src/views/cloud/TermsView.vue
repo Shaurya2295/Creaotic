@@ -61,7 +61,7 @@ function reload() {
     :description="messages.termsChanged"
   >
     <template #icon>
-      <icon-lucide-scroll-text class="size-6" />
+      <icon-tabler-file-text class="size-6" />
     </template>
     <template #actions>
       <AppButton size="lg" color="primary" variant="solid" class="w-full" @click="reload">

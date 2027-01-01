@@ -100,6 +100,6 @@ const filters = computed(() => [
     :empty-label="messages.noActivityFound"
     :empty-description="messages.noActivityFoundDescription"
   >
-    <template #icon><icon-lucide-history class="size-5" /></template>
+    <template #icon><icon-tabler-history class="size-5" /></template>
   </PortalTable>
 </template>

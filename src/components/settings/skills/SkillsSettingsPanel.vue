@@ -199,13 +199,13 @@ async function remove() {
       <template #description>{{ ai.skillsDescription }}</template>
       <template #actions>
         <AppButton color="primary" variant="solid" :loading="uploading" @click="fileDialog.open()">
-          <template #leading><icon-lucide-upload class="size-3.5" /></template>
+          <template #leading><icon-tabler-upload class="size-3.5" /></template>
           {{ ai.skillsUpload }}
         </AppButton>
       </template>
       <template v-if="IS_TAURI" #tools>
         <IconButton :label="common.refresh" :disabled="loading" @click="skills.reload">
-          <icon-lucide-refresh-cw class="size-3.5" :class="loading && 'motion-safe:animate-spin'" />
+          <icon-tabler-refresh class="size-3.5" :class="loading && 'motion-safe:animate-spin'" />
         </IconButton>
       </template>
       <div v-if="uploadFailure || hasProblems" class="flex flex-col gap-2">
@@ -252,7 +252,7 @@ async function remove() {
               {{ ai.skillsStopTrusting }}
             </AppButton>
             <AppButton v-else size="xs" variant="outline" @click.stop="askTrust(group.key)">
-              <template #leading><icon-lucide-shield-check class="size-3.5" /></template>
+              <template #leading><icon-tabler-shield-check class="size-3.5" /></template>
               {{ ai.skillsTrustFolder }}
             </AppButton>
           </template>

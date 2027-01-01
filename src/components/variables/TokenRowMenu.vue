@@ -49,7 +49,7 @@ const dangerItem = useMenuUI({ item: 'justify-start gap-2 text-error' }).item
       <ContextMenuContent :class="menu.content" data-test-id="variables-row-menu">
         <MenuScrollArea>
           <ContextMenuItem v-if="single" :class="menu.item" @select="emit('rename')">
-            <icon-lucide-pencil :class="menu.icon" />
+            <icon-tabler-pencil :class="menu.icon" />
             {{ pages.rename }}
           </ContextMenuItem>
           <ContextMenuItem
@@ -57,14 +57,14 @@ const dangerItem = useMenuUI({ item: 'justify-start gap-2 text-error' }).item
             data-test-id="variables-duplicate"
             @select="emit('duplicate')"
           >
-            <icon-lucide-copy :class="menu.icon" />
+            <icon-tabler-copy :class="menu.icon" />
             {{ variables.duplicate }}
           </ContextMenuItem>
           <ContextMenuSub>
             <ContextMenuSubTrigger :class="menu.subTrigger" data-test-id="variables-move-to-group">
-              <icon-lucide-folder-input :class="menu.icon" />
+              <icon-tabler-folder-symlink :class="menu.icon" />
               <span class="flex-1">{{ variables.moveToGroup }}</span>
-              <icon-lucide-chevron-right data-direction="reading" :class="menu.icon" />
+              <icon-tabler-chevron-right data-direction="reading" :class="menu.icon" />
             </ContextMenuSubTrigger>
             <ContextMenuPortal>
               <ContextMenuSubContent :class="menu.content">
@@ -86,7 +86,7 @@ const dangerItem = useMenuUI({ item: 'justify-start gap-2 text-error' }).item
                     data-test-id="variables-new-group"
                     @select="emit('newGroup')"
                   >
-                    <icon-lucide-folder-plus :class="menu.icon" />
+                    <icon-tabler-folder-plus :class="menu.icon" />
                     {{ variables.newGroup }}
                   </ContextMenuItem>
                 </MenuScrollArea>
@@ -99,7 +99,7 @@ const dangerItem = useMenuUI({ item: 'justify-start gap-2 text-error' }).item
             data-test-id="variables-delete-selected"
             @select="emit('remove')"
           >
-            <icon-lucide-trash-2 :class="menu.icon" />
+            <icon-tabler-trash :class="menu.icon" />
             {{ variables.deleteVariables }}
           </ContextMenuItem>
         </MenuScrollArea>

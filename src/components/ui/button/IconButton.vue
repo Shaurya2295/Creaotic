@@ -62,7 +62,7 @@ const cls = computed(() =>
       :class="cls"
     >
       <slot />
-      <icon-lucide-chevron-down v-if="menu" class="size-3 shrink-0" />
+      <icon-tabler-chevron-down v-if="menu" class="size-3 shrink-0" />
     </button>
   </Tip>
 </template>

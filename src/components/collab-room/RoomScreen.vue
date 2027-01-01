@@ -74,7 +74,7 @@ const progress = computed(() => {
       :ui="{ label: ui.title(), description: ui.description() }"
     >
       <template #icon>
-        <icon-lucide-loader-circle :class="ui.spinner()" />
+        <icon-tabler-loader-2 :class="ui.spinner()" />
       </template>
       <template #action>
         <AppButton
@@ -97,7 +97,7 @@ const progress = computed(() => {
       :ui="{ label: ui.title(), description: ui.description() }"
     >
       <template #icon>
-        <icon-lucide-wifi-off class="size-5" />
+        <icon-tabler-wifi-off class="size-5" />
       </template>
       <template #action>
         <AppButton
@@ -120,7 +120,7 @@ const progress = computed(() => {
       :ui="{ label: ui.title(), description: ui.description() }"
     >
       <template #icon>
-        <icon-lucide-users class="size-5" />
+        <icon-tabler-users class="size-5" />
       </template>
       <ul :class="ui.steps()">
         <li>{{ messages.waitingAskSharer }}</li>

@@ -60,13 +60,13 @@ const embedURL = computed(() => {
       </span>
       <AppButton v-if="canFullscreen" @click="toggleFullscreen">
         <template #leading>
-          <icon-lucide-minimize-2 v-if="fullscreen" aria-hidden="true" />
-          <icon-lucide-maximize-2 v-else aria-hidden="true" />
+          <icon-tabler-arrows-minimize v-if="fullscreen" aria-hidden="true" />
+          <icon-tabler-arrows-maximize v-else aria-hidden="true" />
         </template>
         {{ fullscreen ? t.exitFullScreen : t.fullScreen }}
       </AppButton>
       <AppCopyButton :value="view.url" :label="t.copyLink" :copied-label="t.copied">
-        <template #icon><icon-lucide-link aria-hidden="true" /></template>
+        <template #icon><icon-tabler-link aria-hidden="true" /></template>
       </AppCopyButton>
       <AppButton color="primary" variant="solid" @click="openInEditor">
         {{ t.openInEditor }}

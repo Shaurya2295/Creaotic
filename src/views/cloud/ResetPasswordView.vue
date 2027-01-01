@@ -60,7 +60,7 @@ async function choose(password: string) {
     :heading="messages.resetSentTitle"
     :description="messages.resetSentDescription({ email: sentTo })"
   >
-    <template #icon><icon-lucide-mail-check class="size-6" /></template>
+    <template #icon><icon-tabler-mail-check class="size-6" /></template>
     <template #actions>
       <AppButton
         size="lg"

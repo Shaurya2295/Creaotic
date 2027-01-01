@@ -111,7 +111,7 @@ const { connectionState, refresh: refreshAgents } = useModelConnectionStates(sta
               data-test-id="settings-add-model"
               @click="addModel"
             >
-              <template #leading><icon-lucide-plus class="size-3" /></template>
+              <template #leading><icon-tabler-plus class="size-3" /></template>
               {{ ai.addModel }}
             </AppButton>
           </template>
@@ -133,7 +133,7 @@ const { connectionState, refresh: refreshAgents } = useModelConnectionStates(sta
             >
               <template #leading>
                 <span class="flex size-8 items-center justify-center rounded bg-panel"
-                  ><icon-lucide-bot class="size-4"
+                  ><icon-tabler-robot class="size-4"
                 /></span>
               </template>
               {{ profile.name }}
@@ -166,7 +166,7 @@ const { connectionState, refresh: refreshAgents } = useModelConnectionStates(sta
                       : ai.modelCapabilityVisionShort
                   }}
                 </span>
-                <icon-lucide-chevron-right
+                <icon-tabler-chevron-right
                   data-direction="reading"
                   class="size-3.5 shrink-0 text-muted"
                 />
@@ -181,7 +181,7 @@ const { connectionState, refresh: refreshAgents } = useModelConnectionStates(sta
             data-test-id="settings-run-ai-setup"
             @click="openAISetup()"
           >
-            <template #leading><icon-lucide-sparkles class="size-3" /></template>
+            <template #leading><icon-tabler-sparkles class="size-3" /></template>
             {{ ai.aiSetupRun }}
           </AppButton>
         </SettingsSection>

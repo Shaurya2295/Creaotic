@@ -156,11 +156,11 @@ function reviewUpdate(group: (typeof visibleUpdateGroups.value)[number]) {
     >
       <AppTabsList :label="libraryMessages.manageLibraries">
         <AppTabsTrigger value="browse">
-          <template #leading><icon-lucide-library class="size-3.5" /></template>
+          <template #leading><icon-tabler-library class="size-3.5" /></template>
           {{ libraryMessages.browseLibraries }}
         </AppTabsTrigger>
         <AppTabsTrigger value="updates">
-          <template #leading><icon-lucide-refresh-cw class="size-3.5" /></template>
+          <template #leading><icon-tabler-refresh class="size-3.5" /></template>
           {{ libraryMessages.libraryUpdates }}
           <template v-if="updateCount" #trailing>
             <span class="rounded-full bg-accent px-1.5 text-3xs text-on-accent">{{
@@ -183,7 +183,7 @@ function reviewUpdate(group: (typeof visibleUpdateGroups.value)[number]) {
                   data-test-id="library-add-file"
                   @click="addLibraryFile"
                 >
-                  <template #leading><icon-lucide-plus class="size-3.5" /></template>
+                  <template #leading><icon-tabler-plus class="size-3.5" /></template>
                   {{ libraryMessages.addLibraryFile }}
                 </AppButton>
               </template>
@@ -192,7 +192,7 @@ function reviewUpdate(group: (typeof visibleUpdateGroups.value)[number]) {
                 :key="library.libraryId"
                 class="flex items-center gap-3 border-b border-border py-3"
               >
-                <icon-lucide-library class="size-4 text-component" />
+                <icon-tabler-library class="size-4 text-component" />
                 <div class="min-w-0 flex-1">
                   <p class="truncate text-xs text-surface">{{ library.name }}</p>
                   <p
@@ -214,14 +214,14 @@ function reviewUpdate(group: (typeof visibleUpdateGroups.value)[number]) {
                   data-test-id="library-browse"
                   @click="browseLibrary(library.libraryId)"
                 >
-                  <icon-lucide-square-arrow-out-up-right class="size-4" />
+                  <icon-tabler-external-link class="size-4" />
                 </IconButton>
                 <IconButton
                   v-if="editor.graph.enabledLibraries.get(library.libraryId)?.enabled"
                   :label="libraryMessages.preferLibrary"
                   @click="preferLibrary(library.libraryId)"
                 >
-                  <icon-lucide-star class="size-4" />
+                  <icon-tabler-star class="size-4" />
                 </IconButton>
                 <AppButton variant="outline" @click="toggleLibrary(library.libraryId)">
                   {{
@@ -256,7 +256,7 @@ function reviewUpdate(group: (typeof visibleUpdateGroups.value)[number]) {
             :key="`${asset.libraryId}:${asset.assetKey}`"
             class="flex items-center gap-3 border-b border-border py-3"
           >
-            <icon-lucide-component class="size-4 text-component" />
+            <icon-tabler-components class="size-4 text-component" />
             <div class="min-w-0 flex-1">
               <button type="button" class="block w-full text-start" @click="reviewUpdate(asset)">
                 <p class="truncate text-xs text-surface">{{ asset.name }}</p>
@@ -275,7 +275,7 @@ function reviewUpdate(group: (typeof visibleUpdateGroups.value)[number]) {
             data-test-id="library-update-library"
             class="flex items-center gap-3 border-b border-border py-3"
           >
-            <icon-lucide-library class="size-4 text-muted" />
+            <icon-tabler-library class="size-4 text-muted" />
             <div class="min-w-0 flex-1">
               <p class="truncate text-xs text-surface">{{ update.name }}</p>
               <p class="text-3xs text-muted">

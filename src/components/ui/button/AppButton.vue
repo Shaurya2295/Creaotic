@@ -58,7 +58,7 @@ const isDisabled = computed(() => disabled || loading)
   >
     <span v-if="loading" data-slot="loading-icon" :class="styles.icon">
       <!-- Fills the slot: at its own 1.2em it overflows larger buttons and sits off center. -->
-      <icon-lucide-loader-2 :class="['block size-full', motionStyles.spinner]" />
+      <icon-tabler-loader-2 :class="['block size-full', motionStyles.spinner]" />
     </span>
     <span v-else-if="$slots.leading" data-slot="leading-icon" :class="styles.icon">
       <slot name="leading" />

@@ -62,7 +62,7 @@ async function close(): Promise<void> {
     <div v-if="shown" :class="ui.list()">
       <header v-if="groups.length > 1 && shown.id" :class="ui.header()">
         <IconButton :label="messages.allExamples" @click="close">
-          <icon-lucide-chevron-left data-direction="reading" class="size-3.5" />
+          <icon-tabler-chevron-left data-direction="reading" class="size-3.5" />
         </IconButton>
         {{ messages[`${shown.id}Group`] }}
       </header>

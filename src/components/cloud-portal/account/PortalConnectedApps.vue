@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { createColumnHelper } from '@tanstack/vue-table'
 import { computed, h, ref } from 'vue'
-import IconPlug from '~icons/lucide/plug'
+import IconPlug from '~icons/tabler/plug'
 
 import { useMessages } from '@open-pencil/vue/i18n'
 
@@ -116,7 +116,7 @@ function confirm() {
       >
         <template #empty>
           <AppPlaceholder :label="appMessages.noConnectedApps">
-            <template #icon><icon-lucide-plug class="size-5" /></template>
+            <template #icon><icon-tabler-plug class="size-5" /></template>
           </AppPlaceholder>
         </template>
       </AppDataTable>

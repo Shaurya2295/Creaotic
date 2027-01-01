@@ -49,12 +49,12 @@ const meta = preview.type<{ args: AppButtonStoryArgs }>().meta({
     template: `
       <div class="flex min-h-40 flex-wrap items-center gap-3 bg-canvas p-6 text-surface">
         <AppButton v-bind="args">
-          <template #leading><icon-lucide-copy /></template>
+          <template #leading><icon-tabler-copy /></template>
           Copy diagnostics
         </AppButton>
         <AppButton v-bind="args" variant="solid" color="primary">Primary action</AppButton>
         <AppButton v-bind="args" color="error">
-          <template #leading><icon-lucide-trash-2 /></template>
+          <template #leading><icon-tabler-trash /></template>
           Clear
         </AppButton>
       </div>

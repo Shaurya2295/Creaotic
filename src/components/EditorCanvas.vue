@@ -10,12 +10,12 @@ import {
   watch,
   type Component
 } from 'vue'
-import IconLucideAlignHorizontalSpaceBetween from '~icons/lucide/align-horizontal-space-between'
-import IconLucideAlignVerticalSpaceBetween from '~icons/lucide/align-vertical-space-between'
-import IconLucidePanelBottom from '~icons/lucide/panel-bottom'
-import IconLucidePanelLeft from '~icons/lucide/panel-left'
-import IconLucidePanelRight from '~icons/lucide/panel-right'
-import IconLucidePanelTop from '~icons/lucide/panel-top'
+import IconLucideAlignHorizontalSpaceBetween from '~icons/tabler/layout-distribute-vertical'
+import IconLucideAlignVerticalSpaceBetween from '~icons/tabler/layout-distribute-horizontal'
+import IconLucidePanelBottom from '~icons/tabler/layout-bottombar'
+import IconLucidePanelLeft from '~icons/tabler/layout-sidebar'
+import IconLucidePanelRight from '~icons/tabler/layout-sidebar-right'
+import IconLucidePanelTop from '~icons/tabler/layout-navbar'
 
 import { resolveEditorProfile } from '@open-pencil/core'
 import { titleTransform, type PlacedStatusLabel } from '@open-pencil/core/canvas'

@@ -69,7 +69,7 @@ function pickNone() {
       :class="styles({ active: none.active }).swatch({ class: styles().none() })"
       @click="pickNone"
     >
-      <icon-lucide-ban class="size-3.5" />
+      <icon-tabler-ban class="size-3.5" />
     </button>
   </div>
 </template>

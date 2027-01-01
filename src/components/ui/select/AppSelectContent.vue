@@ -37,11 +37,11 @@ const positioning = computed(() =>
   <SelectPortal>
     <SelectContent v-bind="positioning" :class="styles.content">
       <SelectScrollUpButton :class="styles.scrollButton">
-        <icon-lucide-chevron-up class="size-3" />
+        <icon-tabler-chevron-up class="size-3" />
       </SelectScrollUpButton>
       <SelectViewport :class="styles.viewport"><slot /></SelectViewport>
       <SelectScrollDownButton :class="styles.scrollButton">
-        <icon-lucide-chevron-down class="size-3" />
+        <icon-tabler-chevron-down class="size-3" />
       </SelectScrollDownButton>
     </SelectContent>
   </SelectPortal>

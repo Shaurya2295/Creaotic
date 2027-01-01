@@ -27,7 +27,7 @@ const panels = useMessages('panels')
     <CollapsibleRoot v-if="group.bindings.length > 1" v-slot="{ open }">
       <CollapsibleTrigger as-child>
         <AppButton size="xs" variant="ghost" class="w-full justify-start gap-1">
-          <icon-lucide-chevron-right
+          <icon-tabler-chevron-right
             data-direction="reading"
             class="size-3.5 shrink-0 transition-transform data-[open]:rotate-90 rtl:data-[open]:-rotate-90 motion-reduce:transition-none"
             :data-open="open || undefined"

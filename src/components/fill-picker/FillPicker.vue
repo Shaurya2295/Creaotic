@@ -3,7 +3,7 @@ import { omit } from 'es-toolkit'
 import { PopoverContent, PopoverPortal, PopoverTrigger } from 'reka-ui'
 import { tv } from 'tailwind-variants'
 import { computed } from 'vue'
-import IconGrid from '~icons/lucide/grid-3x3'
+import IconGrid from '~icons/tabler/grid-3x3'
 
 import type { Fill } from '@open-pencil/scene-graph'
 import {
@@ -220,7 +220,7 @@ const outside = pickerOutsideHandlers(() => keepPickerOrCropOpen)
                 data-test-id="fill-picker-tab-solid"
                 @click="root.actions.toSolid"
               >
-                <icon-lucide-square class="size-3.5" />
+                <icon-tabler-square class="size-3.5" />
               </button>
             </Tip>
             <Tip :label="panels.gradient">
@@ -231,7 +231,7 @@ const outside = pickerOutsideHandlers(() => keepPickerOrCropOpen)
                 data-test-id="fill-picker-tab-gradient"
                 @click="root.actions.toGradient"
               >
-                <icon-lucide-opacity class="size-3.5" />
+                <icon-tabler-opacity class="size-3.5" />
               </button>
             </Tip>
             <Tip :label="panels.image">
@@ -242,7 +242,7 @@ const outside = pickerOutsideHandlers(() => keepPickerOrCropOpen)
                 data-test-id="fill-picker-tab-image"
                 @click="toImage(root.actions.toImage)"
               >
-                <icon-lucide-image class="size-3.5" />
+                <icon-tabler-photo class="size-3.5" />
               </button>
             </Tip>
             <Tip :label="panels.shader">
@@ -253,7 +253,7 @@ const outside = pickerOutsideHandlers(() => keepPickerOrCropOpen)
                 data-test-id="fill-picker-tab-shader"
                 @click="shader || updateShader(DEFAULT_SHADER_PRESET)"
               >
-                <icon-lucide-sparkles class="size-3.5" />
+                <icon-tabler-sparkles class="size-3.5" />
               </button>
             </Tip>
             <Tip :label="panels.mesh">

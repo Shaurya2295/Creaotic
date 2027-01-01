@@ -174,10 +174,10 @@ function applyJSON() {
             data-test-id="shader-preset-toggle"
             @click="toggleJSON"
           >
-            <icon-lucide-braces class="size-3" />
+            <icon-tabler-braces class="size-3" />
           </IconButton>
           <IconButton :label="panels.addShaderEffect" data-test-id="shader-add-effect" @click="add">
-            <icon-lucide-plus class="size-3" />
+            <icon-tabler-plus class="size-3" />
           </IconButton>
         </div>
       </div>
@@ -229,7 +229,7 @@ function applyJSON() {
                   :class="effectPreviewButton"
                   @click="expanded = expanded === row.index ? null : row.index"
                 >
-                  <icon-lucide-sparkles class="size-3 text-muted" />
+                  <icon-tabler-sparkles class="size-3 text-muted" />
                 </button>
               </Tip>
               <div class="min-w-0 flex-1">
@@ -258,7 +258,7 @@ function applyJSON() {
                   :class="removeClass"
                   @click="remove(row.index)"
                 >
-                  <icon-lucide-minus class="size-3.5" />
+                  <icon-tabler-minus class="size-3.5" />
                 </IconButton>
               </Tip>
             </template>

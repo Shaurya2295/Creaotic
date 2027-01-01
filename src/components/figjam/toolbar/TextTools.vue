@@ -1,9 +1,9 @@
 <script setup lang="ts">
 import { tv } from 'tailwind-variants'
 import { computed } from 'vue'
-import IconAlignCenter from '~icons/lucide/align-center'
-import IconAlignLeft from '~icons/lucide/align-left'
-import IconAlignRight from '~icons/lucide/align-right'
+import IconAlignCenter from '~icons/tabler/align-center'
+import IconAlignLeft from '~icons/tabler/align-left'
+import IconAlignRight from '~icons/tabler/align-right'
 
 import type { SceneNode } from '@open-pencil/scene-graph'
 import type { FigJamTextSize, FigJamTypeface } from '@open-pencil/scene-graph/figjam'
@@ -69,7 +69,7 @@ function setSize(value: FigJamTextSize) {
 <template>
   <ToolbarMenu :label="figjam.typeface" property="toolbar-typeface">
     <template #trigger>
-      <icon-lucide-type class="size-4" />
+      <icon-tabler-typography class="size-4" />
     </template>
     <ToolbarOptions
       :label="figjam.typeface"
@@ -98,7 +98,7 @@ function setSize(value: FigJamTextSize) {
     data-property="toolbar-bold"
     @click="typography.toggleBold()"
   >
-    <icon-lucide-bold class="size-4" />
+    <icon-tabler-bold class="size-4" />
   </IconButton>
   <IconButton
     size="md"
@@ -108,7 +108,7 @@ function setSize(value: FigJamTextSize) {
     data-property="toolbar-strikethrough"
     @click="typography.toggleDecoration('STRIKETHROUGH')"
   >
-    <icon-lucide-strikethrough class="size-4" />
+    <icon-tabler-strikethrough class="size-4" />
   </IconButton>
   <IconButton
     size="md"
@@ -118,7 +118,7 @@ function setSize(value: FigJamTextSize) {
     data-property="toolbar-bullets"
     @click="typography.setListType(bulleted ? 'NONE' : 'UNORDERED')"
   >
-    <icon-lucide-list class="size-4" />
+    <icon-tabler-list class="size-4" />
   </IconButton>
   <IconButton
     size="md"
@@ -128,7 +128,7 @@ function setSize(value: FigJamTextSize) {
     data-property="toolbar-checklist"
     @click="typography.setListType(checklist ? 'NONE' : 'CHECKLIST')"
   >
-    <icon-lucide-list-todo class="size-4" />
+    <icon-tabler-checklist class="size-4" />
   </IconButton>
   <template v-if="align">
     <span :class="styles.divider()" />

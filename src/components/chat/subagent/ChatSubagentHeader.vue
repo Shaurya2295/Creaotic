@@ -40,9 +40,9 @@ defineExpose({
   <div ref="root" :class="styles.root()" data-test-id="chat-subagent-header">
     <div :class="styles.header()">
       <IconButton :label="`${common.back}: ${ai.subagentBack}`" size="sm" @click="emit('back')">
-        <icon-lucide-chevron-left data-direction="reading" :class="styles.icon()" />
+        <icon-tabler-chevron-left data-direction="reading" :class="styles.icon()" />
       </IconButton>
-      <icon-lucide-bot
+      <icon-tabler-robot
         :class="ui.icon()"
         :style="transcript.agent ? { color: transcript.agent.color } : undefined"
         aria-hidden="true"
@@ -54,7 +54,7 @@ defineExpose({
         </span>
       </span>
       <span :class="ui.state()">
-        <icon-lucide-loader-circle v-if="working" :class="ui.spinner()" aria-hidden="true" />
+        <icon-tabler-loader-2 v-if="working" :class="ui.spinner()" aria-hidden="true" />
         {{ state }}
       </span>
       <ChatSubagentFollowButton

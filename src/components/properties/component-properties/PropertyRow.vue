@@ -105,7 +105,7 @@ const shownValue = computed(() => {
           <h3 class="truncate text-xs font-semibold text-surface">{{ name }}</h3>
           <PopoverClose as-child>
             <AppButton :aria-label="common.close" class="ms-auto">
-              <icon-lucide-x class="size-3.5" />
+              <icon-tabler-x class="size-3.5" />
             </AppButton>
           </PopoverClose>
         </div>
@@ -156,7 +156,7 @@ const shownValue = computed(() => {
             class="text-error"
             @click="emit('remove')"
           >
-            <icon-lucide-trash-2 class="size-3.5" />
+            <icon-tabler-trash class="size-3.5" />
             {{ panels.deleteComponentProperty }}
           </AppButton>
         </div>

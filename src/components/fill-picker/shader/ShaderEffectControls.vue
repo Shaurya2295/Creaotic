@@ -144,7 +144,7 @@ function selectValue(prop: ShaderPropControl): string | number {
               data-test-id="shader-stops-remove"
               @click="emit('set', block.key, undefined)"
             >
-              <icon-lucide-minus class="size-3" />
+              <icon-tabler-minus class="size-3" />
             </IconButton>
           </template>
         </GradientEditor>
@@ -156,7 +156,7 @@ function selectValue(prop: ShaderPropControl): string | number {
             data-test-id="shader-stops-add"
             @click="emit('set', block.key, seedStops(colors))"
           >
-            <icon-lucide-plus class="size-3" />
+            <icon-tabler-plus class="size-3" />
           </IconButton>
         </div>
       </div>

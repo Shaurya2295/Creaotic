@@ -284,7 +284,7 @@ function dropEdge(id: string) {
                     class="flex shrink-0 text-warning"
                     data-test-id="variable-added-to-library"
                   >
-                    <icon-lucide-triangle-alert class="size-3" aria-hidden="true" />
+                    <icon-tabler-alert-triangle class="size-3" aria-hidden="true" />
                   </span>
                 </Tip>
               </span>
@@ -322,7 +322,7 @@ function dropEdge(id: string) {
                 />
                 <template v-if="value.formula">
                   <Tip :label="value.formula">
-                    <icon-lucide-square-function
+                    <icon-tabler-math-function
                       :class="ui.icon()"
                       :aria-label="variables.formula"
                     />

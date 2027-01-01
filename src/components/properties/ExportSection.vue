@@ -120,7 +120,7 @@ watch(previewKey, updatePreview, { flush: 'post' })
   <PanelSection :label="panels.export" :empty="activeSettings.length === 0">
     <template #actions>
       <IconButton :label="panels.addExport" @click="addSetting">
-        <icon-lucide-plus class="size-3.5" />
+        <icon-tabler-plus class="size-3.5" />
       </IconButton>
     </template>
     <p v-if="mixed" class="text-2xs text-muted">
@@ -157,7 +157,7 @@ watch(previewKey, updatePreview, { flush: 'post' })
           :class="[removeClass, 'shrink-0']"
           @click="removeSetting(index)"
         >
-          <icon-lucide-minus class="size-3.5" />
+          <icon-tabler-minus class="size-3.5" />
         </IconButton>
       </template>
     </PanelItemRow>

@@ -1,9 +1,9 @@
 import { expect, within } from 'storybook/test'
 import { provide } from 'vue'
-import IconCheck from '~icons/lucide/check'
-import IconClock from '~icons/lucide/clock'
-import IconMailCheck from '~icons/lucide/mail-check'
-import IconMonitorX from '~icons/lucide/monitor-x'
+import IconCheck from '~icons/tabler/check'
+import IconClock from '~icons/tabler/clock'
+import IconMailCheck from '~icons/tabler/mail-check'
+import IconMonitorX from '~icons/tabler/device-desktop-off'
 
 import AppButton from '@/components/ui/button/AppButton.vue'
 

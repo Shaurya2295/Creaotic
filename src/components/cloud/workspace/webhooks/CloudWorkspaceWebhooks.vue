@@ -133,7 +133,7 @@ const shown = computed(() =>
             :disabled="busy || full"
             @click="emit('edit', null)"
           >
-            <template #leading><icon-lucide-plus class="size-3.5" /></template>
+            <template #leading><icon-tabler-plus class="size-3.5" /></template>
             {{ t.addWebhook }}
           </AppButton>
         </div>
@@ -152,7 +152,7 @@ const shown = computed(() =>
               <span :class="ui.webhookState()" :data-state="row.state.state">
                 {{ row.state.label }}
               </span>
-              <icon-lucide-chevron-right
+              <icon-tabler-chevron-right
                 class="size-3.5 shrink-0 text-muted"
                 data-direction="reading"
                 aria-hidden="true"
@@ -169,10 +169,10 @@ const shown = computed(() =>
         :label="t.noWebhooks"
         :description="t.noWebhooksDescription"
       >
-        <template #icon><icon-lucide-webhook class="size-5" /></template>
+        <template #icon><icon-tabler-webhook class="size-5" /></template>
         <template v-if="included" #action>
           <AppButton size="sm" variant="outline" :disabled="busy" @click="emit('edit', null)">
-            <template #leading><icon-lucide-plus class="size-3.5" /></template>
+            <template #leading><icon-tabler-plus class="size-3.5" /></template>
             {{ t.addWebhook }}
           </AppButton>
         </template>

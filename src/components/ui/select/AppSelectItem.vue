@@ -29,10 +29,10 @@ const common = useMessages('common')
 <template>
   <SelectItem :value="value" :disabled="disabled" :text-value="textValue" :class="styles.item">
     <SelectItemIndicator :class="styles.indicator">
-      <icon-lucide-check class="size-3" />
+      <icon-tabler-check class="size-3" />
     </SelectItemIndicator>
     <span v-if="checked" :class="styles.indicator" aria-hidden="true">
-      <icon-lucide-check class="size-3" />
+      <icon-tabler-check class="size-3" />
     </span>
     <SelectItemText><slot /></SelectItemText>
     <span v-if="checked" class="sr-only">, {{ common.selected }}</span>

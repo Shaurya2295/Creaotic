@@ -54,7 +54,7 @@ const item = menuItem({ justify: 'start' })
     <div class="flex items-center gap-1" :data-property="property">
       <PanelField class="flex-1" :data-modified="modified || undefined">
         <template #leading>
-          <icon-lucide-square-dashed class="size-3.5 text-slot" />
+          <icon-tabler-square-dashed class="size-3.5 text-slot" />
         </template>
         <slot />
       </PanelField>
@@ -62,7 +62,7 @@ const item = menuItem({ justify: 'start' })
       <AppDropdownMenuRoot>
         <DropdownMenuTrigger as-child>
           <IconButton :label="panels.slotActions({ name })">
-            <icon-lucide-ellipsis class="size-3.5" />
+            <icon-tabler-dots class="size-3.5" />
           </IconButton>
         </DropdownMenuTrigger>
         <DropdownMenuPortal>
@@ -74,7 +74,7 @@ const item = menuItem({ justify: 'start' })
                 :disabled="itemCount === 0"
                 @select="emit('deleteContents')"
               >
-                <icon-lucide-trash-2 :class="menu.icon" />
+                <icon-tabler-trash :class="menu.icon" />
                 {{ panels.deleteSlotContents }}
               </DropdownMenuItem>
             </MenuScrollArea>

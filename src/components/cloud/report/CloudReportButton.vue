@@ -15,6 +15,6 @@ const shown = computed(() => canReport(store))
 
 <template>
   <IconButton v-if="shown" :label="t.reportFile" @click="startCloudReport(store)">
-    <icon-lucide-flag class="size-3.5" />
+    <icon-tabler-flag class="size-3.5" />
   </IconButton>
 </template>

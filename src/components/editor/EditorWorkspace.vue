@@ -300,7 +300,7 @@ const { pending: roomPending } = useRoomActions()
                 :active="previewing"
                 @click="store.togglePlay()"
               >
-                <icon-lucide-play class="size-3.5" />
+                <icon-tabler-play class="size-3.5" />
               </IconButton>
             </template>
           </CollabPanel>

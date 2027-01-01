@@ -280,7 +280,7 @@ function detach() {
           data-test-id="variables-use-formula"
           @click="writeFormula"
         >
-          <icon-lucide-square-function class="size-3.5" />
+          <icon-tabler-math-function class="size-3.5" />
         </IconButton>
         <IconButton
           v-if="expression !== undefined"
@@ -290,7 +290,7 @@ function detach() {
           data-test-id="variables-css-expression"
           @click="toggleExpression"
         >
-          <icon-lucide-code class="size-3.5" />
+          <icon-tabler-code class="size-3.5" />
         </IconButton>
       </span>
     </div>

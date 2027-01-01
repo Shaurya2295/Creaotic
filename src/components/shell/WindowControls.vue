@@ -121,7 +121,7 @@ if (SNAP_LAYOUTS) {
           <span v-if="look === 'windows'" aria-hidden="true" :style="WINDOWS_GLYPH">{{
             WINDOWS_GLYPHS.minimize
           }}</span>
-          <icon-lucide-minus v-else-if="look === 'linux'" :class="base.icon()" />
+          <icon-tabler-minus v-else-if="look === 'linux'" :class="base.icon()" />
         </button>
         <button
           v-else-if="button === 'maximize'"
@@ -138,11 +138,11 @@ if (SNAP_LAYOUTS) {
           <span v-if="look === 'windows'" aria-hidden="true" :style="WINDOWS_GLYPH">{{
             windowState.maximized ? WINDOWS_GLYPHS.restore : WINDOWS_GLYPHS.maximize
           }}</span>
-          <icon-lucide-copy
+          <icon-tabler-copy
             v-else-if="look === 'linux' && windowState.maximized"
             :class="base.icon()"
           />
-          <icon-lucide-square v-else-if="look === 'linux'" :class="base.icon()" />
+          <icon-tabler-square v-else-if="look === 'linux'" :class="base.icon()" />
         </button>
         <button
           v-else
@@ -157,7 +157,7 @@ if (SNAP_LAYOUTS) {
           <span v-if="look === 'windows'" aria-hidden="true" :style="WINDOWS_GLYPH">{{
             WINDOWS_GLYPHS.close
           }}</span>
-          <icon-lucide-x v-else-if="look === 'linux'" :class="base.icon()" />
+          <icon-tabler-x v-else-if="look === 'linux'" :class="base.icon()" />
         </button>
       </template>
     </div>

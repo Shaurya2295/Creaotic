@@ -37,7 +37,7 @@ const ui = chatToolPhotosTheme()
       </template>
       <template v-else>
         <span :class="ui.missing()" aria-hidden="true">
-          <icon-lucide-image-off :class="ui.missingIcon()" />
+          <icon-tabler-photo-off :class="ui.missingIcon()" />
         </span>
         <div :class="ui.details()">
           <p v-if="row.layer" :class="ui.layer()">{{ row.layer }}</p>

@@ -31,9 +31,9 @@ function manageModels(close: () => void): void {
   >
     <template #trigger>
       <button type="button" :class="ui.trigger({ class: 'flex items-center' })">
-        <icon-lucide-bot :class="ui.triggerIcon()" />
+        <icon-tabler-robot :class="ui.triggerIcon()" />
         <span :class="ui.triggerValue()"><slot name="value" /></span>
-        <icon-lucide-chevron-down :class="ui.triggerChevron()" aria-hidden="true" />
+        <icon-tabler-chevron-down :class="ui.triggerChevron()" aria-hidden="true" />
       </button>
     </template>
     <template #option="{ option }">
@@ -43,7 +43,7 @@ function manageModels(close: () => void): void {
       </span>
     </template>
     <template #option-end="{ option }">
-      <icon-lucide-eye
+      <icon-tabler-eye
         v-if="profileOf(option.value)?.takesImages"
         :class="ui.capability()"
         :aria-label="ai.modelCapabilityVision"
@@ -51,7 +51,7 @@ function manageModels(close: () => void): void {
     </template>
     <template #footer="{ close }">
       <button type="button" :class="ui.footer()" @click="manageModels(close)">
-        <span :class="ui.footerIcon()"><icon-lucide-settings class="size-3" /></span>
+        <span :class="ui.footerIcon()"><icon-tabler-settings class="size-3" /></span>
         {{ ai.manageModelsAndRoles }}
       </button>
     </template>

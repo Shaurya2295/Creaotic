@@ -97,8 +97,8 @@ function savedGlyphsNote(issue: DocumentFontFaceStatus): string {
         class="flex size-5 shrink-0 items-center justify-center rounded"
         @click="expanded = !expanded"
       >
-        <icon-lucide-chevron-up v-if="expanded" class="size-3.5" />
-        <icon-lucide-chevron-down v-else class="size-3.5" />
+        <icon-tabler-chevron-up v-if="expanded" class="size-3.5" />
+        <icon-tabler-chevron-down v-else class="size-3.5" />
       </button>
     </template>
 

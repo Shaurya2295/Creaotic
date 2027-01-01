@@ -64,7 +64,7 @@ watch(
       class="max-h-full max-w-full"
     />
     <span v-else class="contents" aria-hidden="true">
-      <slot><icon-lucide-component class="size-4 text-component" /></slot>
+      <slot><icon-tabler-components class="size-4 text-component" /></slot>
     </span>
   </div>
 </template>

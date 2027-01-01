@@ -208,7 +208,7 @@ async function testConnection() {
               data-test-id="settings-storage-test"
               @click="testConnection"
             >
-              <template #leading><icon-lucide-plug-zap aria-hidden="true" /></template>
+              <template #leading><icon-tabler-plug-connected aria-hidden="true" /></template>
               {{ testing ? common.testingConnection : common.testConnection }}
             </AppButton>
             <AppAlert
@@ -249,7 +249,7 @@ async function testConnection() {
             }}</template>
             <template #trailing
               >{{ settings.edit
-              }}<icon-lucide-chevron-right data-direction="reading" class="size-3.5"
+              }}<icon-tabler-chevron-right data-direction="reading" class="size-3.5"
             /></template>
           </AppActionRow>
           <AppButton

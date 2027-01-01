@@ -53,10 +53,10 @@ const voiceState = computed(() => {
       :class="ui.muted()"
       data-test-id="presence-muted"
     >
-      <icon-lucide-mic-off :class="ui.mutedIcon()" aria-hidden="true" />
+      <icon-tabler-microphone-off :class="ui.mutedIcon()" aria-hidden="true" />
     </span>
     <span v-if="agentCount > 0" :class="ui.badge()" :style="{ color: colorToCSS(color) }">
-      <icon-lucide-sparkle :class="ui.badgeIcon()" />{{ agentCount }}
+      <icon-tabler-sparkle :class="ui.badgeIcon()" />{{ agentCount }}
     </span>
   </span>
 </template>

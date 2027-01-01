@@ -39,14 +39,14 @@ const label = computed(() => {
       :data-activity="activity"
       class="relative flex size-3 shrink-0 items-center justify-center"
     >
-      <icon-lucide-sparkles
+      <icon-tabler-sparkles
         v-if="activity === 'working'"
         class="size-3 text-primary"
         :class="motionStyles.pulse"
       />
       <template v-else>
         <component :is="DOCUMENT_KIND_ICONS[kind]" v-if="kind" class="size-3 opacity-50" />
-        <icon-lucide-file v-else class="size-3 opacity-50" />
+        <icon-tabler-file v-else class="size-3 opacity-50" />
         <span
           class="absolute -top-0.5 -inset-e-0.5 size-1.5 rounded-full"
           :class="activity === 'finished' ? 'bg-success' : 'bg-warning'"

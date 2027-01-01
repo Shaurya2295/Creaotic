@@ -129,7 +129,7 @@ function setScope(value: unknown) {
 <template>
   <section :class="ui.panel()" :aria-label="t.versionHistory" data-slot="version-history">
     <PanelHeader>
-      <template #icon><icon-lucide-history class="size-3.5" /></template>
+      <template #icon><icon-tabler-history class="size-3.5" /></template>
       {{ t.versionHistory }}
       <template #actions>
         <AppDropdownMenuRoot :modal="false">
@@ -138,7 +138,7 @@ function setScope(value: unknown) {
               :label="t.versionFilter"
               :active="list.onlyYours.value || !list.showAutosaves.value"
             >
-              <icon-lucide-list-filter class="size-3.5" />
+              <icon-tabler-filter class="size-3.5" />
             </IconButton>
           </DropdownMenuTrigger>
           <DropdownMenuPortal>
@@ -168,10 +168,10 @@ function setScope(value: unknown) {
           :label="t.addToVersionHistory"
           @click="openVersionDialog(shown)"
         >
-          <icon-lucide-plus class="size-3.5" />
+          <icon-tabler-plus class="size-3.5" />
         </IconButton>
         <IconButton :label="t.closeVersionHistory" @click="closeVersionHistory(shown)">
-          <icon-lucide-x class="size-3.5" />
+          <icon-tabler-x class="size-3.5" />
         </IconButton>
       </template>
     </PanelHeader>
@@ -208,7 +208,7 @@ function setScope(value: unknown) {
           <AppDropdownMenuRoot :modal="false">
             <DropdownMenuTrigger as-child>
               <IconButton :label="t.versionOptions">
-                <icon-lucide-ellipsis class="size-3.5" />
+                <icon-tabler-dots class="size-3.5" />
               </IconButton>
             </DropdownMenuTrigger>
             <DropdownMenuPortal>

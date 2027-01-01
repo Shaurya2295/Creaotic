@@ -27,7 +27,7 @@ const itemCls = menuItem({
   <AppDropdownMenuRoot>
     <DropdownMenuTrigger as-child>
       <HudButton icon-only :label="menuMessages.file">
-        <icon-lucide-menu class="size-3.5" />
+        <icon-tabler-menu class="size-3.5" />
       </HudButton>
     </DropdownMenuTrigger>
     <DropdownMenuPortal>

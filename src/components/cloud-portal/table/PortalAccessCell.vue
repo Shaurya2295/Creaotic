@@ -1,9 +1,9 @@
 <script setup lang="ts">
 import { computed } from 'vue'
-import IconLucideGlobe from '~icons/lucide/globe'
-import IconLucideLink from '~icons/lucide/link'
-import IconLucideLock from '~icons/lucide/lock'
-import IconLucidePencilLine from '~icons/lucide/pencil-line'
+import IconLucideGlobe from '~icons/tabler/globe'
+import IconLucideLink from '~icons/tabler/link'
+import IconLucideLock from '~icons/tabler/lock'
+import IconLucidePencilLine from '~icons/tabler/pencil'
 
 import { useMessages } from '@open-pencil/vue/i18n'
 

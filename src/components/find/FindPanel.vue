@@ -82,11 +82,11 @@ async function replaceAll() {
           :placeholder="messages.find"
           @enter="(event) => find.step(event.shiftKey ? -1 : 1)"
         >
-          <template #leading><icon-lucide-search class="size-3.5" /></template>
+          <template #leading><icon-tabler-search class="size-3.5" /></template>
         </AppInput>
         <FindOptionsMenu @replace-shown="replacementField?.focus()" />
         <IconButton :label="common.close" @click="find.close()">
-          <icon-lucide-x class="size-3.5" />
+          <icon-tabler-x class="size-3.5" />
         </IconButton>
       </div>
 
@@ -101,7 +101,7 @@ async function replaceAll() {
           @enter="find.replaceCurrent()"
         >
           <template #leading>
-            <icon-lucide-arrow-right data-direction="reading" class="size-3.5" />
+            <icon-tabler-arrow-right data-direction="reading" class="size-3.5" />
           </template>
         </AppInput>
         <IconButton
@@ -109,14 +109,14 @@ async function replaceAll() {
           :disabled="empty || loadingPages"
           @click="find.replaceCurrent()"
         >
-          <icon-lucide-replace class="size-3.5" />
+          <icon-tabler-replace class="size-3.5" />
         </IconButton>
         <IconButton
           :label="messages.replaceAll"
           :disabled="empty || loadingPages"
           @click="replaceAll"
         >
-          <icon-lucide-replace-all class="size-3.5" />
+          <icon-tabler-replace class="size-3.5" />
         </IconButton>
       </div>
 
@@ -127,10 +127,10 @@ async function replaceAll() {
           <span :class="{ 'sr-only': noMatches }">{{ status }}</span>
         </span>
         <IconButton :label="messages.previous" :disabled="empty" @click="find.step(-1)">
-          <icon-lucide-chevron-up class="size-3.5" />
+          <icon-tabler-chevron-up class="size-3.5" />
         </IconButton>
         <IconButton :label="messages.next" :disabled="empty" @click="find.step(1)">
-          <icon-lucide-chevron-down class="size-3.5" />
+          <icon-tabler-chevron-down class="size-3.5" />
         </IconButton>
       </div>
     </div>

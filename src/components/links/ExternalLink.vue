@@ -26,6 +26,6 @@ const styles = computed(() => {
 <template>
   <a :href="href" target="_blank" rel="noopener noreferrer" :class="styles.base">
     <slot />
-    <icon-lucide-external-link :class="styles.icon" aria-hidden="true" />
+    <icon-tabler-external-link :class="styles.icon" aria-hidden="true" />
   </a>
 </template>

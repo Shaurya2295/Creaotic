@@ -65,7 +65,7 @@ const dotColor = useFigJamColorCSS(() => toolbar.color.value)
     data-property="toolbar-rename"
     @click="emit('rename')"
   >
-    <icon-lucide-text-cursor-input class="size-4" />
+    <icon-tabler-cursor-text class="size-4" />
   </IconButton>
   <IconButton
     size="md"
@@ -75,7 +75,7 @@ const dotColor = useFigJamColorCSS(() => toolbar.color.value)
     data-property="toolbar-lock"
     @click="setLocked(!locked)"
   >
-    <icon-lucide-lock v-if="locked" class="size-4" />
-    <icon-lucide-lock-open v-else class="size-4" />
+    <icon-tabler-lock v-if="locked" class="size-4" />
+    <icon-tabler-lock-open v-else class="size-4" />
   </IconButton>
 </template>

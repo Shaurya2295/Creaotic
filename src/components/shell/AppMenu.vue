@@ -80,14 +80,14 @@ const { choose: chooseMenuAction, run: runChosenAction } = useChosenMenuAction()
         data-test-id="app-settings-trigger"
         @click="openSettingsDialog()"
       >
-        <icon-lucide-settings class="size-3.5" />
+        <icon-tabler-settings class="size-3.5" />
       </IconButton>
       <IconButton
         :label="`${t.toggleUI} (${appMenuShortcutLabel('toggle-ui')})`"
         data-test-id="app-toggle-ui"
         @click="store.state.showUI = !store.state.showUI"
       >
-        <icon-lucide-sidebar class="size-3.5" />
+        <icon-tabler-layout-sidebar class="size-3.5" />
       </IconButton>
     </div>
     <div v-if="!IS_TAURI" class="flex items-center px-1 pb-1">
@@ -133,8 +133,8 @@ const { choose: chooseMenuAction, run: runChosenAction } = useChosenMenuAction()
         :data-start="!overflowEnd || undefined"
         @click="scrollTowardHidden"
       >
-        <icon-lucide-chevron-right data-direction="reading" v-if="overflowEnd" class="size-3.5" />
-        <icon-lucide-chevron-left data-direction="reading" v-else class="size-3.5" />
+        <icon-tabler-chevron-right data-direction="reading" v-if="overflowEnd" class="size-3.5" />
+        <icon-tabler-chevron-left data-direction="reading" v-else class="size-3.5" />
       </button>
     </div>
   </div>

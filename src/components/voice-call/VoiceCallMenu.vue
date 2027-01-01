@@ -119,15 +119,15 @@ function onOpenChange(open: boolean) {
       side="bottom"
       @click="emit('toggleMute')"
     >
-      <icon-lucide-mic-off v-if="muted" class="size-3.5" />
-      <icon-lucide-mic v-else class="size-3.5" />
+      <icon-tabler-microphone-off v-if="muted" class="size-3.5" />
+      <icon-tabler-microphone v-else class="size-3.5" />
     </IconButton>
 
     <AppPopoverRoot @update:open="onOpenChange">
       <PopoverTrigger as-child>
         <IconButton :label="triggerLabel" side="bottom" :class="ui.trigger()">
-          <icon-lucide-chevron-down v-if="inCall" :class="ui.chevron()" />
-          <icon-lucide-headphones v-else class="size-3.5" />
+          <icon-tabler-chevron-down v-if="inCall" :class="ui.chevron()" />
+          <icon-tabler-headphones v-else class="size-3.5" />
           <span v-if="!inCall && othersInCall > 0" :class="ui.count()" aria-hidden="true">
             {{ othersInCall }}
           </span>
@@ -177,14 +177,14 @@ function onOpenChange(open: boolean) {
           <div v-if="inCall" :class="ui.actions()">
             <AppButton variant="outline" :class="ui.action()" @click="emit('toggleMute')">
               <template #leading>
-                <icon-lucide-mic v-if="muted" class="size-3" />
-                <icon-lucide-mic-off v-else class="size-3" />
+                <icon-tabler-microphone v-if="muted" class="size-3" />
+                <icon-tabler-microphone-off v-else class="size-3" />
               </template>
               {{ muteLabel }}
             </AppButton>
             <AppButton color="error" variant="soft" :class="ui.action()" @click="emit('leave')">
               <template #leading>
-                <icon-lucide-phone-off class="size-3" />
+                <icon-tabler-phone-off class="size-3" />
               </template>
               {{ messages.leaveVoiceCall }}
             </AppButton>
@@ -197,7 +197,7 @@ function onOpenChange(open: boolean) {
             @click="emit('join')"
           >
             <template #leading>
-              <icon-lucide-headphones class="size-3" />
+              <icon-tabler-headphones class="size-3" />
             </template>
             {{ joinLabel }}
           </AppButton>

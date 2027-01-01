@@ -8,7 +8,7 @@ import {
   ContextMenuSubContent,
   ContextMenuPortal
 } from 'reka-ui'
-import IconChevronRight from '~icons/lucide/chevron-right'
+import IconChevronRight from '~icons/tabler/chevron-right'
 
 import {
   useEditorCommands,

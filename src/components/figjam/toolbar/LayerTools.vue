@@ -48,7 +48,7 @@ const dotColor = useFigJamColorCSS(() => toolbar.color.value)
       data-property="toolbar-ungroup"
       @click="store.ungroupSelected()"
     >
-      <icon-lucide-ungroup class="size-4" />
+      <icon-tabler-deselect class="size-4" />
     </IconButton>
   </template>
 </template>

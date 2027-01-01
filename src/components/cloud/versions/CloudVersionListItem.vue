@@ -54,7 +54,7 @@ const ui = cloudVersions()
         <span :class="ui.title()">{{ label }}</span>
         <span v-if="description" :class="ui.description()">{{ description }}</span>
         <span v-if="library" :class="ui.library()">
-          <icon-lucide-library class="size-3 shrink-0" aria-hidden="true" />
+          <icon-tabler-library class="size-3 shrink-0" aria-hidden="true" />
           <span class="truncate">{{ library }}</span>
         </span>
         <span v-if="author" :class="ui.author()">{{ author }}</span>

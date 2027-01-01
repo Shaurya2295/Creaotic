@@ -99,12 +99,12 @@ const errors = computed(() => ({
                 :disabled="entry.role === 'viewer'"
                 :class="ui.choice()"
               >
-                <icon-lucide-globe v-if="entry.public" :class="ui.choiceIcon()" />
-                <icon-lucide-layers
+                <icon-tabler-globe v-if="entry.public" :class="ui.choiceIcon()" />
+                <icon-tabler-stack-2
                   v-else-if="entry.kind === 'workspace'"
                   :class="ui.choiceIcon()"
                 />
-                <icon-lucide-database v-else :class="ui.choiceIcon()" />
+                <icon-tabler-database v-else :class="ui.choiceIcon()" />
                 <span :class="ui.choiceLabel()">{{ entry.label }}</span>
                 <span v-if="entry.public" :class="ui.choiceRole()">{{ t.savePublicLabel }}</span>
                 <span v-else-if="entry.role" :class="ui.choiceRole()">

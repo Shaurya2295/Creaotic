@@ -36,7 +36,7 @@ onMounted(() => {
   <main class="flex h-full bg-canvas text-surface">
     <AppPlaceholder size="page" :label="messages.loading">
       <template #icon>
-        <icon-lucide-loader-circle class="size-5 animate-spin motion-reduce:animate-none" />
+        <icon-tabler-loader-2 class="size-5 animate-spin motion-reduce:animate-none" />
       </template>
     </AppPlaceholder>
   </main>

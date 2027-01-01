@@ -50,7 +50,7 @@ const closeName = computed(() => closeLabel ?? common.value.close)
     <slot name="actions" />
     <DialogClose v-if="showClose" as-child>
       <button type="button" data-slot="dialog-close" :class="cls.close" :aria-label="closeName">
-        <slot name="close-icon"><icon-lucide-x class="size-4" /></slot>
+        <slot name="close-icon"><icon-tabler-x class="size-4" /></slot>
       </button>
     </DialogClose>
   </header>

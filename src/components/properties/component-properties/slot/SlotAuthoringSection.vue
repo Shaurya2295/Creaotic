@@ -52,7 +52,7 @@ function blurInput(event: KeyboardEvent) {
         data-property="create-slot"
         @click="authoring.create()"
       >
-        <icon-lucide-square-dashed class="size-3.5 text-slot" />
+        <icon-tabler-square-dashed class="size-3.5 text-slot" />
         {{ panels.createSlot }}
       </AppButton>
       <div
@@ -83,7 +83,7 @@ function blurInput(event: KeyboardEvent) {
           </template>
         </SlotSettingsPopover>
         <IconButton :label="panels.removeSlot" @click="authoring.remove(slot.id)">
-          <icon-lucide-minus class="size-3.5" />
+          <icon-tabler-minus class="size-3.5" />
         </IconButton>
       </div>
     </div>

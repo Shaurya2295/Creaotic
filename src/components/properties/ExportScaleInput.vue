@@ -86,7 +86,7 @@ function isActive(scale: number) {
         <AppDropdownMenuRoot v-model:open="open">
           <DropdownMenuTrigger as-child>
             <button type="button" :aria-label="label" :class="trigger.root">
-              <icon-lucide-chevron-down :class="trigger.chevron" />
+              <icon-tabler-chevron-down :class="trigger.chevron" />
             </button>
           </DropdownMenuTrigger>
           <DropdownMenuPortal v-if="portalActive">
@@ -104,7 +104,7 @@ function isActive(scale: number) {
                   @select="pick(scale)"
                 >
                   <span>{{ scale }}x</span>
-                  <icon-lucide-check v-if="isActive(scale)" class="size-3 text-primary" />
+                  <icon-tabler-check v-if="isActive(scale)" class="size-3 text-primary" />
                 </DropdownMenuItem>
               </MenuScrollArea>
             </DropdownMenuContent>

@@ -582,7 +582,7 @@ watch(
         :copied-label="common.copied"
         data-test-id="code-panel-copy-ref"
       >
-        <template #icon><icon-lucide-book-open class="size-3" aria-hidden="true" /></template>
+        <template #icon><icon-tabler-book class="size-3" aria-hidden="true" /></template>
       </AppCopyButton>
     </header>
 
@@ -602,11 +602,11 @@ watch(
         data-test-id="code-panel-empty"
       >
         <template #icon>
-          <icon-lucide-code class="size-4" />
+          <icon-tabler-code class="size-4" />
         </template>
         <template v-if="source === 'design-jsx'" #action>
           <AppButton color="neutral" variant="soft" size="xs" @click="writeJSX">
-            <icon-lucide-pencil class="size-3" />
+            <icon-tabler-pencil class="size-3" />
             {{ code.writeJSX }}
           </AppButton>
         </template>
@@ -645,7 +645,7 @@ watch(
           data-test-id="code-panel-reset"
           @click="resetDraft"
         >
-          <icon-lucide-rotate-ccw class="size-3" />
+          <icon-tabler-rotate-2 class="size-3" />
           {{ code.reset }}
         </AppButton>
       </CodeStatusBar>

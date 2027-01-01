@@ -158,12 +158,12 @@ function updateSolidColor(
         >
           <template #trigger>
             <IconButton :label="panels.fillStyle" data-property="fill-style"
-              ><icon-lucide-layout-grid class="size-3.5"
+              ><icon-tabler-layout-grid class="size-3.5"
             /></IconButton>
           </template>
         </AppSelect>
         <IconButton :label="panels.addFill" @click="actions.add({ ...fillCtx.defaultFill })">
-          <icon-lucide-plus class="size-3.5" />
+          <icon-tabler-plus class="size-3.5" />
         </IconButton>
       </template>
 

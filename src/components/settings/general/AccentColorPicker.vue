@@ -120,7 +120,7 @@ function onCancel(cause: PickerCancelCause): void {
           :class="[styles.swatch(), styles.system()]"
           :style="systemSwatchStyle"
         >
-          <icon-lucide-monitor :class="styles.systemIcon()" aria-hidden="true" />
+          <icon-tabler-device-desktop :class="styles.systemIcon()" aria-hidden="true" />
         </RadioGroupItem>
       </Tip>
       <Tip v-for="preset in ACCENT_PRESETS" :key="preset" as-child :label="presetLabels[preset]">

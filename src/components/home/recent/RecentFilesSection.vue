@@ -86,8 +86,8 @@ function formattedDate(updatedAt: string): string {
           ]"
         >
           <template #option="{ option }">
-            <icon-lucide-layout-grid v-if="option.value === 'grid'" class="size-3.5" />
-            <icon-lucide-list v-else class="size-3.5" />
+            <icon-tabler-layout-grid v-if="option.value === 'grid'" class="size-3.5" />
+            <icon-tabler-list v-else class="size-3.5" />
           </template>
         </SegmentedControl>
       </div>

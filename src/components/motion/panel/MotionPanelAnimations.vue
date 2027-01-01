@@ -37,12 +37,12 @@ function remove(index: number) {
         :class="styles.animation()"
         @click="node && (ui.pick.value = { kind: 'preset', nodeId: node.id, index })"
       >
-        <icon-lucide-wand-sparkles :class="styles.animationIcon()" />
+        <icon-tabler-wand :class="styles.animationIcon()" />
         <span :class="styles.animationName()">{{ presetLabel(preset) }}</span>
       </button>
       <template #rail="{ removeClass }">
         <IconButton :label="messages.removeAnimation" :class="removeClass" @click="remove(index)">
-          <icon-lucide-minus class="size-3" />
+          <icon-tabler-minus class="size-3" />
         </IconButton>
       </template>
     </PanelItemRow>

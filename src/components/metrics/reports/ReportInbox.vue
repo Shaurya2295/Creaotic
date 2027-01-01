@@ -148,7 +148,7 @@ shortcut('r', reply)
           @click="reading = false"
         >
           <template #leading>
-            <icon-lucide-arrow-left class="size-3.5" data-direction="reading" />
+            <icon-tabler-arrow-left class="size-3.5" data-direction="reading" />
           </template>
           Reports
         </AppButton>
@@ -164,7 +164,7 @@ shortcut('r', reply)
       </template>
       <div v-else class="flex flex-1 items-center justify-center">
         <AppPlaceholder size="compact" :fill="false" label="Choose a report">
-          <template #icon><icon-lucide-inbox class="size-5" /></template>
+          <template #icon><icon-tabler-inbox class="size-5" /></template>
         </AppPlaceholder>
       </div>
     </div>

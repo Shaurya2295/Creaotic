@@ -89,7 +89,7 @@ const workspaceLocations = computed(() =>
           :data-active="isActive({ kind: 'recent', id: 'recent' })"
           @click="emit('select', { kind: 'recent', id: 'recent' })"
         >
-          <icon-lucide-clock :class="ui.icon()" />
+          <icon-tabler-clock :class="ui.icon()" />
           <span :class="ui.label()">{{ t.homeRecent }}</span>
         </button>
       </div>
@@ -99,12 +99,12 @@ const workspaceLocations = computed(() =>
           <span :class="ui.title()">{{ t.productName }}</span>
           <div v-if="account" :class="ui.actions()">
             <IconButton :label="t.homeNewWorkspace" @click="emit('newWorkspace')">
-              <icon-lucide-plus class="size-3.5" />
+              <icon-tabler-plus class="size-3.5" />
             </IconButton>
             <AppDropdownMenuRoot :modal="false">
               <DropdownMenuTrigger as-child>
                 <IconButton :label="t.homeAccount({ email: account.email })">
-                  <icon-lucide-ellipsis class="size-3.5" />
+                  <icon-tabler-dots class="size-3.5" />
                 </IconButton>
               </DropdownMenuTrigger>
               <DropdownMenuPortal>
@@ -127,14 +127,14 @@ const workspaceLocations = computed(() =>
                     :class="menuUI.item({ justify: 'start' })"
                     @select="emit('openAccount')"
                   >
-                    <icon-lucide-external-link :class="menuUI.icon()" />
+                    <icon-tabler-external-link :class="menuUI.icon()" />
                     {{ t.homeAccountSettings }}
                   </DropdownMenuItem>
                   <DropdownMenuItem
                     :class="menuUI.item({ justify: 'start' })"
                     @select="emit('switchServer')"
                   >
-                    <icon-lucide-server :class="menuUI.icon()" />
+                    <icon-tabler-server :class="menuUI.icon()" />
                     {{ t.homeConnectAnotherServer }}
                   </DropdownMenuItem>
                   <DropdownMenuSeparator :class="menuUI.separator()" />
@@ -142,7 +142,7 @@ const workspaceLocations = computed(() =>
                     :class="menuUI.item({ justify: 'start' })"
                     @select="emit('signOut')"
                   >
-                    <icon-lucide-log-out :class="menuUI.icon()" />
+                    <icon-tabler-logout-2 :class="menuUI.icon()" />
                     {{ t.signOut }}
                   </DropdownMenuItem>
                 </DropdownMenuContent>
@@ -161,13 +161,13 @@ const workspaceLocations = computed(() =>
               @click="emit('select', workspace.location)"
             >
               <Tip v-if="workspace.public" :label="t.savePublicHeading">
-                <icon-lucide-globe :class="ui.icon()" role="img" :aria-label="t.savePublicLabel" />
+                <icon-tabler-globe :class="ui.icon()" role="img" :aria-label="t.savePublicLabel" />
               </Tip>
-              <icon-lucide-layers v-else :class="ui.icon()" />
+              <icon-tabler-stack-2 v-else :class="ui.icon()" />
               <span :class="ui.label()">{{ workspace.name }}</span>
               <span :class="ui.trailing()">
                 <Tip v-if="workspace.attention" :label="t.homeAttentionTip">
-                  <icon-lucide-git-compare-arrows
+                  <icon-tabler-git-compare
                     :class="ui.attention()"
                     role="img"
                     :aria-label="t.homeNeedsAttention"
@@ -182,7 +182,7 @@ const workspaceLocations = computed(() =>
               :data-active="isActive({ kind: 'shared', id: 'shared' })"
               @click="emit('select', { kind: 'shared', id: 'shared' })"
             >
-              <icon-lucide-users :class="ui.icon()" />
+              <icon-tabler-users :class="ui.icon()" />
               <span :class="ui.label()">{{ t.homeSharedWithYou }}</span>
               <span v-if="sharedCount" :class="ui.trailing()">{{ sharedCount }}</span>
             </button>
@@ -192,7 +192,7 @@ const workspaceLocations = computed(() =>
               :data-active="isActive({ kind: 'trash', id: 'trash' })"
               @click="emit('select', { kind: 'trash', id: 'trash' })"
             >
-              <icon-lucide-trash-2 :class="ui.icon()" />
+              <icon-tabler-trash :class="ui.icon()" />
               <span :class="ui.label()">{{ t.homeTrash }}</span>
             </button>
           </template>
@@ -201,7 +201,7 @@ const workspaceLocations = computed(() =>
             <AppSkeleton class="w-28" />
           </div>
           <button v-else type="button" :class="ui.item()" @click="emit('connect')">
-            <icon-lucide-log-in :class="ui.icon()" />
+            <icon-tabler-login-2 :class="ui.icon()" />
             <span :class="ui.label()">{{ t.homeSignIn }}</span>
           </button>
         </div>
@@ -211,7 +211,7 @@ const workspaceLocations = computed(() =>
         <div :class="ui.header()">
           <span :class="ui.title()">{{ t.homeStorage }}</span>
           <IconButton :label="t.homeStorageSettings" @click="emit('storageSettings')">
-            <icon-lucide-settings-2 class="size-3.5" />
+            <icon-tabler-settings-2 class="size-3.5" />
           </IconButton>
         </div>
         <div :class="ui.items()">
@@ -221,7 +221,7 @@ const workspaceLocations = computed(() =>
             :data-active="isActive({ kind: 'storage', id: 'storage' })"
             @click="emit('select', { kind: 'storage', id: 'storage' })"
           >
-            <icon-lucide-database :class="ui.icon()" />
+            <icon-tabler-database :class="ui.icon()" />
             <span :class="ui.label()">{{ storage.label }}</span>
             <span :class="ui.trailing()">{{ storage.detail }}</span>
           </button>
@@ -236,7 +236,7 @@ const workspaceLocations = computed(() =>
         :class="ui.item()"
         @click="emit('settings')"
       >
-        <icon-lucide-settings :class="ui.icon()" />
+        <icon-tabler-settings :class="ui.icon()" />
         <span :class="ui.label()">{{ settings.title }}</span>
       </button>
     </div>

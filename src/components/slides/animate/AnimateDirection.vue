@@ -44,18 +44,18 @@ const model = computed({
       :data-property="name"
     >
       <template #option="{ option }">
-        <icon-lucide-arrow-left
+        <icon-tabler-arrow-left
           v-if="option.value === 'LEFT'"
           data-direction="physical"
           class="size-3.5"
         />
-        <icon-lucide-arrow-right
+        <icon-tabler-arrow-right
           v-else-if="option.value === 'RIGHT'"
           data-direction="physical"
           class="size-3.5"
         />
-        <icon-lucide-arrow-down v-else-if="option.value === 'DOWN'" class="size-3.5" />
-        <icon-lucide-arrow-up v-else class="size-3.5" />
+        <icon-tabler-arrow-down v-else-if="option.value === 'DOWN'" class="size-3.5" />
+        <icon-tabler-arrow-up v-else class="size-3.5" />
       </template>
     </SegmentedControl>
   </LeftToRight>

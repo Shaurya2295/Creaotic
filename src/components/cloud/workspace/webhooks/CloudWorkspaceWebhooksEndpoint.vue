@@ -173,7 +173,7 @@ const tableLoading = computed(() => {
     <div :class="ui.webhookHeader()">
       <AppButton size="sm" variant="ghost" @click="emit('back')">
         <template #leading>
-          <icon-lucide-chevron-left class="size-3.5" data-direction="reading" />
+          <icon-tabler-chevron-left class="size-3.5" data-direction="reading" />
         </template>
         {{ t.allWebhooks }}
       </AppButton>
@@ -245,7 +245,7 @@ const tableLoading = computed(() => {
       <div :class="ui.inline()">
         <h3 :class="[ui.sectionTitle(), 'flex-1']">{{ t.recentDeliveries }}</h3>
         <AppButton size="xs" variant="ghost" :disabled="deliveriesLoading" @click="emit('refresh')">
-          <template #leading><icon-lucide-refresh-cw class="size-3" /></template>
+          <template #leading><icon-tabler-refresh class="size-3" /></template>
           {{ common.refresh }}
         </AppButton>
       </div>
@@ -262,7 +262,7 @@ const tableLoading = computed(() => {
             :label="t.noDeliveries"
             :description="t.noDeliveriesDescription"
           >
-            <template #icon><icon-lucide-send class="size-5" /></template>
+            <template #icon><icon-tabler-send class="size-5" /></template>
           </AppPlaceholder>
         </template>
       </AppDataTable>

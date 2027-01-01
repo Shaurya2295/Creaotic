@@ -286,7 +286,7 @@ function onAssetKeydown(event: KeyboardEvent, asset: LocalAsset) {
         "
         @click="openLibraries"
       >
-        <icon-lucide-library class="size-3.5" />
+        <icon-tabler-library class="size-3.5" />
         <span
           v-if="libraryUpdateCount > 0"
           class="absolute top-0.5 inset-e-0.5 min-w-2.5 rounded-full bg-accent px-0.5 text-center text-5xs leading-2.5 text-on-accent"
@@ -301,7 +301,7 @@ function onAssetKeydown(event: KeyboardEvent, asset: LocalAsset) {
           :aria-label="browserMessages.openBrowser"
           @click="openLibraryBrowser()"
         >
-          <icon-lucide-square-arrow-out-up-right class="size-3.5" />
+          <icon-tabler-external-link class="size-3.5" />
         </AppButton>
       </Tip>
       <SegmentedControl
@@ -312,8 +312,8 @@ function onAssetKeydown(event: KeyboardEvent, asset: LocalAsset) {
         :ui="viewUI"
       >
         <template #option="{ option }">
-          <icon-lucide-layout-grid v-if="option.value === 'grid'" class="size-3" />
-          <icon-lucide-list v-else class="size-3" />
+          <icon-tabler-layout-grid v-if="option.value === 'grid'" class="size-3" />
+          <icon-tabler-list v-else class="size-3" />
         </template>
       </SegmentedControl>
     </div>
@@ -406,7 +406,7 @@ function onAssetKeydown(event: KeyboardEvent, asset: LocalAsset) {
                         :aria-label="libraryMessages.assetLibraryBadge"
                         class="flex shrink-0 text-component"
                       >
-                        <icon-lucide-library class="size-3" />
+                        <icon-tabler-library class="size-3" />
                       </span>
                     </Tip>
                     <span data-test-id="asset-name" class="truncate">{{ asset.name }}</span>
@@ -446,7 +446,7 @@ function onAssetKeydown(event: KeyboardEvent, asset: LocalAsset) {
                       @pointerdown.stop
                       @click.stop="asset.docsURL ? openExternalLink(asset.docsURL) : undefined"
                     >
-                      <icon-lucide-book-open class="size-3" />
+                      <icon-tabler-book class="size-3" />
                     </AppButton>
                   </Tip>
                   <Tip :label="commands.createInstance">
@@ -457,7 +457,7 @@ function onAssetKeydown(event: KeyboardEvent, asset: LocalAsset) {
                       @pointerdown.stop
                       @click.stop="insertAsset(asset)"
                     >
-                      <icon-lucide-plus class="size-3" />
+                      <icon-tabler-plus class="size-3" />
                     </AppButton>
                   </Tip>
                 </div>
@@ -495,7 +495,7 @@ function onAssetKeydown(event: KeyboardEvent, asset: LocalAsset) {
         size="compact"
       >
         <template #icon>
-          <icon-lucide-component class="size-4" />
+          <icon-tabler-components class="size-4" />
         </template>
       </AppPlaceholder>
     </div>

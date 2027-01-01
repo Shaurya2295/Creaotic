@@ -74,7 +74,7 @@ const failure = computed(() => {
   <template v-if="account">
     <div :class="styles.signIn()" data-slot="signed-in">
       <p role="status" :class="styles.signInStatus()">
-        <icon-lucide-circle-check :class="styles.signedInIcon()" aria-hidden="true" />
+        <icon-tabler-circle-check :class="styles.signedInIcon()" aria-hidden="true" />
         <span>
           {{ text.signedIn }}
           <span v-if="detail" :class="styles.signInDetail()">{{ detail }}</span>
@@ -91,7 +91,7 @@ const failure = computed(() => {
   <template v-else>
     <div v-if="status === 'waiting' || status === 'verifying'" :class="styles.signIn()">
       <p role="status" :class="styles.signInStatus()">
-        <icon-lucide-loader-2 :class="styles.spinner()" aria-hidden="true" />
+        <icon-tabler-loader-2 :class="styles.spinner()" aria-hidden="true" />
         {{ status === 'waiting' ? text.waiting : text.verifying }}
       </p>
       <div :class="styles.signInActions()">

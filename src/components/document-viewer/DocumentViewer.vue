@@ -47,7 +47,7 @@ const page = computed({
         label="The document could not open"
         description="It may have been deleted, or the editor could not read it."
       >
-        <template #icon><icon-lucide-file-x class="size-5" /></template>
+        <template #icon><icon-tabler-file-x class="size-5" /></template>
       </AppPlaceholder>
       <DocumentCanvas v-else />
     </div>

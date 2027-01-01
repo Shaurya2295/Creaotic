@@ -47,7 +47,7 @@ const presetModel = computed({
   <AppDropdownMenuRoot :modal="false">
     <DropdownMenuTrigger as-child>
       <IconButton size="xs" :label="messages.rules">
-        <icon-lucide-settings-2 class="size-3.5" />
+        <icon-tabler-settings-2 class="size-3.5" />
       </IconButton>
     </DropdownMenuTrigger>
     <DropdownMenuPortal>

@@ -56,6 +56,6 @@ function toggle() {
     :class="styles.keyButton()"
     @click="toggle"
   >
-    <icon-lucide-diamond :class="styles.keyIcon()" />
+    <icon-tabler-diamond :class="styles.keyIcon()" />
   </IconButton>
 </template>

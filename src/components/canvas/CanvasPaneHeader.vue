@@ -67,7 +67,7 @@ function split(direction: SplitDirection) {
     <span :class="headerCls.title()">{{ pageName }}</span>
     <template v-if="previewing">
       <span data-test-id="pane-previewing" :class="headerCls.badge()">
-        <icon-lucide-play class="size-3" />
+        <icon-tabler-play class="size-3" />
         <span :class="headerCls.badgeLabel()">{{ editor.previewing }}</span>
       </span>
       <IconButton
@@ -76,11 +76,11 @@ function split(direction: SplitDirection) {
         size="xs"
         @click="store.togglePlayMotion()"
       >
-        <icon-lucide-pause v-if="store.playMotionState() === 'playing'" :class="headerCls.icon()" />
-        <icon-lucide-play v-else :class="headerCls.icon()" />
+        <icon-tabler-pause v-if="store.playMotionState() === 'playing'" :class="headerCls.icon()" />
+        <icon-tabler-play v-else :class="headerCls.icon()" />
       </IconButton>
       <IconButton :label="editor.resetPreview" size="xs" @click="store.resetPlay()">
-        <icon-lucide-rotate-ccw :class="headerCls.icon()" />
+        <icon-tabler-rotate-2 :class="headerCls.icon()" />
       </IconButton>
       <IconButton
         :label="editor.leavePreview({ shortcut: leaveShortcut })"
@@ -88,7 +88,7 @@ function split(direction: SplitDirection) {
         size="xs"
         @click="store.stopPlay()"
       >
-        <icon-lucide-square :class="headerCls.icon()" />
+        <icon-tabler-square :class="headerCls.icon()" />
       </IconButton>
     </template>
     <ZoomDropdown :pane-id="paneId" />
@@ -96,7 +96,7 @@ function split(direction: SplitDirection) {
       <AppDropdownMenuRoot>
         <DropdownMenuTrigger as-child>
           <IconButton :label="`${menuText.splitRight} / ${menuText.splitDown}`" size="xs">
-            <icon-lucide-panels-top-left :class="headerCls.icon()" />
+            <icon-tabler-layout-dashboard :class="headerCls.icon()" />
           </IconButton>
         </DropdownMenuTrigger>
         <DropdownMenuPortal>
@@ -107,11 +107,11 @@ function split(direction: SplitDirection) {
                 :class="itemCls"
                 @select="split('horizontal')"
               >
-                <icon-lucide-columns-2 :class="menuCls.icon" />
+                <icon-tabler-columns-2 :class="menuCls.icon" />
                 <span>{{ menuText.splitRight }}</span>
               </DropdownMenuItem>
               <DropdownMenuItem :disabled="!canSplit" :class="itemCls" @select="split('vertical')">
-                <icon-lucide-rows-2 :class="menuCls.icon" />
+                <icon-tabler-layout-rows :class="menuCls.icon" />
                 <span>{{ menuText.splitDown }}</span>
               </DropdownMenuItem>
             </MenuScrollArea>
@@ -126,7 +126,7 @@ function split(direction: SplitDirection) {
         :disabled="!canClose"
         @click="store.closePane(paneId)"
       >
-        <icon-lucide-x :class="headerCls.icon()" />
+        <icon-tabler-x :class="headerCls.icon()" />
       </IconButton>
     </div>
   </div>

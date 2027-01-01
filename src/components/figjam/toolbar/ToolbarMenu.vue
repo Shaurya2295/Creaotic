@@ -36,7 +36,7 @@ const MENU_GAP = 8
     <Tip as-child :label="label" :disabled="open">
       <PopoverTrigger :aria-label="label" :data-property="property" :class="styles.trigger()">
         <slot name="trigger" />
-        <icon-lucide-chevron-down :class="styles.chevron()" />
+        <icon-tabler-chevron-down :class="styles.chevron()" />
       </PopoverTrigger>
     </Tip>
     <PopoverPortal>

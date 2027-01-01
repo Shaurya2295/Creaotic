@@ -78,7 +78,7 @@ async function rendering(change: Promise<void>) {
         data-test-id="code-props-reset"
         @click="void rendering(resetCodeInstanceProps(store, nodeId))"
       >
-        <icon-lucide-rotate-ccw class="size-3.5" />
+        <icon-tabler-rotate-2 class="size-3.5" />
       </IconButton>
     </template>
     <div class="flex flex-col gap-1">

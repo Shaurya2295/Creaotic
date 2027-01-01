@@ -71,7 +71,7 @@ function update(value: unknown) {
         :aria-label="messages.ignoredIssues({ count: ignoredCount })"
         :class="styles.filter()"
       >
-        <icon-lucide-eye-off class="size-3" aria-hidden="true" />
+        <icon-tabler-eye-off class="size-3" aria-hidden="true" />
         {{ ignoredCount }}
       </Toggle>
     </Tip>

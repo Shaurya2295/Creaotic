@@ -97,10 +97,10 @@ function chooseProfile(value: AcceptableValue): void {
           :aria-label="triggerLabel"
           data-test-id="chat-agent-model"
         >
-          <icon-lucide-bot :class="ui.modelIcon({ levelless: !shownLevel })" aria-hidden="true" />
+          <icon-tabler-robot :class="ui.modelIcon({ levelless: !shownLevel })" aria-hidden="true" />
           <span :class="ui.model({ levelless: !shownLevel })">{{ profileName }}</span>
           <span v-if="shownLevel" :class="ui.level()">{{ shownLevel }}</span>
-          <icon-lucide-chevron-down :class="ui.chevron()" aria-hidden="true" />
+          <icon-tabler-chevron-down :class="ui.chevron()" aria-hidden="true" />
         </button>
       </DropdownMenuTrigger>
       <DropdownMenuPortal>
@@ -118,7 +118,7 @@ function chooseProfile(value: AcceptableValue): void {
                 :class="itemCls"
               >
                 <DropdownMenuItemIndicator :class="[ui.menuIndicator(), 'absolute inset-s-2']">
-                  <icon-lucide-check class="size-3" />
+                  <icon-tabler-check class="size-3" />
                 </DropdownMenuItemIndicator>
                 <span :class="profile.text()">
                   <span :class="profile.name()">{{ entry.label }}</span>
@@ -137,7 +137,7 @@ function chooseProfile(value: AcceptableValue): void {
                   >
                     {{ sub === effort ? ai.thinkingLevel : ai.agentAccess }}
                     <span :class="ui.menuValue()">{{ sub.label }}</span>
-                    <icon-lucide-chevron-right data-direction="reading" :class="menuCls.icon" />
+                    <icon-tabler-chevron-right data-direction="reading" :class="menuCls.icon" />
                   </DropdownMenuSubTrigger>
                   <DropdownMenuPortal>
                     <DropdownMenuSubContent :side-offset="4" :class="menuCls.content">
@@ -157,7 +157,7 @@ function chooseProfile(value: AcceptableValue): void {
                             <DropdownMenuItemIndicator
                               :class="[ui.menuIndicator(), 'absolute inset-s-2']"
                             >
-                              <icon-lucide-check class="size-3" />
+                              <icon-tabler-check class="size-3" />
                             </DropdownMenuItemIndicator>
                             <span :class="profile.text()">
                               <span :class="profile.name()">{{ value.name }}</span>
@@ -176,7 +176,7 @@ function chooseProfile(value: AcceptableValue): void {
 
             <DropdownMenuSeparator :class="menuCls.separator" />
             <DropdownMenuItem :class="[itemCls, 'text-muted']" @select="manageModels()">
-              <icon-lucide-settings :class="[menuCls.icon, 'absolute inset-s-2']" />
+              <icon-tabler-settings :class="[menuCls.icon, 'absolute inset-s-2']" />
               {{ ai.manageModelsAndRoles }}
             </DropdownMenuItem>
           </MenuScrollArea>

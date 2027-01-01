@@ -53,11 +53,11 @@ const value = computed(() => {
         tabindex="-1"
         @click="playhead.jump(keyframes, -1)"
       >
-        <icon-lucide-chevron-left data-direction="physical" class="size-3" />
+        <icon-tabler-chevron-left data-direction="physical" class="size-3" />
       </IconButton>
       <span :class="styles.keyMark()" :data-on="onKeyframe || undefined" aria-hidden="true" />
       <IconButton :label="text.nextKeyframe" tabindex="-1" @click="playhead.jump(keyframes, 1)">
-        <icon-lucide-chevron-right data-direction="physical" class="size-3" />
+        <icon-tabler-chevron-right data-direction="physical" class="size-3" />
       </IconButton>
       <span :class="styles.value()">{{ value }}</span>
     </div>

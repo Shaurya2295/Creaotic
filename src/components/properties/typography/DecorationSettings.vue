@@ -236,14 +236,14 @@ function solid(next: Color): Fill {
         :label="typography.removeDecorationColor"
         @click="change('textDecorationFills', [])"
       >
-        <icon-lucide-minus class="size-3.5" />
+        <icon-tabler-minus class="size-3.5" />
       </IconButton>
       <IconButton
         v-else
         :label="typography.addDecorationColor"
         @click="change('textDecorationFills', [solid(textColor)])"
       >
-        <icon-lucide-plus class="size-3.5" />
+        <icon-tabler-plus class="size-3.5" />
       </IconButton>
     </PanelFieldGroup>
   </div>

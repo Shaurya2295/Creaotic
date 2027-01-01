@@ -101,7 +101,7 @@ function onGripKey(event: KeyboardEvent) {
       aria-keyshortcuts="ArrowUp ArrowDown"
       @keydown="onGripKey"
     >
-      <icon-lucide-grip-vertical class="size-3.5" />
+      <icon-tabler-grip-vertical class="size-3.5" />
     </IconButton>
     <component :is="icon" :class="styles({ hidden }).icon()" aria-hidden="true" />
     <span :class="styles({ hidden }).label()">
@@ -116,7 +116,7 @@ function onGripKey(event: KeyboardEvent) {
           :class="styles().options()"
           :label="settings.toolbarOptions({ tool: label })"
         >
-          <icon-lucide-ellipsis class="size-3.5" />
+          <icon-tabler-dots class="size-3.5" />
         </IconButton>
       </DropdownMenuTrigger>
       <DropdownMenuPortal>
@@ -133,7 +133,7 @@ function onGripKey(event: KeyboardEvent) {
               :disabled="!canMoveUp"
               @select="emit('move', -1, 'options')"
             >
-              <icon-lucide-arrow-up :class="menu.icon" />
+              <icon-tabler-arrow-up :class="menu.icon" />
               {{ settings.toolbarMoveUp }}
             </DropdownMenuItem>
             <DropdownMenuItem
@@ -141,17 +141,17 @@ function onGripKey(event: KeyboardEvent) {
               :disabled="!canMoveDown"
               @select="emit('move', 1, 'options')"
             >
-              <icon-lucide-arrow-down :class="menu.icon" />
+              <icon-tabler-arrow-down :class="menu.icon" />
               {{ settings.toolbarMoveDown }}
             </DropdownMenuItem>
             <template v-if="groupWith || inFlyout">
               <DropdownMenuSeparator :class="menu.separator" />
               <DropdownMenuItem v-if="groupWith" :class="menu.item" @select="emit('group')">
-                <icon-lucide-link-2 :class="menu.icon" />
+                <icon-tabler-link :class="menu.icon" />
                 {{ settings.toolbarGroupWith({ tool: groupWith }) }}
               </DropdownMenuItem>
               <DropdownMenuItem v-if="inFlyout" :class="menu.item" @select="emit('ungroup')">
-                <icon-lucide-unlink-2 :class="menu.icon" />
+                <icon-tabler-unlink :class="menu.icon" />
                 {{ settings.toolbarUngroup }}
               </DropdownMenuItem>
             </template>

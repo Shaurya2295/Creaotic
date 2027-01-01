@@ -204,7 +204,7 @@ function commitCropZoom(zoom: number) {
         data-test-id="fill-picker-crop-rotate"
         @click="emit('cropRotate')"
       >
-        <icon-lucide-rotate-cw class="size-3.5" />
+        <icon-tabler-rotate-clockwise-2 class="size-3.5" />
       </IconButton>
       <IconButton
         v-else-if="scaleMode !== 'CROP'"
@@ -213,7 +213,7 @@ function commitCropZoom(zoom: number) {
         data-test-id="fill-picker-rotate-image"
         @click="rotate"
       >
-        <icon-lucide-rotate-cw class="size-3.5" />
+        <icon-tabler-rotate-clockwise-2 class="size-3.5" />
       </IconButton>
       <AppButton
         v-else-if="cropTarget"
@@ -289,7 +289,7 @@ function commitCropZoom(zoom: number) {
           data-test-id="fill-picker-choose-image"
           @click="pickImage()"
         >
-          <template #leading><icon-lucide-upload class="size-3" /></template>
+          <template #leading><icon-tabler-upload class="size-3" /></template>
           {{ fill.imageHash ? pickerMessages.replaceImage : pickerMessages.chooseImage }}
         </AppButton>
         <PhotoPicker :heading="pickerMessages.stockPhoto" @select="fillWithPhoto">
@@ -300,7 +300,7 @@ function commitCropZoom(zoom: number) {
               class="w-32 bg-panel"
               data-test-id="fill-picker-stock-photo"
             >
-              <template #leading><icon-lucide-image-plus class="size-3" /></template>
+              <template #leading><icon-tabler-photo-plus class="size-3" /></template>
               {{ pickerMessages.stockPhoto }}
             </AppButton>
           </template>

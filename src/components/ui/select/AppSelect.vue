@@ -108,7 +108,7 @@ function closePopup(): void {
       <SelectValue :placeholder="placeholder" :class="styles.value({ class: ui?.value })">
         {{ displayLabel ?? selectedLabel ?? placeholder }}
       </SelectValue>
-      <icon-lucide-chevron-down :class="styles.chevron({ class: ui?.chevron })" />
+      <icon-tabler-chevron-down :class="styles.chevron({ class: ui?.chevron })" />
     </SelectTrigger>
     <AppSelectContent v-if="portalActive" :placement="contentPlacement" :ui="contentUI">
       <template v-for="(group, index) in optionGroups" :key="index">

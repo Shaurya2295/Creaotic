@@ -76,7 +76,7 @@ watch(
         <span :class="ui.barHost()">{{ account.email }}</span>
         <AccountAvatar :id="account.id" :name="account.name" :image="account.image" />
         <IconButton :label="messages.signOut" @click="emit('signOut')">
-          <icon-lucide-log-out class="size-3.5" />
+          <icon-tabler-logout-2 class="size-3.5" />
         </IconButton>
       </div>
     </header>
@@ -120,8 +120,8 @@ watch(
           :data-start="!overflowEnd || undefined"
           @click="scrollTowardHidden"
         >
-          <icon-lucide-chevron-right data-direction="reading" v-if="overflowEnd" class="size-3.5" />
-          <icon-lucide-chevron-left data-direction="reading" v-else class="size-3.5" />
+          <icon-tabler-chevron-right data-direction="reading" v-if="overflowEnd" class="size-3.5" />
+          <icon-tabler-chevron-left data-direction="reading" v-else class="size-3.5" />
         </button>
       </div>
       <main :class="ui.main()">

@@ -133,7 +133,7 @@ function submitInvite() {
           density="compact"
           class="min-w-0 flex-1"
         >
-          <template #leading><icon-lucide-user-plus class="size-3.5" /></template>
+          <template #leading><icon-tabler-user-plus class="size-3.5" /></template>
         </AppInput>
         <AppSelect
           v-model="invitePermission"
@@ -152,7 +152,7 @@ function submitInvite() {
         <ul :class="ui.list()">
           <li v-for="member in members" :key="member.id" :class="ui.row()">
             <span v-if="member.pendingUntil" :class="ui.pendingAvatar()">
-              <icon-lucide-mail class="size-3" />
+              <icon-tabler-mail class="size-3" />
             </span>
             <AccountAvatar v-else :id="member.id" :name="member.name" size="md" />
             <span :class="ui.rowBody()">
@@ -182,7 +182,7 @@ function submitInvite() {
             />
           </li>
           <li v-if="workspace" :class="ui.row()">
-            <span :class="ui.groupAvatar()"><icon-lucide-layers class="size-3.5" /></span>
+            <span :class="ui.groupAvatar()"><icon-tabler-stack-2 class="size-3.5" /></span>
             <span :class="ui.rowBody()">
               <span :class="ui.rowName()">{{
                 t.shareEveryoneIn({ workspace: workspace.name })
@@ -202,8 +202,8 @@ function submitInvite() {
         <h3 id="share-link-heading" :class="ui.heading()">{{ t.shareGeneralAccess }}</h3>
         <div :class="ui.access()">
           <span :class="ui.accessIcon()" :data-access="link.access">
-            <icon-lucide-globe v-if="link.access === 'link'" class="size-4" />
-            <icon-lucide-lock v-else class="size-4" />
+            <icon-tabler-globe v-if="link.access === 'link'" class="size-4" />
+            <icon-tabler-lock v-else class="size-4" />
           </span>
           <div :class="ui.accessBody()">
             <AppSelect
@@ -256,16 +256,16 @@ function submitInvite() {
         <template v-else-if="link.access === 'link' && !link.copyable">
           <Tip :label="t.shareResetLinkTip">
             <AppButton variant="outline" @click="emit('resetLink')">
-              <template #leading><icon-lucide-refresh-cw class="size-3.5" /></template>
+              <template #leading><icon-tabler-refresh class="size-3.5" /></template>
               {{ t.shareResetLink }}
             </AppButton>
           </Tip>
         </template>
         <AppButton v-else-if="link.access === 'link'" variant="outline" @click="emit('copyLink')">
           <template #leading>
-            <icon-lucide-share-2 v-if="sendsLink" class="size-3.5" />
-            <icon-lucide-check v-else-if="copied" class="size-3.5" />
-            <icon-lucide-link v-else class="size-3.5" />
+            <icon-tabler-share-2 v-if="sendsLink" class="size-3.5" />
+            <icon-tabler-check v-else-if="copied" class="size-3.5" />
+            <icon-tabler-link v-else class="size-3.5" />
           </template>
           {{ sendsLink ? t.shareSendLink : copied ? t.shareLinkCopied : t.shareCopyLink }}
         </AppButton>
@@ -275,8 +275,8 @@ function submitInvite() {
         >
           <AppButton variant="outline" @click="emit('copyEmbed')">
             <template #leading>
-              <icon-lucide-check v-if="embedCopied" class="size-3.5" />
-              <icon-lucide-code v-else class="size-3.5" />
+              <icon-tabler-check v-if="embedCopied" class="size-3.5" />
+              <icon-tabler-code v-else class="size-3.5" />
             </template>
             {{ embedCopied ? t.shareEmbedCopied : t.shareCopyEmbed }}
           </AppButton>
