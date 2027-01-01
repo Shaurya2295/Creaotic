@@ -195,7 +195,7 @@ const menu = useMenuUI()
                   :aria-label="t.moreAnswers"
                   :class="ui.more()"
                 >
-                  <icon-tabler-chevron-down class="size-3.5" aria-hidden="true" />
+                  <icon-lucide-chevron-down class="size-3.5" aria-hidden="true" />
                 </AppButton>
               </DropdownMenuTrigger>
               <DropdownMenuPortal>

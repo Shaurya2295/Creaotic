@@ -1,7 +1,7 @@
-import IconCircle from '~icons/tabler/circle'
-import IconFrame from '~icons/tabler/frame'
-import IconSquare from '~icons/tabler/square'
-import IconType from '~icons/tabler/typography'
+import IconCircle from '~icons/lucide/circle'
+import IconFrame from '~icons/lucide/frame'
+import IconSquare from '~icons/lucide/square'
+import IconType from '~icons/lucide/type'
 
 import type { LintFix } from '@open-pencil/core/lint'
 

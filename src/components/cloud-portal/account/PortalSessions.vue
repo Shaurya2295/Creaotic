@@ -1,9 +1,9 @@
 <script setup lang="ts">
 import { createColumnHelper } from '@tanstack/vue-table'
 import { computed, h, ref, type Component } from 'vue'
-import IconAppWindow from '~icons/tabler/app-window'
-import IconGlobe from '~icons/tabler/globe'
-import IconLogIn from '~icons/tabler/login-2'
+import IconAppWindow from '~icons/lucide/app-window'
+import IconGlobe from '~icons/lucide/globe'
+import IconLogIn from '~icons/lucide/log-in'
 
 import { useMessages } from '@open-pencil/vue/i18n'
 

@@ -130,7 +130,7 @@ function pick(id: string) {
         :description="pickerMessages.photoKeyDescription({ service: serviceName })"
         data-test-id="photo-picker-key-needed"
       >
-        <template #icon><icon-tabler-key class="size-5" /></template>
+        <template #icon><icon-lucide-key-round class="size-5" /></template>
         <template #action>
           <AppButton color="primary" variant="solid" @click="openKeySettings">{{
             pickerMessages.photoKeyAction

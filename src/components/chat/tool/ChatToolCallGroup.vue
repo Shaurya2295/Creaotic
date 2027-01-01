@@ -45,13 +45,13 @@ const label = computed(() => {
   <div v-else class="space-y-1.5">
     <CollapsibleRoot :class="ui.root()" data-slot="chat-tool-group">
       <CollapsibleTrigger :class="ui.trigger()" :aria-label="label">
-        <icon-tabler-list-check :class="ui.icon()" aria-hidden="true" />
+        <icon-lucide-list-checks :class="ui.icon()" aria-hidden="true" />
         <span :class="ui.names()" aria-hidden="true">{{ names }}</span>
         <AppBadge v-if="failed" :ui="{ base: ui.failed() }" aria-hidden="true">
           {{ ai.toolStepsFailed({ count: failed }) }}
         </AppBadge>
         <AppBadge aria-hidden="true">{{ earlier.length }}</AppBadge>
-        <icon-tabler-chevron-down :class="ui.chevron()" aria-hidden="true" />
+        <icon-lucide-chevron-down :class="ui.chevron()" aria-hidden="true" />
       </CollapsibleTrigger>
       <CollapsibleContent :class="collapsibleContentMotion">
         <div :class="ui.items()">

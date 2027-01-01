@@ -42,7 +42,7 @@ const panels = useMessages('panels')
               )
             "
           >
-            <icon-tabler-layout-navbar class="size-3.5" />
+            <icon-lucide-layout-panel-top class="size-3.5" />
           </IconButton>
         </template>
 

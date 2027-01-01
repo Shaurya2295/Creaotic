@@ -69,7 +69,7 @@ function handleAlign(
           :active="ignoresAutoLayout"
           @click="actions.toggleIgnoreAutoLayout"
         >
-          <icon-tabler-scan class="size-3.5" />
+          <icon-lucide-scan class="size-3.5" />
         </IconButton>
       </template>
       <div
@@ -84,21 +84,21 @@ function handleAlign(
             size="xs"
             @click="handleAlign(actions.align, 'horizontal', 'min')"
           >
-            <icon-tabler-layout-align-left class="size-3.5" />
+            <icon-lucide-align-start-vertical class="size-3.5" />
           </IconButton>
           <IconButton
             :label="panels.alignCenterHorizontally"
             size="xs"
             @click="handleAlign(actions.align, 'horizontal', 'center')"
           >
-            <icon-tabler-layout-align-center class="size-3.5" />
+            <icon-lucide-align-center-vertical class="size-3.5" />
           </IconButton>
           <IconButton
             :label="panels.alignRight"
             size="xs"
             @click="handleAlign(actions.align, 'horizontal', 'max')"
           >
-            <icon-tabler-layout-align-right class="size-3.5" />
+            <icon-lucide-align-end-vertical class="size-3.5" />
           </IconButton>
         </div>
         <div class="flex gap-0.5">
@@ -107,21 +107,21 @@ function handleAlign(
             size="xs"
             @click="handleAlign(actions.align, 'vertical', 'min')"
           >
-            <icon-tabler-layout-align-top class="size-3.5" />
+            <icon-lucide-align-start-horizontal class="size-3.5" />
           </IconButton>
           <IconButton
             :label="panels.alignCenterVertically"
             size="xs"
             @click="handleAlign(actions.align, 'vertical', 'center')"
           >
-            <icon-tabler-layout-align-middle class="size-3.5" />
+            <icon-lucide-align-center-horizontal class="size-3.5" />
           </IconButton>
           <IconButton
             :label="panels.alignBottom"
             size="xs"
             @click="handleAlign(actions.align, 'vertical', 'max')"
           >
-            <icon-tabler-layout-align-bottom class="size-3.5" />
+            <icon-lucide-align-end-horizontal class="size-3.5" />
           </IconButton>
           <AlignmentActionsMenu v-if="canTidy" />
         </div>
@@ -166,19 +166,19 @@ function handleAlign(
             @cancel="actions.cancelProp('rotation')"
           >
             <template #icon>
-              <icon-tabler-rotate-clockwise-2 class="size-3" />
+              <icon-lucide-rotate-cw class="size-3" />
             </template>
           </NumberField>
         </Tip>
         <div class="flex h-6 items-center justify-end gap-0.5">
           <IconButton :label="panels.flipHorizontal" size="xs" @click="actions.flip('horizontal')">
-            <icon-tabler-flip-horizontal class="size-3.5" />
+            <icon-lucide-flip-horizontal-2 class="size-3.5" />
           </IconButton>
           <IconButton :label="panels.flipVertical" size="xs" @click="actions.flip('vertical')">
-            <icon-tabler-flip-vertical class="size-3.5" />
+            <icon-lucide-flip-vertical-2 class="size-3.5" />
           </IconButton>
           <IconButton :label="panels.rotate90" size="xs" @click="actions.rotate(90)">
-            <icon-tabler-rotate-rectangle class="size-3.5" />
+            <icon-lucide-rotate-cw-square class="size-3.5" />
           </IconButton>
           <IsometricMenu
             v-if="skews"

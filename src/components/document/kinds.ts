@@ -1,6 +1,6 @@
-import IconLucidePenTool from '~icons/tabler/vector-bezier'
-import IconLucidePresentation from '~icons/tabler/presentation'
-import IconLucideStickyNote from '~icons/tabler/note'
+import IconLucidePenTool from '~icons/lucide/pen-tool'
+import IconLucidePresentation from '~icons/lucide/presentation'
+import IconLucideStickyNote from '~icons/lucide/sticky-note'
 
 import type { DocumentKind } from '@open-pencil/scene-graph'
 

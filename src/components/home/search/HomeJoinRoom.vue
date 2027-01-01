@@ -47,10 +47,10 @@ function join() {
         side="bottom"
         data-test-id="home-join-room"
       >
-        <icon-tabler-users class="size-4" />
+        <icon-lucide-users class="size-4" />
       </IconButton>
       <AppButton v-else :size="size" variant="outline" data-test-id="home-join-room">
-        <template #leading><icon-tabler-users class="size-3.5" /></template>
+        <template #leading><icon-lucide-users class="size-3.5" /></template>
         {{ messages.joinRoomEllipsis }}
       </AppButton>
     </PopoverTrigger>

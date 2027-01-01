@@ -125,7 +125,7 @@ defineOptions({ inheritAttrs: false })
           }"
           :ui="{ root: 'size-3.5 shrink-0 rounded-sm' }"
         />
-        <icon-tabler-diamond v-else class="size-3.5 text-muted" />
+        <icon-lucide-diamond v-else class="size-3.5 text-muted" />
       </template>
       <template #trailing="{ item }">
         <span
@@ -142,7 +142,7 @@ defineOptions({ inheritAttrs: false })
           class="w-full justify-start"
           @click="detach"
         >
-          <template #leading><icon-tabler-unlink class="size-3" /></template>
+          <template #leading><icon-lucide-unlink class="size-3" /></template>
           {{ detachLabel }}
         </AppButton>
         <form
@@ -169,7 +169,7 @@ defineOptions({ inheritAttrs: false })
           class="w-full justify-start"
           @click="startCreate"
         >
-          <template #leading><icon-tabler-plus class="size-3" /></template>
+          <template #leading><icon-lucide-plus class="size-3" /></template>
           <span class="min-w-0 flex-1 truncate text-start">{{ createLabel }}</span>
         </AppButton>
       </template>

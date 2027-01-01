@@ -138,7 +138,7 @@ function decorated(value: MixedValue<string>): boolean {
           data-test-id="font-settings-trigger"
           @click="openSettingsDialog('fonts')"
         >
-          <icon-tabler-settings class="size-3.5" />
+          <icon-lucide-settings class="size-3.5" />
         </IconButton>
         <Tip
           v-if="ctx.hasMissingFonts.value"
@@ -149,7 +149,7 @@ function decorated(value: MixedValue<string>): boolean {
             ctx.missingFonts.value.join(', ')
           "
         >
-          <icon-tabler-alert-triangle
+          <icon-lucide-alert-triangle
             role="img"
             :aria-label="
               'Missing font' +
@@ -254,10 +254,10 @@ function decorated(value: MixedValue<string>): boolean {
               @change="ctx.actions.align($event as 'LEFT' | 'CENTER' | 'RIGHT' | 'JUSTIFIED')"
             >
               <template #option="{ option }">
-                <icon-tabler-align-left v-if="option.value === 'LEFT'" class="size-3.5" />
-                <icon-tabler-align-center v-else-if="option.value === 'CENTER'" class="size-3.5" />
-                <icon-tabler-align-right v-else-if="option.value === 'RIGHT'" class="size-3.5" />
-                <icon-tabler-align-justified v-else class="size-3.5" />
+                <icon-lucide-align-left v-if="option.value === 'LEFT'" class="size-3.5" />
+                <icon-lucide-align-center v-else-if="option.value === 'CENTER'" class="size-3.5" />
+                <icon-lucide-align-right v-else-if="option.value === 'RIGHT'" class="size-3.5" />
+                <icon-lucide-align-justify v-else class="size-3.5" />
               </template>
             </SegmentedControl>
           </LeftToRight>
@@ -271,15 +271,15 @@ function decorated(value: MixedValue<string>): boolean {
             @change="ctx.actions.setVerticalAlign($event as 'TOP' | 'CENTER' | 'BOTTOM')"
           >
             <template #option="{ option }">
-              <icon-tabler-layout-align-top
+              <icon-lucide-align-vertical-justify-start
                 v-if="option.value === 'TOP'"
                 class="size-3.5"
               />
-              <icon-tabler-layout-align-middle
+              <icon-lucide-align-vertical-justify-center
                 v-else-if="option.value === 'CENTER'"
                 class="size-3.5"
               />
-              <icon-tabler-layout-align-bottom v-else class="size-3.5" />
+              <icon-lucide-align-vertical-justify-end v-else class="size-3.5" />
             </template>
           </SegmentedControl>
         </PanelFieldGroup>
@@ -309,7 +309,7 @@ function decorated(value: MixedValue<string>): boolean {
               :active="ctx.activeFormatting.value.includes('bold')"
               @click="ctx.actions.toggleBold"
             >
-              <icon-tabler-bold class="size-3.5" />
+              <icon-lucide-bold class="size-3.5" />
             </IconButton>
             <IconButton
               :label="`${menu.italic} (${appMenuShortcutLabel('text.italic')})`"
@@ -317,7 +317,7 @@ function decorated(value: MixedValue<string>): boolean {
               :active="ctx.activeFormatting.value.includes('italic')"
               @click="ctx.actions.toggleItalic"
             >
-              <icon-tabler-italic class="size-3.5" />
+              <icon-lucide-italic class="size-3.5" />
             </IconButton>
             <IconButton
               :label="`${menu.underline} (${appMenuShortcutLabel('text.underline')})`"
@@ -325,7 +325,7 @@ function decorated(value: MixedValue<string>): boolean {
               :active="ctx.activeFormatting.value.includes('underline')"
               @click="ctx.actions.toggleDecoration('UNDERLINE')"
             >
-              <icon-tabler-underline class="size-3.5" />
+              <icon-lucide-underline class="size-3.5" />
             </IconButton>
             <IconButton
               :label="menu.strikethrough"
@@ -333,7 +333,7 @@ function decorated(value: MixedValue<string>): boolean {
               :active="ctx.activeFormatting.value.includes('strikethrough')"
               @click="ctx.actions.toggleDecoration('STRIKETHROUGH')"
             >
-              <icon-tabler-strikethrough class="size-3.5" />
+              <icon-lucide-strikethrough class="size-3.5" />
             </IconButton>
           </PanelToolbar>
         </PanelFieldGroup>
@@ -416,16 +416,16 @@ function decorated(value: MixedValue<string>): boolean {
                 @change="ctx.actions.setListType($event as TextListType)"
               >
                 <template #option="{ option }">
-                  <icon-tabler-list v-if="option.value === 'UNORDERED'" class="size-3.5" />
-                  <icon-tabler-list-numbers
+                  <icon-lucide-list v-if="option.value === 'UNORDERED'" class="size-3.5" />
+                  <icon-lucide-list-ordered
                     v-else-if="option.value === 'ORDERED'"
                     class="size-3.5"
                   />
-                  <icon-tabler-checklist
+                  <icon-lucide-list-todo
                     v-else-if="option.value === 'CHECKLIST'"
                     class="size-3.5"
                   />
-                  <icon-tabler-minus v-else class="size-3.5" />
+                  <icon-lucide-minus v-else class="size-3.5" />
                 </template>
               </SegmentedControl>
               <IconButton
@@ -434,7 +434,7 @@ function decorated(value: MixedValue<string>): boolean {
                 data-property="hanging-lists"
                 @click="ctx.actions.setHangingList(ctx.merged('hangingList') !== true)"
               >
-                <icon-tabler-indent-decrease class="size-3.5" />
+                <icon-lucide-list-indent-decrease class="size-3.5" />
               </IconButton>
             </div>
             <PanelGrid :columns="3">
@@ -455,15 +455,15 @@ function decorated(value: MixedValue<string>): boolean {
                   @cancel="ctx.actions.cancelParagraphSpacing()"
                 >
                   <template #icon>
-                    <icon-tabler-layout-distribute-vertical
+                    <icon-lucide-between-vertical-start
                       v-if="field.key === 'listSpacing'"
                       class="size-3"
                     />
-                    <icon-tabler-pilcrow
+                    <icon-lucide-pilcrow
                       v-else-if="field.key === 'paragraphSpacing'"
                       class="size-3"
                     />
-                    <icon-tabler-arrow-bar-to-right v-else class="size-3" />
+                    <icon-lucide-arrow-right-to-line v-else class="size-3" />
                   </template>
                 </NumberField>
               </Tip>

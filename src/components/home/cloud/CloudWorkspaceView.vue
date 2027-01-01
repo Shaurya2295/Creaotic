@@ -103,11 +103,11 @@ const metadata = (document: CloudDocumentRow) =>
       </div>
       <div class="flex items-center gap-1">
         <AppButton v-if="role" size="sm" variant="ghost" @click="emit('members')">
-          <template #leading><icon-tabler-users class="size-3.5" /></template>
+          <template #leading><icon-lucide-users class="size-3.5" /></template>
           {{ t.homeMembers }}
         </AppButton>
         <IconButton :label="common.refresh" class="size-7" @click="emit('refresh')">
-          <icon-tabler-refresh class="size-3.5" />
+          <icon-lucide-refresh-cw class="size-3.5" />
         </IconButton>
         <SegmentedControl
           v-model="view"
@@ -119,8 +119,8 @@ const metadata = (document: CloudDocumentRow) =>
           ]"
         >
           <template #option="{ option }">
-            <icon-tabler-layout-grid v-if="option.value === 'grid'" class="size-3.5" />
-            <icon-tabler-list v-else class="size-3.5" />
+            <icon-lucide-layout-grid v-if="option.value === 'grid'" class="size-3.5" />
+            <icon-lucide-list v-else class="size-3.5" />
           </template>
         </SegmentedControl>
       </div>
@@ -180,10 +180,10 @@ const metadata = (document: CloudDocumentRow) =>
       :description="role ? t.homeEmptyWorkspaceDescription : t.homeNothingSharedDescription"
       :ui="{ root: 'rounded-lg border border-dashed border-border py-10' }"
     >
-      <template #icon><icon-tabler-stack-2 class="size-5" /></template>
+      <template #icon><icon-lucide-layers class="size-5" /></template>
       <template v-if="canCreate" #action>
         <AppButton color="primary" variant="solid" @click="emit('newDesign')">
-          <template #leading><icon-tabler-plus class="size-3.5" /></template>
+          <template #leading><icon-lucide-plus class="size-3.5" /></template>
           {{ t.homeNewDesign }}
         </AppButton>
       </template>
@@ -211,20 +211,20 @@ const metadata = (document: CloudDocumentRow) =>
       >
         <template #status>
           <Tip v-if="document.permission === 'view'" :label="t.homeViewOnlyTip">
-            <icon-tabler-eye class="size-3" role="img" :aria-label="t.viewOnly" />
+            <icon-lucide-eye class="size-3" role="img" :aria-label="t.viewOnly" />
           </Tip>
           <Tip
             v-if="document.libraryName"
             :label="t.homeLibraryTip({ name: document.libraryName })"
           >
-            <icon-tabler-library
+            <icon-lucide-library
               class="size-3 text-component"
               role="img"
               :aria-label="t.homeLibraryTip({ name: document.libraryName })"
             />
           </Tip>
           <Tip v-if="document.shared" :label="t.homeSharedTip">
-            <icon-tabler-users class="size-3" role="img" :aria-label="t.homeShared" />
+            <icon-lucide-users class="size-3" role="img" :aria-label="t.homeShared" />
           </Tip>
           <CloudSyncIcon :state="document.sync" />
         </template>

@@ -208,8 +208,8 @@ function label(slide: SceneNode): string {
         :disabled="slides.length === 0"
         @click="toggleView"
       >
-        <icon-tabler-layout-grid v-if="onStage" class="size-3.5" />
-        <icon-tabler-square v-else class="size-3.5" />
+        <icon-lucide-layout-grid v-if="onStage" class="size-3.5" />
+        <icon-lucide-square v-else class="size-3.5" />
       </IconButton>
       <IconButton
         :label="messages.newSlide"
@@ -217,7 +217,7 @@ function label(slide: SceneNode): string {
         :disabled="!canEdit"
         @click="store.addSlide()"
       >
-        <icon-tabler-plus class="size-3.5" />
+        <icon-lucide-plus class="size-3.5" />
       </IconButton>
     </div>
     <p v-if="slides.length === 0" :class="base.empty()">{{ messages.noSlides }}</p>
@@ -270,7 +270,7 @@ function label(slide: SceneNode): string {
                   :class="base.disclosure()"
                   @click.stop="setCollapsed(sectionOf(slide), !collapsed.has(sectionOf(slide)))"
                 >
-                  <icon-tabler-chevron-right
+                  <icon-lucide-chevron-right
                     data-direction="reading"
                     :class="base.disclosureIcon()"
                   />
@@ -286,15 +286,15 @@ function label(slide: SceneNode): string {
                     @visible="want(slide.id, $event)"
                   />
                   <span :class="rowStyles(slide).marks()">
-                    <icon-tabler-eye-off
+                    <icon-lucide-eye-off
                       v-if="slideSettings(slide)?.skipped"
                       :class="rowStyles(slide).mark()"
                     />
-                    <icon-tabler-note
+                    <icon-lucide-sticky-note
                       v-if="slideSettings(slide)?.notes"
                       :class="rowStyles(slide).mark()"
                     />
-                    <icon-tabler-chevrons-right
+                    <icon-lucide-chevrons-right
                       v-if="slideSettings(slide)?.transition"
                       data-direction="reading"
                       :class="rowStyles(slide).mark()"
@@ -311,7 +311,7 @@ function label(slide: SceneNode): string {
                     :disabled="!canEdit"
                     @select="store.addSlide(slide.id)"
                   >
-                    <icon-tabler-plus :class="menuCls.icon" />
+                    <icon-lucide-plus :class="menuCls.icon" />
                     <span>{{ messages.newSlide }}</span>
                   </ContextMenuItem>
                   <ContextMenuItem
@@ -319,7 +319,7 @@ function label(slide: SceneNode): string {
                     :disabled="!canEdit"
                     @select="store.duplicateSlides(store.state.selectedIds)"
                   >
-                    <icon-tabler-copy :class="menuCls.icon" />
+                    <icon-lucide-copy :class="menuCls.icon" />
                     <span>{{ messages.duplicate }}</span>
                   </ContextMenuItem>
                   <ContextMenuItem
@@ -327,8 +327,8 @@ function label(slide: SceneNode): string {
                     :disabled="!canEdit"
                     @select="toggleSkipped"
                   >
-                    <icon-tabler-eye-off v-if="!allSkipped" :class="menuCls.icon" />
-                    <icon-tabler-eye v-else :class="menuCls.icon" />
+                    <icon-lucide-eye-off v-if="!allSkipped" :class="menuCls.icon" />
+                    <icon-lucide-eye v-else :class="menuCls.icon" />
                     <span>{{ allSkipped ? messages.unskip : messages.skip }}</span>
                   </ContextMenuItem>
                   <ContextMenuItem
@@ -338,7 +338,7 @@ function label(slide: SceneNode): string {
                       store.moveSlides(store.state.selectedIds, { type: 'section', before: null })
                     "
                   >
-                    <icon-tabler-separator-horizontal :class="menuCls.icon" />
+                    <icon-lucide-separator-horizontal :class="menuCls.icon" />
                     <span>{{ messages.moveToNewSection }}</span>
                   </ContextMenuItem>
                   <ContextMenuSeparator :class="menuCls.separator" />
@@ -347,7 +347,7 @@ function label(slide: SceneNode): string {
                     :disabled="!canEdit"
                     @select="store.deleteSlides(store.state.selectedIds)"
                   >
-                    <icon-tabler-trash :class="menuCls.icon" />
+                    <icon-lucide-trash-2 :class="menuCls.icon" />
                     <span>{{ messages.delete }}</span>
                   </ContextMenuItem>
                 </MenuScrollArea>

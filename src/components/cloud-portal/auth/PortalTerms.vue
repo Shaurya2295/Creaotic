@@ -42,7 +42,7 @@ const links = computed(() => legalLinks(messages.value, legal))
 <template>
   <PortalNotice :host="host" :heading="messages.termsTitle">
     <template #icon>
-      <icon-tabler-file-text class="size-6" />
+      <icon-lucide-scroll-text class="size-6" />
     </template>
     <template #description>
       <LinkedText :text="description" :links="links" :link-class="ui.inlineLink()" />

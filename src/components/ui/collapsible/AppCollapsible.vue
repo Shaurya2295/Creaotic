@@ -46,7 +46,7 @@ const styles = computed(() => collapsible())
         :class="styles.trigger({ class: ui?.trigger })"
         data-slot="trigger"
       >
-        <icon-tabler-chevron-right
+        <icon-lucide-chevron-right
           data-direction="reading"
           :class="styles.icon({ class: ui?.icon })"
           data-slot="icon"

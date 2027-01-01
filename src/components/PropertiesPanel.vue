@@ -81,7 +81,7 @@ const problemCount = computed(() => {
           data-test-id="properties-tab-motion"
           :class="tabStyles.trigger()"
         >
-          <icon-tabler-diamond :class="tabStyles.icon()" aria-hidden="true" />
+          <icon-lucide-diamond :class="tabStyles.icon()" aria-hidden="true" />
           <span :class="tabStyles.label()">{{ motionMessages.motion }}</span>
         </TabsTrigger>
         <TabsTrigger
@@ -90,15 +90,15 @@ const problemCount = computed(() => {
           data-test-id="properties-tab-animate"
           :class="tabStyles.trigger()"
         >
-          <icon-tabler-wand :class="tabStyles.icon()" aria-hidden="true" />
+          <icon-lucide-wand-sparkles :class="tabStyles.icon()" aria-hidden="true" />
           <span :class="tabStyles.label()">{{ slideMessages.animate }}</span>
         </TabsTrigger>
         <TabsTrigger value="code" data-test-id="properties-tab-code" :class="tabStyles.trigger()">
-          <icon-tabler-code :class="tabStyles.icon()" aria-hidden="true" />
+          <icon-lucide-code :class="tabStyles.icon()" aria-hidden="true" />
           <span :class="tabStyles.label()">{{ panels.code }}</span>
         </TabsTrigger>
         <TabsTrigger value="ai" data-test-id="properties-tab-ai" :class="tabStyles.trigger()">
-          <icon-tabler-sparkles :class="tabStyles.icon()" aria-hidden="true" />
+          <icon-lucide-sparkles :class="tabStyles.icon()" aria-hidden="true" />
           <span :class="tabStyles.label()">{{ panels.ai }}</span>
         </TabsTrigger>
         <TabsTrigger
@@ -113,7 +113,7 @@ const problemCount = computed(() => {
           :class="tabStyles.trigger()"
         >
           <!-- Errors and warnings tint the icon, which costs no room in a full row. -->
-          <icon-tabler-list-check
+          <icon-lucide-list-checks
             :data-severity="problemCount?.total ? problemCount.severity : undefined"
             :class="tabStyles.icon()"
             aria-hidden="true"

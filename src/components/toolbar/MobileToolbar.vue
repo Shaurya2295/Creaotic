@@ -1,320 +1,359 @@
 <script setup lang="ts">
-import { unrefElement, useResizeObserver, useWindowSize } from '@vueuse/core'
-import { AnimatePresence, motion } from 'motion-v'
 import { ToolbarRoot } from 'reka-ui'
-import { tv } from 'tailwind-variants'
-import { computed, shallowRef, useTemplateRef, watch } from 'vue'
-import IconChevronLeft from '~icons/tabler/chevron-left'
-import IconChevronRight from '~icons/tabler/chevron-right'
+import { computed, ref, watch } from 'vue'
+import IconCode from '~icons/lucide/code-xml'
+import IconHand from '~icons/lucide/hand'
+import IconLayers from '~icons/lucide/layers-2'
+import IconMousePointer2 from '~icons/lucide/mouse-pointer-2'
+import IconMoreHorizontal from '~icons/lucide/ellipsis'
+import IconPlus from '~icons/lucide/plus'
+import IconSlidersHorizontal from '~icons/lucide/sliders-horizontal'
+import IconSparkles from '~icons/lucide/sparkles'
+import IconX from '~icons/lucide/x'
 
 import type { EditorToolDef, Tool } from '@open-pencil/core'
-import {
-  getToolbarToolSelection,
-  ToolbarItem,
-  useToolbarState
-} from '@open-pencil/vue/primitives/Toolbar'
+import { useMessages } from '@open-pencil/vue/i18n'
 import { toolbarToolTestId } from '@open-pencil/vue/testing'
 
-import { phoneToolOrder, toolbarPages } from '@/app/editor/toolbar/pages'
-import { animationsEnabled } from '@/app/shell/motion'
-import { useMotionTransitions } from '@/app/shell/motion/transitions'
+import { useEditorStore } from '@/app/editor/active-store'
 import { useActionToast } from '@/app/shell/toast/action'
 import { useToolbarActions } from '@/components/toolbar/actions'
-import ShapeToolButton from '@/components/toolbar/ShapeToolButton.vue'
-import ToolbarActionGroup from '@/components/toolbar/ToolbarActionGroup.vue'
-import ToolButton from '@/components/toolbar/ToolButton.vue'
-import ToolFlyout from '@/components/toolbar/ToolFlyout.vue'
 import type {
   ToolbarActionItem,
   ToolbarUI,
   ToolIconMap,
   ToolLabels
 } from '@/components/toolbar/types'
-import toolbarTheme from '@/theme/toolbar'
 
-const { tools, activeTool, flyoutSelections, toolIcons, toolLabels, toolShortcuts, ui } =
-  defineProps<{
-    tools: EditorToolDef[]
-    activeTool: Tool
-    flyoutSelections: ReadonlyMap<Tool, Tool>
-    toolIcons: ToolIconMap
-    toolLabels: ToolLabels
-    toolShortcuts: Readonly<Record<Tool, string>>
-    ui?: ToolbarUI
-  }>()
+type SubBar = 'none' | 'tools' | 'actions'
+type DrawerTab = 'layers' | 'design' | 'code' | 'ai'
 
-const toolbar = tv(toolbarTheme)
-const styles = toolbar()
+const { tools, activeTool, toolIcons, toolLabels } = defineProps<{
+  tools: EditorToolDef[]
+  activeTool: Tool
+  flyoutSelections: ReadonlyMap<Tool, Tool>
+  toolIcons: ToolIconMap
+  toolLabels: ToolLabels
+  toolShortcuts: Readonly<Record<Tool, string>>
+  ui?: ToolbarUI
+}>()
 
 const emit = defineEmits<{
   setTool: [tool: Tool]
 }>()
 
-/** The screen width the dock leaves clear, in rem, split between its two sides. */
-const DOCK_MARGIN_REM = 2
-
-const { width: screenWidth } = useWindowSize()
-const dock = useTemplateRef<HTMLElement>('dock')
-// The paging button, the bar, and the tools row are motion components, so their elements come
-// through `unrefElement`.
-const prevButton = useTemplateRef('prevButton')
-const bar = useTemplateRef('bar')
-const toolsRow = useTemplateRef('toolsRow')
-const endRow = useTemplateRef<HTMLElement>('endRow')
-/** Each tool's width as last drawn, by key; a tool not yet drawn is not here. */
-const toolWidths = shallowRef(new Map<string, number>())
-const endWidth = shallowRef(0)
-/**
- * What the bar's frame takes from the screen width, and the gap between tools, as drawn: they are
- * in rem, so they follow the interface size.
- */
-const frame = shallowRef<{ chrome: number; gap: number } | null>(null)
-
-/** The tools on each page, so a page never scrolls sideways; all on one until they are measured. */
-const orderedTools = computed(() => phoneToolOrder(tools))
-const toolPageList = computed(() => {
-  const ordered = orderedTools.value
-  const widths = ordered.map((tool) => toolWidths.value.get(tool.key))
-  const measured = frame.value
-  if (!measured || widths.some((width) => width === undefined)) return [ordered]
-  const available = screenWidth.value - measured.chrome - endWidth.value
-  return toolbarPages(
-    widths.map((width) => width ?? 0),
-    available,
-    measured.gap
-  ).map((page) => page.map((index) => ordered[index]))
-})
-
-const { mobileCategory, slideDirection, hasPrev, hasNext, goPrev, goNext } = useToolbarState(
-  () => toolPageList.value.length + 2
-)
-const toolPage = computed(() =>
-  mobileCategory.value < toolPageList.value.length ? mobileCategory.value : null
-)
-const shownTools = computed(() =>
-  toolPage.value === null ? [] : (toolPageList.value[toolPage.value] ?? [])
-)
-const editCategory = computed(() => toolPageList.value.length)
-
-// A screen that splits the tools into more or fewer pages keeps Edit and Arrange where they were,
-// and a tool page that no longer exists falls back to the last one. This runs before the paging
-// state clamps its category to the new count.
-watch(
-  () => toolPageList.value.length,
-  (count, previous) => {
-    const category = mobileCategory.value
-    mobileCategory.value =
-      category < previous ? Math.max(0, Math.min(category, count - 1)) : category + count - previous
-  },
-  { flush: 'sync' }
-)
-
-function px(value: string): number {
-  return Number.parseFloat(value) || 0
-}
-
-/** The dock's side margins, both paging buttons with the dock's gaps, and the bar's padding and border. */
-function measureFrame(row: HTMLElement) {
-  const dockElement = dock.value
-  const button = unrefElement(prevButton)
-  const barElement = unrefElement(bar)
-  if (!dockElement || !(button instanceof HTMLElement) || !(barElement instanceof HTMLElement))
-    return
-  const screenMargin = DOCK_MARGIN_REM * px(getComputedStyle(document.documentElement).fontSize)
-  const dockGap = px(getComputedStyle(dockElement).columnGap)
-  const barStyle = getComputedStyle(barElement)
-  const barInset =
-    px(barStyle.paddingLeft) +
-    px(barStyle.paddingRight) +
-    px(barStyle.borderLeftWidth) +
-    px(barStyle.borderRightWidth)
-  const chrome = screenMargin + 2 * (button.getBoundingClientRect().width + dockGap) + barInset
-  const gap = px(getComputedStyle(row).columnGap)
-  const current = frame.value
-  if (current?.chrome !== chrome || current.gap !== gap) frame.value = { chrome, gap }
-}
-
-function measure() {
-  endWidth.value = endRow.value?.getBoundingClientRect().width ?? 0
-  const row = unrefElement(toolsRow)
-  if (!(row instanceof HTMLElement)) return
-  measureFrame(row)
-  let changed = false
-  const next = new Map(toolWidths.value)
-  for (const element of row.querySelectorAll<HTMLElement>(':scope > [data-tool-key]')) {
-    const key = element.dataset.toolKey
-    const width = element.getBoundingClientRect().width
-    if (!key || next.get(key) === width) continue
-    next.set(key, width)
-    changed = true
-  }
-  if (changed) toolWidths.value = next
-}
-
-watch([shownTools, toolsRow], measure, { flush: 'post', immediate: true })
-// The end buttons change with the document's edits, and the paging button with the interface size.
-useResizeObserver([endRow, prevButton], measure)
+const store = useEditorStore()
+const panels = useMessages('panels')
+const common = useMessages('common')
 const { editActions, arrangeActions } = useToolbarActions()
 const { showActionToast } = useActionToast()
+
+const openSubBar = ref<SubBar>('none')
+const hasSelection = computed(() => store.state.selectedIds.size > 0)
+
+// Auto-reveal contextual quick actions when an object is selected (Canva-style),
+// unless the user already opened the Tools sub-bar manually.
+watch(hasSelection, (selected) => {
+  if (selected && openSubBar.value === 'none') {
+    openSubBar.value = 'actions'
+  } else if (!selected && openSubBar.value === 'actions') {
+    openSubBar.value = 'none'
+  }
+})
+
+// Flatten drawing/insertion tools (excluding SELECT and HAND which have dedicated main-bar buttons).
+const drawingTools = computed<Tool[]>(() => {
+  const seen = new Set<Tool>(['SELECT', 'HAND'])
+  const out: Tool[] = []
+  for (const def of tools) {
+    if (def.flyout && def.flyout.length > 0) {
+      for (const sub of def.flyout) {
+        if (!seen.has(sub)) {
+          seen.add(sub)
+          out.push(sub)
+        }
+      }
+    } else if (!seen.has(def.key)) {
+      seen.add(def.key)
+      out.push(def.key)
+    }
+  }
+  return out
+})
+
+const actionItems = computed<ToolbarActionItem[]>(() => [
+  ...editActions.value,
+  ...arrangeActions.value
+])
+
+const isDrawerOpen = computed(() => store.state.mobileDrawerSnap !== 'closed')
+
+function currentDrawerTab(): DrawerTab {
+  if (store.state.activeRibbonTab === 'code') return 'code'
+  if (store.state.activeRibbonTab === 'ai') return 'ai'
+  return store.state.panelMode === 'design' ? 'design' : 'layers'
+}
+
+function openDrawer(tab: DrawerTab) {
+  if (isDrawerOpen.value && currentDrawerTab() === tab) {
+    store.state.mobileDrawerSnap = 'closed'
+    return
+  }
+  if (tab === 'code' || tab === 'ai') {
+    store.state.activeRibbonTab = tab
+  } else {
+    store.state.activeRibbonTab = 'panels'
+    store.state.panelMode = tab
+  }
+  store.state.mobileDrawerSnap = 'half'
+}
+
+function selectMode(tool: 'HAND' | 'SELECT') {
+  emit('setTool', tool)
+  openSubBar.value = 'none'
+}
+
+function toggleSubBar(bar: 'tools' | 'actions') {
+  openSubBar.value = openSubBar.value === bar ? 'none' : bar
+}
+
+function pickDrawingTool(tool: Tool) {
+  emit('setTool', tool)
+  showActionToast(toolLabels[tool])
+}
 
 function runAction(item: ToolbarActionItem) {
   item.action()
   showActionToast(item.label)
 }
 
-const { quick: itemTransition, layout: layoutTransition } = useMotionTransitions()
-
-const slideVariants = {
-  initial: (dir: unknown) => ({ opacity: 0, x: (dir as number) * 20 }),
-  animate: { opacity: 1, x: 0 },
-  exit: (dir: unknown) => ({ opacity: 0, x: (dir as number) * -20 })
-}
-
-function navigationClass(disabled: boolean) {
-  return toolbar({ disabled }).navigationAction({ class: ui?.navigationAction })
-}
+const isDrawingToolActive = computed(
+  () => activeTool !== 'HAND' && activeTool !== 'SELECT'
+)
 </script>
 
 <template>
-  <div
-    ref="dock"
-    data-test-id="mobile-toolbar"
-    data-canvas-obstacle
-    class="fixed left-1/2 z-20 flex -translate-x-1/2 items-center gap-1.5"
-    :style="{
-      maxWidth: `calc(100vw - ${DOCK_MARGIN_REM}rem)`,
-      bottom: `calc(3.5rem + env(safe-area-inset-bottom) + 0.75rem)`
-    }"
-  >
-    <motion.button
-      ref="prevButton"
-      data-test-id="mobile-toolbar-prev"
-      :disabled="!hasPrev"
-      :data-disabled="!hasPrev || undefined"
-      :class="navigationClass(!hasPrev)"
-      :animate="{ opacity: hasPrev ? 1 : 0 }"
-      :transition="itemTransition"
-      @click="goPrev"
+  <ToolbarRoot as-child>
+    <div
+      data-test-id="mobile-toolbar"
+      data-canvas-obstacle
+      class="fixed inset-x-0 bottom-0 z-20 flex flex-col"
+      @touchstart.stop
     >
-      <IconChevronLeft
-        data-direction="reading"
-        :class="styles.navigationIcon({ class: ui?.navigationIcon })"
-      />
-    </motion.button>
-
-    <ToolbarRoot as-child>
-      <motion.div
-        ref="bar"
-        :layout="animationsEnabled"
-        data-test-id="mobile-toolbar-container"
-        class="scrollbar-none relative flex h-11 min-w-0 items-center overflow-x-auto rounded-lg border border-border bg-panel px-2 shadow-lg [&>*]:shrink-0"
-        :transition="layoutTransition"
+      <!-- Contextual Canva-style sub-options bar -->
+      <Transition
+        enter-active-class="transition-all duration-180 ease-[cubic-bezier(0.22,1,0.36,1)]"
+        leave-active-class="transition-all duration-140 ease-in"
+        enter-from-class="translate-y-3 opacity-0"
+        leave-to-class="translate-y-3 opacity-0"
       >
-        <AnimatePresence mode="popLayout" :custom="slideDirection">
-          <motion.div
-            v-if="toolPage !== null"
-            ref="toolsRow"
-            :key="`tools-${toolPage}`"
-            data-test-id="mobile-toolbar-tools"
-            :data-page="toolPage"
-            class="flex gap-0.5"
-            :variants="slideVariants"
-            initial="initial"
-            animate="animate"
-            exit="exit"
-            :transition="itemTransition"
+        <div
+          v-if="openSubBar !== 'none'"
+          data-test-id="mobile-subbar"
+          class="flex items-center gap-1.5 border-t border-border/70 bg-panel/95 px-2.5 py-2 backdrop-blur-xl"
+        >
+          <div class="scrollbar-none flex min-w-0 flex-1 items-center gap-1.5 overflow-x-auto">
+            <template v-if="openSubBar === 'tools'">
+              <button
+                v-for="tool in drawingTools"
+                :key="tool"
+                type="button"
+                :data-test-id="toolbarToolTestId(tool, true)"
+                :aria-label="toolLabels[tool]"
+                :aria-pressed="activeTool === tool"
+                class="flex size-11 shrink-0 cursor-pointer items-center justify-center rounded-2xl border-none transition-colors select-none"
+                :class="
+                  activeTool === tool
+                    ? 'bg-accent text-on-accent'
+                    : 'bg-hover/55 text-surface active:bg-hover'
+                "
+                @click="pickDrawingTool(tool)"
+              >
+                <component :is="toolIcons[tool]" class="size-5" />
+              </button>
+              <div class="flex shrink-0 items-center gap-1.5 empty:hidden">
+                <slot name="end" />
+              </div>
+            </template>
+
+            <template v-else-if="openSubBar === 'actions'">
+              <button
+                type="button"
+                data-test-id="mobile-subbar-style"
+                :aria-label="panels.design"
+                class="flex h-11 shrink-0 cursor-pointer items-center gap-2 rounded-2xl border-none bg-hover/55 px-3.5 text-xs font-medium text-surface transition-colors active:bg-hover"
+                @click="openDrawer('design')"
+              >
+                <icon-lucide-sliders-horizontal class="size-[18px]" />
+                <span>Style</span>
+              </button>
+              <button
+                v-for="item in actionItems"
+                :key="item.label"
+                type="button"
+                :aria-label="item.label"
+                class="flex size-11 shrink-0 cursor-pointer items-center justify-center rounded-2xl border-none bg-hover/55 text-surface transition-colors active:bg-hover"
+                @click="runAction(item)"
+              >
+                <component :is="item.icon" class="size-5" />
+              </button>
+            </template>
+          </div>
+
+          <button
+            type="button"
+            data-test-id="mobile-subbar-close"
+            :aria-label="common.close"
+            class="flex size-9 shrink-0 cursor-pointer items-center justify-center rounded-full border-none bg-hover/70 text-muted transition-colors active:bg-hover active:text-surface"
+            @click="openSubBar = 'none'"
           >
-            <div v-for="tool in shownTools" :key="tool.key" :data-tool-key="tool.key" class="flex">
-              <ShapeToolButton v-if="tool.key === 'SHAPE_WITH_TEXT'" mobile :ui="ui" />
-
-              <ToolFlyout
-                v-else-if="tool.flyout"
-                mobile
-                :tool="tool"
-                :active-tool="activeTool"
-                :selected-tool="getToolbarToolSelection(tool, activeTool, flyoutSelections)"
-                :tool-icons="toolIcons"
-                :tool-labels="toolLabels"
-                :tool-shortcuts="toolShortcuts"
-                :ui="ui"
-                @select="emit('setTool', $event)"
-              />
-
-              <ToolbarItem v-else v-slot="{ active, actions }" :tool="tool.key">
-                <ToolButton
-                  mobile
-                  :data-test-id="toolbarToolTestId(tool.key, true)"
-                  :icon="toolIcons[tool.key]"
-                  :label="toolLabels[tool.key]"
-                  :active="
-                    active ||
-                    getToolbarToolSelection(tool, activeTool, flyoutSelections) === activeTool
-                  "
-                  :ui="ui"
-                  @click="actions.select"
-                />
-              </ToolbarItem>
-            </div>
-          </motion.div>
-
-          <motion.div
-            v-else-if="mobileCategory === editCategory"
-            key="edit"
-            data-test-id="mobile-toolbar-edit"
-            class="flex gap-0.5"
-            :variants="slideVariants"
-            initial="initial"
-            animate="animate"
-            exit="exit"
-            :transition="itemTransition"
-          >
-            <ToolbarActionGroup
-              :actions="editActions"
-              :ui="ui"
-              test-prefix="mobile-toolbar"
-              @action="runAction"
-            />
-          </motion.div>
-
-          <motion.div
-            v-else
-            key="arrange"
-            data-test-id="mobile-toolbar-arrange"
-            class="flex gap-0.5"
-            :variants="slideVariants"
-            initial="initial"
-            animate="animate"
-            exit="exit"
-            :transition="itemTransition"
-          >
-            <ToolbarActionGroup
-              :actions="arrangeActions"
-              :ui="ui"
-              test-prefix="mobile-toolbar"
-              @action="runAction"
-            />
-          </motion.div>
-        </AnimatePresence>
-        <!-- Inserting rather than drawing, in every category: commands such as placing an icon. -->
-        <div ref="endRow" class="flex empty:hidden">
-          <slot name="end" />
+            <IconX class="size-4" />
+          </button>
         </div>
-      </motion.div>
-    </ToolbarRoot>
+      </Transition>
 
-    <motion.button
-      data-test-id="mobile-toolbar-next"
-      :disabled="!hasNext"
-      :data-disabled="!hasNext || undefined"
-      :class="navigationClass(!hasNext)"
-      :animate="{ opacity: hasNext ? 1 : 0 }"
-      :transition="itemTransition"
-      @click="goNext"
-    >
-      <IconChevronRight
-        data-direction="reading"
-        :class="styles.navigationIcon({ class: ui?.navigationIcon })"
-      />
-    </motion.button>
-  </div>
+      <!-- Main docked Canva-style bottom bar -->
+      <nav
+        aria-label="Editor tools"
+        data-test-id="mobile-toolbar-container"
+        class="scrollbar-none flex items-center gap-1 overflow-x-auto border-t border-border/80 bg-panel px-2 pt-1.5 pb-[calc(env(safe-area-inset-bottom)+0.5rem)]"
+      >
+        <button
+          type="button"
+          data-test-id="mobile-tool-hand"
+          aria-label="Pan"
+          :aria-pressed="activeTool === 'HAND'"
+          class="flex h-14 min-w-[58px] flex-1 shrink-0 cursor-pointer flex-col items-center justify-center gap-1 rounded-2xl border-none transition-colors select-none"
+          :class="
+            activeTool === 'HAND'
+              ? 'bg-accent/15 text-primary'
+              : 'bg-transparent text-muted active:bg-hover active:text-surface'
+          "
+          @click="selectMode('HAND')"
+        >
+          <IconHand class="size-5" />
+          <span class="text-[10px] leading-none font-medium">Pan</span>
+        </button>
+
+        <button
+          type="button"
+          data-test-id="mobile-tool-select"
+          aria-label="Select"
+          :aria-pressed="activeTool === 'SELECT'"
+          class="flex h-14 min-w-[58px] flex-1 shrink-0 cursor-pointer flex-col items-center justify-center gap-1 rounded-2xl border-none transition-colors select-none"
+          :class="
+            activeTool === 'SELECT'
+              ? 'bg-accent/15 text-primary'
+              : 'bg-transparent text-muted active:bg-hover active:text-surface'
+          "
+          @click="selectMode('SELECT')"
+        >
+          <IconMousePointer2 class="size-5" />
+          <span class="text-[10px] leading-none font-medium">Select</span>
+        </button>
+
+        <button
+          type="button"
+          data-test-id="mobile-tab-tools"
+          aria-label="Tools"
+          :aria-expanded="openSubBar === 'tools'"
+          class="flex h-14 min-w-[58px] flex-1 shrink-0 cursor-pointer flex-col items-center justify-center gap-1 rounded-2xl border-none transition-colors select-none"
+          :class="
+            openSubBar === 'tools' || isDrawingToolActive
+              ? 'bg-accent/15 text-primary'
+              : 'bg-transparent text-muted active:bg-hover active:text-surface'
+          "
+          @click="toggleSubBar('tools')"
+        >
+          <IconPlus class="size-5" />
+          <span class="text-[10px] leading-none font-medium">Add</span>
+        </button>
+
+        <button
+          type="button"
+          data-test-id="mobile-tab-design"
+          aria-label="Style"
+          :aria-expanded="isDrawerOpen && currentDrawerTab() === 'design'"
+          class="flex h-14 min-w-[58px] flex-1 shrink-0 cursor-pointer flex-col items-center justify-center gap-1 rounded-2xl border-none transition-colors select-none"
+          :class="
+            isDrawerOpen && currentDrawerTab() === 'design'
+              ? 'bg-accent/15 text-primary'
+              : 'bg-transparent text-muted active:bg-hover active:text-surface'
+          "
+          @click="openDrawer('design')"
+        >
+          <IconSlidersHorizontal class="size-5" />
+          <span class="text-[10px] leading-none font-medium">Style</span>
+        </button>
+
+        <button
+          type="button"
+          data-test-id="mobile-tab-layers"
+          aria-label="Layers"
+          :aria-expanded="isDrawerOpen && currentDrawerTab() === 'layers'"
+          class="flex h-14 min-w-[58px] flex-1 shrink-0 cursor-pointer flex-col items-center justify-center gap-1 rounded-2xl border-none transition-colors select-none"
+          :class="
+            isDrawerOpen && currentDrawerTab() === 'layers'
+              ? 'bg-accent/15 text-primary'
+              : 'bg-transparent text-muted active:bg-hover active:text-surface'
+          "
+          @click="openDrawer('layers')"
+        >
+          <IconLayers class="size-5" />
+          <span class="text-[10px] leading-none font-medium">Layers</span>
+        </button>
+
+        <button
+          type="button"
+          data-test-id="mobile-tab-actions"
+          aria-label="Actions"
+          :aria-expanded="openSubBar === 'actions'"
+          class="flex h-14 min-w-[58px] flex-1 shrink-0 cursor-pointer flex-col items-center justify-center gap-1 rounded-2xl border-none transition-colors select-none"
+          :class="
+            openSubBar === 'actions'
+              ? 'bg-accent/15 text-primary'
+              : 'bg-transparent text-muted active:bg-hover active:text-surface'
+          "
+          @click="toggleSubBar('actions')"
+        >
+          <IconMoreHorizontal class="size-5" />
+          <span class="text-[10px] leading-none font-medium">More</span>
+        </button>
+
+        <button
+          type="button"
+          data-test-id="mobile-tab-code"
+          aria-label="Code"
+          :aria-expanded="isDrawerOpen && currentDrawerTab() === 'code'"
+          class="flex h-14 min-w-[58px] flex-1 shrink-0 cursor-pointer flex-col items-center justify-center gap-1 rounded-2xl border-none transition-colors select-none"
+          :class="
+            isDrawerOpen && currentDrawerTab() === 'code'
+              ? 'bg-accent/15 text-primary'
+              : 'bg-transparent text-muted active:bg-hover active:text-surface'
+          "
+          @click="openDrawer('code')"
+        >
+          <IconCode class="size-5" />
+          <span class="text-[10px] leading-none font-medium">Code</span>
+        </button>
+
+        <button
+          type="button"
+          data-test-id="mobile-tab-ai"
+          aria-label="AI"
+          :aria-expanded="isDrawerOpen && currentDrawerTab() === 'ai'"
+          class="flex h-14 min-w-[58px] flex-1 shrink-0 cursor-pointer flex-col items-center justify-center gap-1 rounded-2xl border-none transition-colors select-none"
+          :class="
+            isDrawerOpen && currentDrawerTab() === 'ai'
+              ? 'bg-accent/15 text-primary'
+              : 'bg-transparent text-muted active:bg-hover active:text-surface'
+          "
+          @click="openDrawer('ai')"
+        >
+          <IconSparkles class="size-5" />
+          <span class="text-[10px] leading-none font-medium">AI</span>
+        </button>
+      </nav>
+    </div>
+  </ToolbarRoot>
 </template>

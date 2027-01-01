@@ -48,7 +48,7 @@ function label(limit: SlotLimit): string {
       ]"
     >
       <SeverityIcon v-if="issues" severity="warning" />
-      <icon-tabler-check v-else class="size-3 text-success" />
+      <icon-lucide-check v-else class="size-3 text-success" />
       {{ panels.slotLimitCount(limits.length) }}
     </PopoverTrigger>
     <PopoverPortal v-if="portalActive">
@@ -66,7 +66,7 @@ function label(limit: SlotLimit): string {
           </span>
           <PopoverClose as-child>
             <AppButton :aria-label="common.close" class="ms-auto">
-              <icon-tabler-x class="size-3.5" />
+              <icon-lucide-x class="size-3.5" />
             </AppButton>
           </PopoverClose>
         </div>
@@ -76,7 +76,7 @@ function label(limit: SlotLimit): string {
             :key="limit.kind"
             class="grid grid-cols-[0.875rem_minmax(0,1fr)] gap-x-2 text-xs text-surface"
           >
-            <icon-tabler-check v-if="limit.met" class="mt-px size-3.5 text-success" />
+            <icon-lucide-check v-if="limit.met" class="mt-px size-3.5 text-success" />
             <SeverityIcon v-else severity="warning" class="mt-px size-3.5" />
             <span>{{ label(limit) }}</span>
             <template v-if="limit.kind === 'preferred' && !limit.met">

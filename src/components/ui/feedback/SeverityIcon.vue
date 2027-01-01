@@ -10,17 +10,17 @@ const { severity, class: className } = defineProps<{
 </script>
 
 <template>
-  <icon-tabler-alert-circle
+  <icon-lucide-circle-alert
     v-if="severity === 'error'"
     aria-hidden="true"
     :class="severityIcon({ severity, class: className })"
   />
-  <icon-tabler-alert-triangle
+  <icon-lucide-triangle-alert
     v-else-if="severity === 'warning'"
     aria-hidden="true"
     :class="severityIcon({ severity, class: className })"
   />
-  <icon-tabler-bulb
+  <icon-lucide-lightbulb
     v-else
     aria-hidden="true"
     :class="severityIcon({ severity, class: className })"

@@ -137,7 +137,7 @@ function applyJSON() {
         data-test-id="shader-preset-toggle"
         @click="toggleJSON"
       >
-        <icon-tabler-braces class="size-3" />
+        <icon-lucide-braces class="size-3" />
       </IconButton>
     </div>
 
@@ -206,7 +206,7 @@ function applyJSON() {
               :class="previewButton"
               @click="emit('toggle', row.index)"
             >
-              <icon-tabler-sparkles class="size-3 text-muted" />
+              <icon-lucide-sparkles class="size-3 text-muted" />
             </button>
           </Tip>
           <div class="min-w-0 flex-1">

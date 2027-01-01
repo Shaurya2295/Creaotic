@@ -58,7 +58,7 @@ watch(
       @pointerenter="startScrolling('top')"
       @pointerleave="stopScrolling"
     >
-      <icon-tabler-chevron-up class="size-3" />
+      <icon-lucide-chevron-up class="size-3" />
     </div>
     <div
       v-if="!arrivedState.bottom"
@@ -68,7 +68,7 @@ watch(
       @pointerenter="startScrolling('bottom')"
       @pointerleave="stopScrolling"
     >
-      <icon-tabler-chevron-down class="size-3" />
+      <icon-lucide-chevron-down class="size-3" />
     </div>
   </div>
 </template>

@@ -78,7 +78,7 @@ const {
     :heading="appMessages.authorizeExpiredTitle"
     :description="appMessages.authorizeExpiredDescription"
   >
-    <template #icon><icon-tabler-clock-off class="size-6" /></template>
+    <template #icon><icon-lucide-timer-off class="size-6" /></template>
   </PortalNotice>
   <PortalAgentPairing
     v-else-if="request"
@@ -96,6 +96,6 @@ const {
     :heading="appMessages.authorizeExpiredTitle"
     :description="lookupError"
   >
-    <template #icon><icon-tabler-cloud-off class="size-6" /></template>
+    <template #icon><icon-lucide-cloud-off class="size-6" /></template>
   </PortalNotice>
 </template>

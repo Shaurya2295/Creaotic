@@ -33,7 +33,7 @@ const panels = useMessages('panels')
         :disabled="!wrapInAutoLayout.enabled.value"
         @click="wrapInAutoLayout.run()"
       >
-        <icon-tabler-layout-navbar class="size-3.5" />
+        <icon-lucide-layout-panel-top class="size-3.5" />
       </IconButton>
     </template>
 

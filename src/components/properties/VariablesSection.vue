@@ -29,7 +29,7 @@ const panels = useMessages('panels')
   <PanelSection :label="panels.variables" :empty="!hasVariables">
     <template #actions>
       <IconButton :label="panels.openVariables" @click="emit('openDialog')">
-        <icon-tabler-external-link class="size-3.5" />
+        <icon-lucide-square-arrow-out-up-right class="size-3.5" />
       </IconButton>
     </template>
     <div v-if="hasVariables" class="mt-1 text-2xs text-muted">

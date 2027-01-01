@@ -39,7 +39,7 @@ const ui = tv(sidebarTheme)()
           data-test-id="variables-add-collection"
           @click="emit('addCollection')"
         >
-          <icon-tabler-plus class="size-3.5" />
+          <icon-lucide-plus class="size-3.5" />
         </IconButton>
       </div>
       <button

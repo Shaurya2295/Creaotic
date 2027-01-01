@@ -84,7 +84,7 @@ const credits = computed(() => {
           @click="emit('openBilling')"
         >
           {{ planMessages.planOpenBilling }}
-          <template #trailing><icon-tabler-arrow-up-right class="size-3.5" /></template>
+          <template #trailing><icon-lucide-arrow-up-right class="size-3.5" /></template>
         </AppButton>
       </template>
     </SettingsSection>

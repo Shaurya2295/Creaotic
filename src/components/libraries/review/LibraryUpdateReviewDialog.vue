@@ -290,14 +290,14 @@ watch([request, currentInstanceId], () => void loadPreview(), { immediate: true 
             :disabled="applying || instanceIndex === 0"
             @click="instanceIndex--"
           >
-            <icon-tabler-chevron-left data-direction="reading" class="size-4" />
+            <icon-lucide-chevron-left data-direction="reading" class="size-4" />
           </IconButton>
           <IconButton
             :label="libraryMessages.nextLibraryInstance"
             :disabled="applying || !request || instanceIndex >= request.instanceIds.length - 1"
             @click="instanceIndex++"
           >
-            <icon-tabler-chevron-right data-direction="reading" class="size-4" />
+            <icon-lucide-chevron-right data-direction="reading" class="size-4" />
           </IconButton>
           {{
             libraryMessages.libraryInstancePosition({

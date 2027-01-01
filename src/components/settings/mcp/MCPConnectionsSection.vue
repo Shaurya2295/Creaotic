@@ -163,7 +163,7 @@ async function remove() {
           </template>
           <template #actions>
             <AppButton variant="outline" :loading="busy" @click="startAdd">
-              <template #leading><icon-tabler-plus class="size-3.5" /></template>
+              <template #leading><icon-lucide-plus class="size-3.5" /></template>
               {{ automation.addConnection }}
             </AppButton>
           </template>
@@ -174,12 +174,12 @@ async function remove() {
               :disabled="busy"
               @click="startEdit(item.id)"
             >
-              <template #leading><icon-tabler-plug class="size-3.5" /></template>
+              <template #leading><icon-lucide-plug class="size-3.5" /></template>
               {{ item.name }}
               <template #description>{{ item.transport.url }}</template>
               <template #trailing>
                 <span class="text-xs">{{ item.enabled ? common.enabled : common.disabled }}</span>
-                <icon-tabler-chevron-right data-direction="reading" class="size-3.5" />
+                <icon-lucide-chevron-right data-direction="reading" class="size-3.5" />
               </template>
             </AppActionRow>
           </div>

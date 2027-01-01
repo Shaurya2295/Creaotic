@@ -8,14 +8,14 @@ import {
   type AcceptableValue
 } from 'reka-ui'
 import { computed, type Component } from 'vue'
-import IconComponent from '~icons/tabler/components'
-import IconDiamond from '~icons/tabler/diamond'
-import IconEllipsis from '~icons/tabler/dots'
-import IconFrame from '~icons/tabler/frame'
-import IconImage from '~icons/tabler/photo'
-import IconLayers from '~icons/tabler/stack-2'
-import IconShapes from '~icons/tabler/box-shapes'
-import IconType from '~icons/tabler/typography'
+import IconComponent from '~icons/lucide/component'
+import IconDiamond from '~icons/lucide/diamond'
+import IconEllipsis from '~icons/lucide/ellipsis'
+import IconFrame from '~icons/lucide/frame'
+import IconImage from '~icons/lucide/image'
+import IconLayers from '~icons/lucide/layers'
+import IconShapes from '~icons/lucide/shapes'
+import IconType from '~icons/lucide/type'
 
 import { FIND_LAYER_KINDS, type FindLayerKind } from '@open-pencil/core'
 import { useMessages } from '@open-pencil/vue/i18n'
@@ -100,7 +100,7 @@ function onClosed(event: Event) {
   <AppDropdownMenuRoot :modal="false">
     <DropdownMenuTrigger as-child>
       <IconButton :label="messages.options" :active="narrowed">
-        <icon-tabler-settings-2 class="size-3.5" />
+        <icon-lucide-settings-2 class="size-3.5" />
       </IconButton>
     </DropdownMenuTrigger>
     <DropdownMenuPortal>

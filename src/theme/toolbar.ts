@@ -75,8 +75,11 @@ const toolbarTheme = {
     },
     mobile: {
       true: {
-        button: 'rounded-md select-none',
-        flyoutTrigger: 'rounded-md select-none active:bg-hover active:text-surface'
+        button: 'size-11 rounded-2xl select-none',
+        icon: 'size-5',
+        action: 'size-11 rounded-2xl bg-hover/55 text-surface',
+        actionIcon: 'size-5',
+        flyoutTrigger: 'size-11 rounded-2xl select-none active:bg-hover active:text-surface'
       },
       false: {
         button: 'rounded-lg',

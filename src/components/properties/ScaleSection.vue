@@ -86,7 +86,7 @@ function pickPreset(value: unknown) {
   <PanelSection v-if="box" :label="tools.scale">
     <template #actions>
       <IconButton :label="common.close" @click="store.setTool('SELECT')">
-        <icon-tabler-x class="size-3.5" />
+        <icon-lucide-x class="size-3.5" />
       </IconButton>
     </template>
     <PanelGrid :columns="2">
@@ -131,7 +131,7 @@ function pickPreset(value: unknown) {
             @cancel="cancelFactor"
           >
             <template #icon>
-              <icon-tabler-maximize class="size-3.5" />
+              <icon-lucide-scaling class="size-3.5" />
             </template>
             <template #display="{ value }">
               <span class="min-w-0 flex-1 truncate text-surface">{{ value }}x</span>

@@ -1,9 +1,9 @@
 <script setup lang="ts">
 import { tv } from 'tailwind-variants'
 import { computed, reactive, ref, type Component } from 'vue'
-import IconCircleAlert from '~icons/tabler/alert-circle'
-import IconDot from '~icons/tabler/point-filled'
-import IconTriangleAlert from '~icons/tabler/alert-triangle'
+import IconCircleAlert from '~icons/lucide/circle-alert'
+import IconDot from '~icons/lucide/dot'
+import IconTriangleAlert from '~icons/lucide/triangle-alert'
 
 import type { InboxReportStep } from '@open-pencil/feedback/contract'
 

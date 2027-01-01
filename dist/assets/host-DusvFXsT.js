@@ -1,0 +1,1 @@
+import{a as e,t}from"./host-BHTfCT9l.js";export{t as componentHostName,e as projectHostName};

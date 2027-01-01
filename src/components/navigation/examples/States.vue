@@ -59,12 +59,12 @@ const pageStates = [
             :class="pageStyles({ dropPosition: state.dropPosition }).dropIndicator()"
           />
           <button :class="pageStyles({ active: state.active }).item()">
-            <icon-tabler-file :class="pageStyles().icon()" />
+            <icon-lucide-file :class="pageStyles().icon()" />
             <span :class="pageStyles().label()">{{ state.label }}</span>
           </button>
         </div>
         <div aria-label="Rename" :class="pageStyles().renameRow()">
-          <icon-tabler-file :class="pageStyles().icon()" />
+          <icon-lucide-file :class="pageStyles().icon()" />
           <input :class="pageStyles().renameInput()" value="Rename page" aria-label="Page name" />
         </div>
       </div>
@@ -85,19 +85,19 @@ const pageStates = [
               :class="tabStyles({ active: tab.active }).trigger()"
               :data-active="tab.active || undefined"
             >
-              <icon-tabler-file :class="tabStyles().icon()" />
+              <icon-lucide-file :class="tabStyles().icon()" />
               <span :class="tabStyles().label()">{{ tab.label }}</span>
             </button>
             <span
               :class="tabStyles({ active: tab.active }).close()"
               :data-active="tab.active || undefined"
             >
-              <icon-tabler-x :class="tabStyles().closeIcon()" />
+              <icon-lucide-x :class="tabStyles().closeIcon()" />
             </span>
           </div>
         </div>
         <button aria-label="New tab" :class="tabStyles().newTab()">
-          <icon-tabler-plus :class="tabStyles().newIcon()" />
+          <icon-lucide-plus :class="tabStyles().newIcon()" />
         </button>
       </div>
     </section>

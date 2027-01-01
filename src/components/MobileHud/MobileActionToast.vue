@@ -10,9 +10,9 @@ const hud = useMobileHudContext()
     <div
       v-if="hud.actionToast"
       :key="hud.actionToast"
-      class="flex h-8 items-center rounded-full border border-accent/20 bg-panel/70 px-3 shadow-md backdrop-blur-xl"
+      class="flex h-9 items-center rounded-full border border-border/80 bg-panel/90 px-4 backdrop-blur-xl"
     >
-      <span class="text-xs whitespace-nowrap text-primary">{{ hud.actionToast }}</span>
+      <span class="text-xs font-medium whitespace-nowrap text-surface">{{ hud.actionToast }}</span>
     </div>
   </Transition>
 </template>

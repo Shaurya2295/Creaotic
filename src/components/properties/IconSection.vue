@@ -146,10 +146,10 @@ function setOptionColorPicking(key: string, open: boolean) {
         {{ panels.iconModified }}
       </span>
       <IconButton v-if="modified" :label="panels.resetIcon" @click="reset">
-        <icon-tabler-rotate-2 class="size-3.5" />
+        <icon-lucide-rotate-ccw class="size-3.5" />
       </IconButton>
       <IconButton :label="panels.detachIcon" @click="detach">
-        <icon-tabler-unlink class="size-3.5" />
+        <icon-lucide-unlink class="size-3.5" />
       </IconButton>
     </template>
     <PanelFieldGroup :label="panels.swapIcon">
@@ -172,7 +172,7 @@ function setOptionColorPicking(key: string, open: boolean) {
               {{ iconLayerName(name) }}
               <span class="text-muted">{{ setName ?? name.slice(0, name.indexOf(':')) }}</span>
             </span>
-            <icon-tabler-chevron-down :class="styles.chevron()" />
+            <icon-lucide-chevron-down :class="styles.chevron()" />
           </button>
         </template>
       </IconPicker>

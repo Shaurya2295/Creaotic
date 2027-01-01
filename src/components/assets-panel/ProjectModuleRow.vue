@@ -18,8 +18,8 @@ const emit = defineEmits<{ toggle: [] }>()
     @click="emit('toggle')"
   >
     <span class="flex size-4 shrink-0 items-center justify-center">
-      <icon-tabler-chevron-down v-if="open" class="size-3 text-muted" />
-      <icon-tabler-chevron-right v-else data-direction="reading" class="size-3 text-muted" />
+      <icon-lucide-chevron-down v-if="open" class="size-3 text-muted" />
+      <icon-lucide-chevron-right v-else data-direction="reading" class="size-3 text-muted" />
     </span>
     <span class="min-w-0 truncate">{{ label }}</span>
     <span class="min-w-8 flex-1 truncate text-end text-2xs leading-4 text-muted">{{ count }}</span>

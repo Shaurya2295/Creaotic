@@ -86,7 +86,7 @@ useHead({ title: () => communityMessages.value.communityTitle })
       :placeholder="files.searchFiles"
       :aria-label="files.searchFiles"
     >
-      <template #leading><icon-tabler-search class="size-4" /></template>
+      <template #leading><icon-lucide-search class="size-4" /></template>
     </AppInput>
 
     <section>
@@ -108,8 +108,8 @@ useHead({ title: () => communityMessages.value.communityTitle })
             ]"
           >
             <template #option="{ option }">
-              <icon-tabler-layout-grid v-if="option.value === 'grid'" class="size-3.5" />
-              <icon-tabler-list v-else class="size-3.5" />
+              <icon-lucide-layout-grid v-if="option.value === 'grid'" class="size-3.5" />
+              <icon-lucide-list v-else class="size-3.5" />
             </template>
           </SegmentedControl>
         </div>

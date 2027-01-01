@@ -1,6 +1,6 @@
 import { computed, onScopeDispose, shallowRef, type Ref } from 'vue'
-import IconPause from '~icons/tabler/pause'
-import IconPlay from '~icons/tabler/play'
+import IconPause from '~icons/lucide/pause'
+import IconPlay from '~icons/lucide/play'
 
 import {
   allTitleButtons,

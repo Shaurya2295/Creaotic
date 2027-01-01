@@ -68,7 +68,7 @@ const selectedLine = computed<ConnectorLineType>({
             data-property="connector-thick"
             @click="emit('update:thick', !thick)"
           >
-            <icon-tabler-minus class="size-3.5 [stroke-width:4]" />
+            <icon-lucide-minus class="size-3.5 [stroke-width:4]" />
           </IconButton>
           <IconButton
             toggle
@@ -77,7 +77,7 @@ const selectedLine = computed<ConnectorLineType>({
             data-property="connector-dashed"
             @click="emit('update:dashed', !dashed)"
           >
-            <icon-tabler-circle-dashed class="size-3.5" />
+            <icon-lucide-circle-dashed class="size-3.5" />
           </IconButton>
         </div>
       </div>

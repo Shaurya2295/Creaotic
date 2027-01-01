@@ -88,7 +88,7 @@ const blockType = computedAsync<SpecBlockType | null>(async () => {
     <div :class="styles().root()">
       <div class="flex flex-wrap gap-2">
         <AppButton variant="soft" data-test-id="spec-edit-markdown" @click="showCodePanel">
-          <icon-tabler-pencil class="size-3.5" />
+          <icon-lucide-pencil class="size-3.5" />
           {{ panels.specEditMarkdown }}
         </AppButton>
         <AppButton
@@ -97,12 +97,12 @@ const blockType = computedAsync<SpecBlockType | null>(async () => {
           data-test-id="spec-make-design-system"
           @click="void store.setSpecDesignSystem(nodeId, true)"
         >
-          <icon-tabler-palette class="size-3.5" />
+          <icon-lucide-swatch-book class="size-3.5" />
           {{ panels.specMakeDesignSystem }}
         </AppButton>
       </div>
       <PanelItemRow v-if="designSystem" data-test-id="spec-design-system">
-        <icon-tabler-refresh class="size-3.5 shrink-0 text-muted" />
+        <icon-lucide-refresh-cw class="size-3.5 shrink-0 text-muted" />
         <span class="min-w-0 flex-1 truncate text-xs">{{ panels.specDesignSystemSynced }}</span>
         <template #rail>
           <IconButton
@@ -110,7 +110,7 @@ const blockType = computedAsync<SpecBlockType | null>(async () => {
             data-test-id="spec-stop-design-system"
             @click="void store.setSpecDesignSystem(nodeId, false)"
           >
-            <icon-tabler-unlink class="size-3.5" />
+            <icon-lucide-unlink class="size-3.5" />
           </IconButton>
         </template>
       </PanelItemRow>
@@ -130,7 +130,7 @@ const blockType = computedAsync<SpecBlockType | null>(async () => {
             :fill="{ type: 'SOLID', visible: true, opacity: 1, color: token.color }"
             :ui="{ root: 'size-3.5 shrink-0 rounded-sm' }"
           />
-          <icon-tabler-diamond v-else class="size-3.5 shrink-0 text-muted" />
+          <icon-lucide-diamond v-else class="size-3.5 shrink-0 text-muted" />
           <span class="min-w-0 flex-1 truncate text-xs">{{ token.name }}</span>
           <span class="shrink-0 text-2xs text-muted tabular-nums">{{ token.text }}</span>
           <template #rail>
@@ -139,7 +139,7 @@ const blockType = computedAsync<SpecBlockType | null>(async () => {
               data-property="spec-open-variable"
               @click="openVariable(store, token.id)"
             >
-              <icon-tabler-external-link class="size-3.5" />
+              <icon-lucide-square-arrow-out-up-right class="size-3.5" />
             </IconButton>
           </template>
         </PanelItemRow>

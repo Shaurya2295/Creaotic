@@ -191,7 +191,7 @@ const selectedProfileName = computed(
             size="xs"
             @click="removeImage(index)"
           >
-            <icon-tabler-x class="size-3" />
+            <icon-lucide-x class="size-3" />
           </IconButton>
         </div>
       </div>
@@ -211,7 +211,7 @@ const selectedProfileName = computed(
         :disabled="disabled || !canMentionSelection"
         @click="composer?.insert(layerMentions([...selectedIds]))"
       >
-        <icon-tabler-pointer class="size-4" />
+        <icon-lucide-mouse-pointer-2 class="size-4" />
       </IconButton>
       <IconButton
         :label="attachmentMessages.attachImages"
@@ -219,7 +219,7 @@ const selectedProfileName = computed(
         :disabled="disabled || images.length >= MAX_IMAGE_ATTACHMENTS"
         @click="openImageDialog()"
       >
-        <icon-tabler-photo-plus class="size-4" />
+        <icon-lucide-image-plus class="size-4" />
       </IconButton>
     </template>
     <template #model>

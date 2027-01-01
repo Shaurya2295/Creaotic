@@ -49,7 +49,7 @@ const testId = (id: EditorCommandId) => `alignment-action-${id.replace('selectio
         size="xs"
         data-test-id="alignment-more-actions"
       >
-        <icon-tabler-dots class="size-3.5" />
+        <icon-lucide-ellipsis class="size-3.5" />
       </IconButton>
     </DropdownMenuTrigger>
     <DropdownMenuPortal v-if="portalActive">
@@ -79,7 +79,7 @@ const testId = (id: EditorCommandId) => `alignment-action-${id.replace('selectio
               :disabled="!getCommand('selection.arrangeSpread').enabled.value"
             >
               {{ menu.autoArrange }}
-              <icon-tabler-chevron-right data-direction="reading" :class="menuCls.icon" />
+              <icon-lucide-chevron-right data-direction="reading" :class="menuCls.icon" />
             </DropdownMenuSubTrigger>
             <DropdownMenuPortal>
               <DropdownMenuSubContent :side-offset="4" :class="menuCls.content">

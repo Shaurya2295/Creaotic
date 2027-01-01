@@ -102,7 +102,7 @@ function dropPosition(id: string) {
         data-test-id="animate-stop"
         @click="store.stopBuildPreview()"
       >
-        <icon-tabler-square class="size-3.5" />
+        <icon-lucide-square class="size-3.5" />
       </IconButton>
       <IconButton
         v-else
@@ -111,7 +111,7 @@ function dropPosition(id: string) {
         data-test-id="animate-play"
         @click="store.previewBuild(slideId)"
       >
-        <icon-tabler-play class="size-3.5" />
+        <icon-lucide-play class="size-3.5" />
       </IconButton>
       <IconButton
         :label="messages.addAnimation"
@@ -119,7 +119,7 @@ function dropPosition(id: string) {
         data-test-id="animate-add-animation"
         @click="store.addLayerAnimations(addable)"
       >
-        <icon-tabler-plus class="size-3.5" />
+        <icon-lucide-plus class="size-3.5" />
       </IconButton>
     </template>
     <p v-if="steps.length === 0" :class="ui.empty()">{{ messages.noAnimations }}</p>
@@ -160,23 +160,23 @@ function dropPosition(id: string) {
               @click="toggle(step.id)"
             >
               <LeftToRight v-if="layerAnimationDirection(step.animation.style)">
-                <icon-tabler-arrow-right
+                <icon-lucide-arrow-right
                   v-if="layerAnimationDirection(step.animation.style) === 'RIGHT'"
                   data-direction="physical"
                   :class="ui.styleIcon()"
                 />
-                <icon-tabler-arrow-left
+                <icon-lucide-arrow-left
                   v-else-if="layerAnimationDirection(step.animation.style) === 'LEFT'"
                   data-direction="physical"
                   :class="ui.styleIcon()"
                 />
-                <icon-tabler-arrow-up
+                <icon-lucide-arrow-up
                   v-else-if="layerAnimationDirection(step.animation.style) === 'UP'"
                   :class="ui.styleIcon()"
                 />
-                <icon-tabler-arrow-down v-else :class="ui.styleIcon()" />
+                <icon-lucide-arrow-down v-else :class="ui.styleIcon()" />
               </LeftToRight>
-              <icon-tabler-blend-mode v-else :class="ui.styleIcon()" />
+              <icon-lucide-blend v-else :class="ui.styleIcon()" />
             </button>
           </Tip>
           <button
@@ -197,7 +197,7 @@ function dropPosition(id: string) {
             <!-- Plays with the step before it: the chain keeps to the rail, so rows line up. -->
             <Tip v-if="step.animation.trigger === 'AFTER_PREVIOUS'" :label="messages.afterPrevious">
               <span :class="ui.chain()" role="img" :aria-label="messages.afterPrevious">
-                <icon-tabler-link class="size-3" />
+                <icon-lucide-link-2 class="size-3" />
               </span>
             </Tip>
             <Tip :label="messages.removeAnimation">
@@ -208,7 +208,7 @@ function dropPosition(id: string) {
                 data-test-id="animate-remove-animation"
                 @click="store.removeLayerAnimations([step.id])"
               >
-                <icon-tabler-minus class="size-3.5" />
+                <icon-lucide-minus class="size-3.5" />
               </button>
             </Tip>
           </template>

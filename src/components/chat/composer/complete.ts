@@ -1,8 +1,8 @@
 import type { Completion, CompletionContext, CompletionSource } from '@codemirror/autocomplete'
 import type { Component } from 'vue'
-import IconBookOpen from '~icons/tabler/book'
-import IconFile from '~icons/tabler/file'
-import IconSquareSlash from '~icons/tabler/slash'
+import IconBookOpen from '~icons/lucide/book-open'
+import IconFile from '~icons/lucide/file'
+import IconSquareSlash from '~icons/lucide/square-slash'
 
 import type { CommandCandidate, ReferenceCandidate } from '@/app/ai/chat/references/candidates'
 import { referenceLink, type ChatReferenceKind } from '@/app/ai/chat/references/link'

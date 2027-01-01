@@ -1,8 +1,8 @@
 <script setup lang="ts">
 import { tv } from 'tailwind-variants'
 import { computed } from 'vue'
-import IconCircleDashed from '~icons/tabler/circle-dashed'
-import IconMinus from '~icons/tabler/minus'
+import IconCircleDashed from '~icons/lucide/circle-dashed'
+import IconMinus from '~icons/lucide/minus'
 
 import type { ConnectorLineType, StrokeCap } from '@open-pencil/scene-graph'
 import { generatedFrameText } from '@open-pencil/scene-graph/generated'
@@ -78,7 +78,7 @@ function addText() {
   </ToolbarMenu>
   <ToolbarMenu :label="figjam.lineStyle" property="toolbar-line-style">
     <template #trigger>
-      <icon-tabler-menu class="size-4" />
+      <icon-lucide-menu class="size-4" />
     </template>
     <div :class="styles.group()">
       <ToolbarOptions
@@ -103,7 +103,7 @@ function addText() {
     data-property="toolbar-add-text"
     @click="addText"
   >
-    <icon-tabler-typography class="size-4" />
+    <icon-lucide-type class="size-4" />
   </IconButton>
   <span :class="styles.divider()" />
   <ToolbarMenu :label="panels.connectorStart" property="toolbar-start-cap">

@@ -31,8 +31,8 @@ const emit = defineEmits<{ chooseVariant: [variant: SceneNode] }>()
     />
     <AppPlaceholder v-else data-test-id="library-browser-empty" :label="emptyLabel" class="flex-1">
       <template #icon>
-        <icon-tabler-loader-2 v-if="busy" class="size-5 animate-spin motion-reduce:animate-none" />
-        <icon-tabler-components v-else class="size-5" />
+        <icon-lucide-loader-2 v-if="busy" class="size-5 animate-spin motion-reduce:animate-none" />
+        <icon-lucide-component v-else class="size-5" />
       </template>
     </AppPlaceholder>
   </main>

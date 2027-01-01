@@ -31,7 +31,7 @@ const behaviourMessages = useMessages('panels/behaviours')
         data-test-id="behaviour-remove-transition"
         @click="emit('remove')"
       >
-        <icon-tabler-minus class="size-3.5" />
+        <icon-lucide-minus class="size-3.5" />
       </IconButton>
       <IconButton
         v-else
@@ -39,7 +39,7 @@ const behaviourMessages = useMessages('panels/behaviours')
         data-test-id="behaviour-add-transition"
         @click="emit('add')"
       >
-        <icon-tabler-plus class="size-3.5" />
+        <icon-lucide-plus class="size-3.5" />
       </IconButton>
     </div>
     <MotionFields

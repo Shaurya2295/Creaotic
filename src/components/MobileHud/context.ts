@@ -1,10 +1,11 @@
 import { computed, inject, provide, proxyRefs } from 'vue'
 import type { InjectionKey, ShallowUnwrapRef } from 'vue'
-import IconFilePlus from '~icons/tabler/file-plus'
-import IconFolderOpen from '~icons/tabler/folder-open'
-import IconImageDown from '~icons/tabler/photo-down'
-import IconSave from '~icons/tabler/device-floppy'
-import IconZoomIn from '~icons/tabler/zoom-in'
+import IconFilePlus from '~icons/lucide/file-plus'
+import IconFolderOpen from '~icons/lucide/folder-open'
+import IconImageDown from '~icons/lucide/image-down'
+import IconSave from '~icons/lucide/save'
+import IconShare2 from '~icons/lucide/share-2'
+import IconZoomIn from '~icons/lucide/zoom-in'
 
 import { useEditorCommands } from '@open-pencil/vue/editor/commands'
 import { useMessages } from '@open-pencil/vue/i18n'
@@ -65,6 +66,11 @@ function createMobileHudContext() {
   const actionToast = computed(() => store.state.actionToast)
 
   const menuItems = computed<MenuAction[]>(() => [
+    {
+      icon: IconShare2,
+      label: collaboration.value.share,
+      action: () => void share()
+    },
     {
       icon: IconFilePlus,
       label: menu.value.new,

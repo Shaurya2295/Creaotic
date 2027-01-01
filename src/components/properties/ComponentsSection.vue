@@ -28,7 +28,7 @@ const messages = useMessages('panels/libraries/browser')
         data-test-id="components-section-open"
         @click="emit('openBrowser')"
       >
-        <icon-tabler-external-link class="size-3.5" />
+        <icon-lucide-square-arrow-out-up-right class="size-3.5" />
       </IconButton>
     </template>
     <div class="mt-1 text-2xs text-muted">

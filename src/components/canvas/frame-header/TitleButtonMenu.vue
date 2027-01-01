@@ -73,7 +73,7 @@ function customize() {
         </button>
         <div v-if="items.length > 0" :class="styles.separator()" />
         <button type="button" :class="styles.item()" @click="customize">
-          <icon-tabler-adjustments-horizontal :class="styles.icon()" />
+          <icon-lucide-sliders-horizontal :class="styles.icon()" />
           <span class="flex-1 text-start">{{ settings.customizeFrameHeader }}</span>
         </button>
       </PopoverContent>

@@ -50,10 +50,10 @@ const tagIcon = computed(() =>
     @cancel="emit('cancel')"
   >
     <template v-if="!tagIcon" #icon>
-      <icon-tabler-bold v-if="axis.tag === 'wght'" class="size-3" />
-      <icon-tabler-arrows-horizontal v-else-if="axis.tag === 'wdth'" class="size-3" />
-      <icon-tabler-italic v-else-if="axis.tag === 'slnt' || axis.tag === 'ital'" class="size-3" />
-      <icon-tabler-typography v-else class="size-3" />
+      <icon-lucide-bold v-if="axis.tag === 'wght'" class="size-3" />
+      <icon-lucide-move-horizontal v-else-if="axis.tag === 'wdth'" class="size-3" />
+      <icon-lucide-italic v-else-if="axis.tag === 'slnt' || axis.tag === 'ital'" class="size-3" />
+      <icon-lucide-type v-else class="size-3" />
     </template>
     <template v-if="automatic" #display
       ><span class="min-w-0 flex-1 truncate text-surface">{{ panels.auto }}</span></template

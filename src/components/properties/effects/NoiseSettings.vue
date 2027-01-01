@@ -88,7 +88,7 @@ function fraction(percent: number): number {
       @commit="emit('commit', noiseChange({ density: fraction($event) }))"
       @cancel="emit('cancel')"
     >
-      <template #icon><icon-tabler-grip-horizontal class="size-3" /></template>
+      <template #icon><icon-lucide-grip class="size-3" /></template>
     </NumberField>
   </PanelFieldGroup>
   <PanelFieldGroup v-if="noise.noiseType === 'MULTITONE'" :label="panels.opacity">

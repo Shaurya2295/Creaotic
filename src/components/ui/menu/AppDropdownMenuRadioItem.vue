@@ -11,7 +11,7 @@ const styles = menuCheckItem()
 <template>
   <DropdownMenuRadioItem :value="value" :class="styles.item">
     <DropdownMenuItemIndicator :class="styles.indicator">
-      <icon-tabler-check class="size-3.5" />
+      <icon-lucide-check class="size-3.5" />
     </DropdownMenuItemIndicator>
     <slot />
   </DropdownMenuRadioItem>

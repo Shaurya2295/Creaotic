@@ -65,7 +65,7 @@ const panels = useMessages('panels')
     </template>
     <template #actions="{ item, icon }">
       <DropdownMenuItem :class="item" :disabled="!modified" @select="emit('reset')">
-        <icon-tabler-rotate-2 :class="icon" />
+        <icon-lucide-rotate-ccw :class="icon" />
         {{ panels.resetSlot }}
       </DropdownMenuItem>
     </template>

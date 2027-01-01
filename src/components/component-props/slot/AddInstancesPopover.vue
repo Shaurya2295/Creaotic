@@ -49,12 +49,12 @@ const items = computed<AppPickerItem[]>(() => {
   >
     <template #trigger>
       <IconButton :label="panels.addInstances" data-property="slot-add-instances">
-        <icon-tabler-plus class="size-3.5" />
+        <icon-lucide-plus class="size-3.5" />
       </IconButton>
     </template>
     <template #leading="{ item }">
       <slot name="thumbnail" :id="item.value">
-        <icon-tabler-components class="size-3.5" />
+        <icon-lucide-component class="size-3.5" />
       </slot>
     </template>
   </AppPicker>

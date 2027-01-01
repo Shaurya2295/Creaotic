@@ -33,8 +33,8 @@ const t = useMessages('menu')
         @click.stop="emit('toggleLock')"
         @dblclick.stop
       >
-        <icon-tabler-lock v-if="node.locked" data-slot="action-icon" :class="ui.lockIcon" />
-        <icon-tabler-lock-open v-else data-slot="action-icon" :class="ui.lockIcon" />
+        <icon-lucide-lock v-if="node.locked" data-slot="action-icon" :class="ui.lockIcon" />
+        <icon-lucide-unlock v-else data-slot="action-icon" :class="ui.lockIcon" />
       </button>
     </Tip>
     <Tip :label="node.visible ? t.hide : t.show">
@@ -47,12 +47,12 @@ const t = useMessages('menu')
         @click.stop="emit('toggleVisibility')"
         @dblclick.stop
       >
-        <icon-tabler-eye-off
+        <icon-lucide-eye-off
           v-if="!node.visible"
           data-slot="action-icon"
           :class="ui.visibilityIcon"
         />
-        <icon-tabler-eye v-else data-slot="action-icon" :class="ui.visibilityIcon" />
+        <icon-lucide-eye v-else data-slot="action-icon" :class="ui.visibilityIcon" />
       </button>
     </Tip>
   </span>

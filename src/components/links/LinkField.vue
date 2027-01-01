@@ -91,7 +91,7 @@ function revert() {
       data-property="remove-text-link"
       @click="editor.setTextLink(nodeId, null)"
     >
-      <icon-tabler-unlink class="size-3.5" />
+      <icon-lucide-unlink class="size-3.5" />
     </IconButton>
   </PanelFieldGroup>
 </template>

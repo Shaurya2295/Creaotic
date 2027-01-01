@@ -47,7 +47,7 @@ function toggle(type: VariableType, on: boolean) {
         :active="types.length > 0"
         data-test-id="variables-type-filter"
       >
-        <icon-tabler-filter class="size-4" />
+        <icon-lucide-list-filter class="size-4" />
       </IconButton>
     </DropdownMenuTrigger>
     <DropdownMenuPortal>
@@ -64,7 +64,7 @@ function toggle(type: VariableType, on: boolean) {
             <component :is="VARIABLE_TYPE_ICONS[type]" :class="menu.icon" />
             <span class="flex-1">{{ labels[type] }}</span>
             <DropdownMenuItemIndicator>
-              <icon-tabler-check :class="menu.icon" />
+              <icon-lucide-check :class="menu.icon" />
             </DropdownMenuItemIndicator>
           </DropdownMenuCheckboxItem>
         </MenuScrollArea>

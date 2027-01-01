@@ -218,7 +218,7 @@ useHead({ title: () => document.value?.name ?? communityMessages.value.community
                       openCommunityInBrowser({ documentId: document.id, versionId: version.id })
                     "
                   >
-                    <template #leading><icon-tabler-external-link /></template>
+                    <template #leading><icon-lucide-external-link /></template>
                     {{ communityMessages.communityOpen }}
                   </AppButton>
                 </li>
@@ -231,7 +231,7 @@ useHead({ title: () => document.value?.name ?? communityMessages.value.community
               class="justify-start gap-2 font-normal max-sm:hidden"
               @click="openCommunityInDesktop({ documentId: document.id, versionId: null })"
             >
-              <template #leading><icon-tabler-device-desktop /></template>
+              <template #leading><icon-lucide-monitor /></template>
               {{ communityMessages.communityOpenInDesktop }}
             </AppButton>
             <AppCopyButton
@@ -241,7 +241,7 @@ useHead({ title: () => document.value?.name ?? communityMessages.value.community
               size="lg"
               class="justify-start gap-2 font-normal"
             >
-              <template #icon><icon-tabler-link /></template>
+              <template #icon><icon-lucide-link /></template>
             </AppCopyButton>
           </aside>
         </div>

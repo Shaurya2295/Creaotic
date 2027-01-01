@@ -80,7 +80,7 @@ const segments = computed(() =>
         :class="styles.segmentBadge()"
         :style="{ left: `${(segment.from + segment.to) / 2}px` }"
       >
-        <icon-tabler-vector-spline class="size-3" />
+        <icon-lucide-spline class="size-3" />
       </span>
     </template>
     <button

@@ -153,22 +153,22 @@ function placeDesignSpec() {
           data-test-id="variables-import-tokens"
           @click="tokenFiles.open()"
         >
-          <icon-tabler-file-import class="size-3.5" />
+          <icon-lucide-file-input class="size-3.5" />
         </IconButton>
         <IconButton
           :label="variables.importDesignTokensFolder"
           data-test-id="variables-import-tokens-folder"
           @click="tokenFolder.open()"
         >
-          <icon-tabler-folder-symlink class="size-3.5" />
+          <icon-lucide-folder-input class="size-3.5" />
         </IconButton>
         <IconButton
           :label="expanded ? variables.collapse : variables.expand"
           data-test-id="variables-expand"
           @click="expanded = !expanded"
         >
-          <icon-tabler-arrows-minimize v-if="expanded" class="size-3.5" />
-          <icon-tabler-arrows-maximize v-else class="size-3.5" />
+          <icon-lucide-minimize-2 v-if="expanded" class="size-3.5" />
+          <icon-lucide-maximize-2 v-else class="size-3.5" />
         </IconButton>
         <AppDialogClose :ariaLabel="common.close" />
       </template>

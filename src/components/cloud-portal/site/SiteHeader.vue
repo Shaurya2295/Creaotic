@@ -70,7 +70,7 @@ const onCommunity = computed(() => route.path.startsWith(CLOUD_COMMUNITY_PATH))
           aria-label="GitHub"
           :class="ui.iconLink()"
         >
-          <icon-tabler-brand-github class="size-4" />
+          <icon-lucide-github class="size-4" />
         </a>
         <RouterLink v-if="!user" :to="signInPath" :class="signInButton.base">
           {{ messages.signIn }}

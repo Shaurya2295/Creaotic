@@ -56,7 +56,7 @@ function kindOf(value: string): AgentModeKind {
         <button type="button" :class="ui.control()">
           <ChatAgentModeIcon :kind="kindOf(selected)" :class="ui.modeIcon()" />
           <span :class="ui.modeLabel()">{{ selectedLabel }}</span>
-          <icon-tabler-chevron-down :class="ui.chevron()" aria-hidden="true" />
+          <icon-lucide-chevron-down :class="ui.chevron()" aria-hidden="true" />
         </button>
       </template>
       <template #option="{ option }">

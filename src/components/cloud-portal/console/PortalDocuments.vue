@@ -142,7 +142,7 @@ defineExpose({ reload: documents.reload })
     :empty-label="messages.noDocumentsFound"
     :empty-description="messages.noDocumentsFoundDescription"
   >
-    <template #icon><icon-tabler-file-text class="size-5" /></template>
+    <template #icon><icon-lucide-file-text class="size-5" /></template>
   </PortalTable>
   <PortalContentConfirm :pending="pending" @confirm="confirm" @cancel="pending = null" />
 </template>

@@ -40,11 +40,11 @@ function add(value: string) {
   >
     <template #trigger>
       <IconButton :label="behaviourMessages.addBehaviour" data-property="add-behaviour">
-        <icon-tabler-plus class="size-3.5" />
+        <icon-lucide-plus class="size-3.5" />
       </IconButton>
     </template>
     <template #leading>
-      <icon-tabler-click class="size-3.5 text-component" />
+      <icon-lucide-mouse-pointer-click class="size-3.5 text-component" />
     </template>
   </AppPicker>
 </template>

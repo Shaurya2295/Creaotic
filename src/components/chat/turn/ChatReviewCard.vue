@@ -28,7 +28,7 @@ const ui = chatReviewTheme()
     :aria-label="review.change ? ai.changeReview : ai.designReview"
   >
     <header :class="ui.header()">
-      <icon-tabler-scan-eye :class="ui.icon()" aria-hidden="true" />
+      <icon-lucide-scan-eye :class="ui.icon()" aria-hidden="true" />
       {{ review.change ? ai.changeReview : ai.designReview }}
     </header>
     <p v-if="review.focus" :class="ui.focus()">{{ review.focus }}</p>
@@ -37,7 +37,7 @@ const ui = chatReviewTheme()
     </div>
     <div :class="ui.actions()">
       <AppButton size="xs" variant="ghost" :disabled="!canFix" @click="emit('fix')">
-        <icon-tabler-wand class="size-3" aria-hidden="true" />
+        <icon-lucide-wand-sparkles class="size-3" aria-hidden="true" />
         {{ ai.reviewFix }}
       </AppButton>
     </div>

@@ -6,7 +6,7 @@ import {
   DropdownMenuTrigger
 } from 'reka-ui'
 import type { Component } from 'vue'
-import IconCheck from '~icons/tabler/check'
+import IconCheck from '~icons/lucide/check'
 
 import { layerTypeOptions, type LayerType } from '@open-pencil/core'
 import type { SceneNode } from '@open-pencil/scene-graph'

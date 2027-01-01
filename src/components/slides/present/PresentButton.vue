@@ -41,7 +41,7 @@ function presentWithNotes() {
   <AppDropdownMenuRoot v-if="deck">
     <DropdownMenuTrigger as-child>
       <IconButton :label="messages.present" data-test-id="slides-present">
-        <icon-tabler-presentation class="size-3.5" />
+        <icon-lucide-presentation class="size-3.5" />
       </IconButton>
     </DropdownMenuTrigger>
     <DropdownMenuPortal>
@@ -51,7 +51,7 @@ function presentWithNotes() {
           data-test-id="slides-present-current"
           @select="store.present(currentSlide())"
         >
-          <icon-tabler-presentation :class="menuUI.icon()" />
+          <icon-lucide-presentation :class="menuUI.icon()" />
           {{ messages.present }}
         </DropdownMenuItem>
         <DropdownMenuItem
@@ -59,7 +59,7 @@ function presentWithNotes() {
           data-test-id="slides-present-start"
           @select="store.present()"
         >
-          <icon-tabler-skip-back :class="menuUI.icon()" />
+          <icon-lucide-skip-back :class="menuUI.icon()" />
           {{ messages.presentFromStart }}
         </DropdownMenuItem>
         <DropdownMenuItem
@@ -67,7 +67,7 @@ function presentWithNotes() {
           data-test-id="slides-present-notes"
           @select="presentWithNotes"
         >
-          <icon-tabler-notebook :class="menuUI.icon()" />
+          <icon-lucide-notebook-text :class="menuUI.icon()" />
           {{ messages.presentWithNotes }}
         </DropdownMenuItem>
       </DropdownMenuContent>

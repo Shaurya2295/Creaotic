@@ -37,7 +37,7 @@ const headingId = useId()
       </div>
     </div>
     <IconButton :label="common.dismiss" :class="ui.dismiss()" @click="emit('dismiss')">
-      <icon-tabler-x class="size-3.5" aria-hidden="true" />
+      <icon-lucide-x class="size-3.5" aria-hidden="true" />
     </IconButton>
   </aside>
 </template>

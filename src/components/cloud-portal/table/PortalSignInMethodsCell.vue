@@ -19,7 +19,7 @@ const label = usePortalSignInMethodLabel()
           :provider="method"
           class="size-3.5"
         />
-        <icon-tabler-key v-else class="size-3.5" />
+        <icon-lucide-key-round v-else class="size-3.5" />
       </span>
     </Tip>
   </span>

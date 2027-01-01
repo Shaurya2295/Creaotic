@@ -51,7 +51,7 @@ const strokeText = useMessages('panels/stroke')
         data-property="stroke-swap-endpoints"
         @click="emit('swap')"
       >
-        <icon-tabler-arrow-left-right data-direction="physical" class="size-3.5" />
+        <icon-lucide-arrow-left-right data-direction="physical" class="size-3.5" />
       </IconButton>
     </div>
   </LeftToRight>

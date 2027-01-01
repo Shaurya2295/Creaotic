@@ -24,7 +24,7 @@ const target = computed(() => {
     :disabled="!target"
     @click="cloudShareOpen = true"
   >
-    <icon-tabler-share-2 class="size-3.5" />
+    <icon-lucide-share-2 class="size-3.5" />
     {{ collaboration.share }}
   </button>
 </template>

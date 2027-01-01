@@ -1,7 +1,7 @@
 import { compact, difference, keyBy, take, without } from 'es-toolkit'
 import { computed } from 'vue'
-import IconFile from '~icons/tabler/file'
-import IconFiles from '~icons/tabler/files'
+import IconFile from '~icons/lucide/file'
+import IconFiles from '~icons/lucide/files'
 
 import type { SceneNode } from '@open-pencil/scene-graph'
 import { useMessages } from '@open-pencil/vue/i18n'

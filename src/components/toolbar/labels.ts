@@ -1,5 +1,5 @@
 import { computed, type Component } from 'vue'
-import IconSmilePlus from '~icons/tabler/mood-plus'
+import IconSmilePlus from '~icons/lucide/smile-plus'
 
 import type { Tool } from '@open-pencil/core'
 import { useMessages } from '@open-pencil/vue/i18n'

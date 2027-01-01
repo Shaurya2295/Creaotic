@@ -70,7 +70,7 @@ function alignTo(value: unknown) {
                 <component :is="option.icon" :class="menu.icon" />
                 <span class="flex-1">{{ option.label }}</span>
                 <ContextMenuItemIndicator>
-                  <icon-tabler-check class="size-3.5" />
+                  <icon-lucide-check class="size-3.5" />
                 </ContextMenuItemIndicator>
               </ContextMenuRadioItem>
             </ContextMenuRadioGroup>
@@ -90,14 +90,14 @@ function alignTo(value: unknown) {
                 <span :class="menu.icon" aria-hidden="true" />
                 <span class="flex-1">{{ option.label }}</span>
                 <ContextMenuItemIndicator>
-                  <icon-tabler-check class="size-3.5" />
+                  <icon-lucide-check class="size-3.5" />
                 </ContextMenuItemIndicator>
               </ContextMenuRadioItem>
             </ContextMenuRadioGroup>
             <ContextMenuSeparator :class="menu.separator" />
           </template>
           <ContextMenuItem :class="menu.item" @select="openSettingsDialog('editor', 'toolbar')">
-            <icon-tabler-adjustments-horizontal :class="menu.icon" />
+            <icon-lucide-sliders-horizontal :class="menu.icon" />
             {{ settings.customizeToolbar }}
           </ContextMenuItem>
         </MenuScrollArea>

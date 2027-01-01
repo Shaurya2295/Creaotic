@@ -24,6 +24,6 @@ const percent = computed(() => preparationPercent(progress))
     :aria-label="files.preparingDocument"
     class="relative flex size-3 shrink-0 items-center justify-center text-primary"
   >
-    <icon-tabler-loader-2 class="size-3" :class="motionStyles.spinner" />
+    <icon-lucide-loader-circle class="size-3" :class="motionStyles.spinner" />
   </span>
 </template>

@@ -96,7 +96,7 @@ function setHex(event: Event) {
           @commit="(value: number) => resize(value, mesh.rows)"
         >
           <template #icon>
-            <icon-tabler-columns-3 class="size-3" />
+            <icon-lucide-columns-3 class="size-3" />
           </template>
         </NumberField>
       </div>
@@ -111,7 +111,7 @@ function setHex(event: Event) {
           @commit="(value: number) => resize(mesh.columns, value)"
         >
           <template #icon>
-            <icon-tabler-layout-rows class="size-3" />
+            <icon-lucide-rows-3 class="size-3" />
           </template>
         </NumberField>
       </div>
@@ -124,7 +124,7 @@ function setHex(event: Event) {
           data-test-id="mesh-mirror"
           @click="mirror = !mirror"
         >
-          <icon-tabler-flip-horizontal class="size-3.5" />
+          <icon-lucide-flip-horizontal-2 class="size-3.5" />
         </IconButton>
       </Tip>
     </div>
@@ -139,7 +139,7 @@ function setHex(event: Event) {
           data-test-id="mesh-reset-position"
           @click="emit('update', withMeshPositionReset(mesh, selected))"
         >
-          <icon-tabler-current-location class="size-3" />
+          <icon-lucide-locate-fixed class="size-3" />
         </IconButton>
       </Tip>
       <Tip :label="panels.meshResetCurve">
@@ -148,7 +148,7 @@ function setHex(event: Event) {
           data-test-id="mesh-reset-curve"
           @click="emit('update', withMeshCurveReset(mesh, selected))"
         >
-          <icon-tabler-vector-spline class="size-3" />
+          <icon-lucide-spline class="size-3" />
         </IconButton>
       </Tip>
     </div>

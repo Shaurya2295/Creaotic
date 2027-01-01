@@ -34,14 +34,14 @@ const item = menuItem({ justify: 'start' })
         :disabled="!binding.editable.value"
         :data-property-bind="field"
       >
-        <icon-tabler-link class="size-3.5" />
+        <icon-lucide-link class="size-3.5" />
       </IconButton>
     </DropdownMenuTrigger>
     <DropdownMenuPortal>
       <DropdownMenuContent side="bottom" align="end" :side-offset="4" :class="menu.content">
         <MenuScrollArea>
           <DropdownMenuItem :class="item" @select="binding.create()">
-            <icon-tabler-plus :class="menu.icon" />
+            <icon-lucide-plus :class="menu.icon" />
             {{ panels.createComponentProperty }}
           </DropdownMenuItem>
           <template v-if="binding.compatible.value.length">

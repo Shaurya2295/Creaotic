@@ -28,7 +28,7 @@ export function isToolbarAlign(value: unknown): value is ToolbarAlign {
 }
 
 /** Room the toolbar takes at the canvas edge it floats over, as Figma keeps for its own. */
-const TOOLBAR_CHROME = 50
+const TOOLBAR_CHROME = 68
 
 /**
  * The floating UI over each canvas edge that zooming to fit keeps clear of: the toolbar on its

@@ -29,7 +29,7 @@ const ai = useMessages('ai')
     <div class="flex items-center gap-1 text-3xs text-muted">
       <span>{{ message.kind === 'steer' && steers ? ai.queuedSteer : ai.queuedFollowUp }}</span>
       <IconButton :label="ai.removeQueuedMessage" size="xs" @click="emit('remove')">
-        <icon-tabler-x class="size-3" />
+        <icon-lucide-x class="size-3" />
       </IconButton>
     </div>
   </div>

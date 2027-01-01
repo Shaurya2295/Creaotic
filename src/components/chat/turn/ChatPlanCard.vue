@@ -31,7 +31,7 @@ const reference = computed<ChatReference>(() => ({
 <template>
   <section :class="ui.root()" data-test-id="chat-plan" :aria-label="ai.cardTitle">
     <header :class="ui.header()">
-      <icon-tabler-list-check :class="ui.icon()" aria-hidden="true" />
+      <icon-lucide-list-checks :class="ui.icon()" aria-hidden="true" />
       {{ ai.cardTitle }}
     </header>
     <span :class="ui.spec()">
@@ -39,7 +39,7 @@ const reference = computed<ChatReference>(() => ({
     </span>
     <div :class="ui.actions()">
       <AppButton size="xs" variant="ghost" :disabled="!canBuild" @click="emit('build')">
-        <icon-tabler-hammer class="size-3" aria-hidden="true" />
+        <icon-lucide-hammer class="size-3" aria-hidden="true" />
         {{ ai.build }}
       </AppButton>
     </div>

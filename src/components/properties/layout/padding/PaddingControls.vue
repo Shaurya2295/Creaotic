@@ -42,7 +42,7 @@ const paddingSides: Array<{
           @cancel="ctx.cancelPreview"
         >
           <template #icon>
-            <icon-tabler-separator-vertical class="size-3.5" />
+            <icon-lucide-separator-vertical class="size-3.5" />
           </template>
         </VariableNumberField>
         <VariableNumberField
@@ -58,7 +58,7 @@ const paddingSides: Array<{
           @cancel="ctx.cancelPreview"
         >
           <template #icon>
-            <icon-tabler-separator-horizontal class="size-3.5" />
+            <icon-lucide-separator-horizontal class="size-3.5" />
           </template>
         </VariableNumberField>
       </div>
@@ -78,14 +78,14 @@ const paddingSides: Array<{
           @cancel="ctx.cancelPreview"
         >
           <template #icon>
-            <icon-tabler-layout-navbar v-if="side.icon === 'top'" class="size-3.5" />
-            <icon-tabler-layout-sidebar-right
+            <icon-lucide-panel-top v-if="side.icon === 'top'" class="size-3.5" />
+            <icon-lucide-panel-right
               v-else-if="side.icon === 'right'"
               data-direction="physical"
               class="size-3.5"
             />
-            <icon-tabler-layout-bottombar v-else-if="side.icon === 'bottom'" class="size-3.5" />
-            <icon-tabler-layout-sidebar v-else data-direction="physical" class="size-3.5" />
+            <icon-lucide-panel-bottom v-else-if="side.icon === 'bottom'" class="size-3.5" />
+            <icon-lucide-panel-left v-else data-direction="physical" class="size-3.5" />
           </template>
         </VariableNumberField>
       </div>
@@ -97,7 +97,7 @@ const paddingSides: Array<{
       class="mt-1.5"
       @click="ctx.toggleIndividualPadding"
     >
-      <icon-tabler-scan class="size-3.5" />
+      <icon-lucide-scan class="size-3.5" />
     </IconButton>
   </div>
 </template>

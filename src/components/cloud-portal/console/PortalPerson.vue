@@ -2,7 +2,7 @@
 import { createColumnHelper } from '@tanstack/vue-table'
 import { compact } from 'es-toolkit'
 import { computed, h, onDeactivated, ref } from 'vue'
-import IconLayers from '~icons/tabler/stack-2'
+import IconLayers from '~icons/lucide/layers'
 
 import type { WorkspaceRole } from '@open-pencil/cloud/contract'
 import { useMessages } from '@open-pencil/vue/i18n'
@@ -99,7 +99,7 @@ const workspaces = usePortalRows(() => detail.workspaces, {
   <div class="flex max-w-3xl flex-col gap-6">
     <AppButton class="self-start" size="sm" variant="ghost" @click="emit('back')">
       <template #leading
-        ><icon-tabler-arrow-left data-direction="reading" class="size-3.5"
+        ><icon-lucide-arrow-left data-direction="reading" class="size-3.5"
       /></template>
       {{ personMessages.backToPeople }}
     </AppButton>

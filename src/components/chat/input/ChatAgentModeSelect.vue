@@ -61,7 +61,7 @@ function optionOf(value: string) {
         <button type="button" :class="ui.control()" :data-risky="risky || undefined">
           <ChatAgentModeIcon :kind="current?.kind ?? null" :class="ui.modeIcon({ risky })" />
           <span :class="ui.modeLabel({ risky })">{{ selectedLabel }}</span>
-          <icon-tabler-chevron-down :class="ui.chevron()" aria-hidden="true" />
+          <icon-lucide-chevron-down :class="ui.chevron()" aria-hidden="true" />
         </button>
       </template>
       <template #option="{ option }">

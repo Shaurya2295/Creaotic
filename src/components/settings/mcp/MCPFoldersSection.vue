@@ -28,7 +28,7 @@ const INDENT = ['', '', 'ps-4', 'ps-8']
     <template #description>{{ automation.fileFoldersHint }}</template>
     <template #actions>
       <AppButton variant="outline" @click="addDirectory">
-        <template #leading><icon-tabler-plus class="size-3.5" /></template>
+        <template #leading><icon-lucide-plus class="size-3.5" /></template>
         {{ automation.addFolder }}
       </AppButton>
     </template>
@@ -50,7 +50,7 @@ const INDENT = ['', '', 'ps-4', 'ps-8']
         <span
           :class="['flex min-w-0 flex-1 items-center gap-1.5', INDENT[row.depth] ?? INDENT.at(-1)]"
         >
-          <icon-tabler-corner-down-right
+          <icon-lucide-corner-down-right
             v-if="row.depth"
             data-direction="reading"
             class="size-3 shrink-0 text-muted"
@@ -64,7 +64,7 @@ const INDENT = ['', '', 'ps-4', 'ps-8']
           :label="automation.removeFolder({ folder: row.name })"
           @click="removeDirectory(row.path)"
         >
-          <icon-tabler-x class="size-3.5" />
+          <icon-lucide-x class="size-3.5" />
         </IconButton>
       </li>
     </ul>

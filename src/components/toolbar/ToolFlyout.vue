@@ -10,7 +10,7 @@ import {
 } from 'reka-ui'
 import { tv } from 'tailwind-variants'
 import { computed } from 'vue'
-import IconChevronDown from '~icons/tabler/chevron-down'
+import IconChevronDown from '~icons/lucide/chevron-down'
 
 import type { EditorToolDef, Tool } from '@open-pencil/core'
 import { useMessages } from '@open-pencil/vue/i18n'
@@ -131,7 +131,7 @@ function flyoutItemClass() {
                   aria-hidden="true"
                 >
                   <DropdownMenuItemIndicator>
-                    <icon-tabler-check class="size-3.5" />
+                    <icon-lucide-check class="size-3.5" />
                   </DropdownMenuItemIndicator>
                 </span>
                 <component

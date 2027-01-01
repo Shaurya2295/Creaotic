@@ -260,7 +260,7 @@ defineExpose({ focus })
       :aria-label="messages.send"
       :ui="{ base: 'size-6 shrink-0 px-0' }"
     >
-      <icon-tabler-arrow-up class="size-3.5" />
+      <icon-lucide-arrow-up class="size-3.5" />
     </AppButton>
   </form>
 </template>

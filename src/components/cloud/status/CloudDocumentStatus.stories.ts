@@ -1,4 +1,4 @@
-import IconSettings from '~icons/tabler/settings'
+import IconSettings from '~icons/lucide/settings'
 
 import type { CollaborationReadOnly } from '@open-pencil/cloud/contract'
 

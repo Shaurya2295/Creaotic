@@ -56,7 +56,7 @@ const items = computed(() => {
         :disabled="disabled"
         data-test-id="variables-add-variable"
       >
-        <template #leading><icon-tabler-plus class="size-3.5" /></template>
+        <template #leading><icon-lucide-plus class="size-3.5" /></template>
         {{ panels.createVariable }}
       </AppButton>
       <IconButton
@@ -66,7 +66,7 @@ const items = computed(() => {
         :disabled="disabled"
         data-test-id="variables-add-variable"
       >
-        <icon-tabler-plus class="size-4" />
+        <icon-lucide-plus class="size-4" />
       </IconButton>
     </DropdownMenuTrigger>
     <DropdownMenuPortal>

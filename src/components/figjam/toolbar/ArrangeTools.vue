@@ -1,11 +1,11 @@
 <script setup lang="ts">
 import { computed } from 'vue'
-import IconAlignCenterHorizontal from '~icons/tabler/layout-align-middle'
-import IconAlignCenterVertical from '~icons/tabler/layout-align-center'
-import IconAlignEndHorizontal from '~icons/tabler/layout-align-bottom'
-import IconAlignEndVertical from '~icons/tabler/layout-align-right'
-import IconAlignStartHorizontal from '~icons/tabler/layout-align-top'
-import IconAlignStartVertical from '~icons/tabler/layout-align-left'
+import IconAlignCenterHorizontal from '~icons/lucide/align-center-horizontal'
+import IconAlignCenterVertical from '~icons/lucide/align-center-vertical'
+import IconAlignEndHorizontal from '~icons/lucide/align-end-horizontal'
+import IconAlignEndVertical from '~icons/lucide/align-end-vertical'
+import IconAlignStartHorizontal from '~icons/lucide/align-start-horizontal'
+import IconAlignStartVertical from '~icons/lucide/align-start-vertical'
 
 import { usePosition } from '@open-pencil/vue/controls/position'
 import { useEditorCommands } from '@open-pencil/vue/editor/commands'
@@ -68,7 +68,7 @@ function align(value: Alignment) {
 <template>
   <ToolbarMenu :label="panels.alignment" property="toolbar-alignment">
     <template #trigger>
-      <icon-tabler-layout-align-left class="size-4" />
+      <icon-lucide-align-start-vertical class="size-4" />
     </template>
     <ToolbarOptions :label="panels.alignment" :options="options" :selected="null" @select="align" />
   </ToolbarMenu>

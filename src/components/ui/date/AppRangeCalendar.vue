@@ -68,13 +68,13 @@ function pick(range: DateRange) {
     <RangeCalendarHeader :class="ui.header()">
       <RangeCalendarPrev as-child>
         <IconButton label="Previous month">
-          <icon-tabler-chevron-left data-direction="reading" class="size-3.5" />
+          <icon-lucide-chevron-left data-direction="reading" class="size-3.5" />
         </IconButton>
       </RangeCalendarPrev>
       <RangeCalendarHeading :class="ui.heading()" />
       <RangeCalendarNext as-child>
         <IconButton label="Next month">
-          <icon-tabler-chevron-right data-direction="reading" class="size-3.5" />
+          <icon-lucide-chevron-right data-direction="reading" class="size-3.5" />
         </IconButton>
       </RangeCalendarNext>
     </RangeCalendarHeader>

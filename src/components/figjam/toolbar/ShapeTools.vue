@@ -46,7 +46,7 @@ const kind = computed(() => shape.kind.value ?? 'SQUARE')
         :class="styles.trigger()"
       >
         <component :is="SHAPE_KIND_ICONS[kind]" class="size-4" />
-        <icon-tabler-chevron-down :class="styles.chevron()" />
+        <icon-lucide-chevron-down :class="styles.chevron()" />
       </button>
     </template>
   </ShapeKindPicker>
@@ -63,7 +63,7 @@ const kind = computed(() => shape.kind.value ?? 'SQUARE')
         data-property="toolbar-fill-transparent"
         @click="shape.setFillMode(shape.fillMode.value === 'transparent' ? 'fill' : 'transparent')"
       >
-        <icon-tabler-contrast class="size-3.5" />
+        <icon-lucide-contrast class="size-3.5" />
       </IconButton>
       <FigJamPalette
         :label="shapes.fill"

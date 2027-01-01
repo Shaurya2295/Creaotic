@@ -119,7 +119,7 @@ const reload = () => globalThis.location.reload()
     <div class="mx-auto flex w-full max-w-6xl flex-col gap-4 px-4 py-6 md:px-6">
       <div class="flex items-center justify-between gap-2">
         <AppButton size="sm" variant="ghost" @click="tab = 'metrics'">
-          <icon-tabler-arrow-left class="size-3.5" data-direction="reading" />
+          <icon-lucide-arrow-left class="size-3.5" data-direction="reading" />
           Metrics
         </AppButton>
       </div>
@@ -138,7 +138,7 @@ const reload = () => globalThis.location.reload()
       label="The metrics could not load"
       description="Your sign-in may have expired, or the service did not answer. Reload the page to try again."
     >
-      <template #icon><icon-tabler-cloud-off class="size-5" /></template>
+      <template #icon><icon-lucide-cloud-off class="size-5" /></template>
       <template #action>
         <AppButton variant="outline" @click="reload">Reload</AppButton>
         <AppButton variant="outline" @click="tab = 'reports'">Open reports</AppButton>

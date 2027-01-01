@@ -172,7 +172,7 @@ const { arrivedState, resumeFollowing } = useScrollFollowing(
         :ui="{ root: 'h-full', content: 'w-full' }"
       >
         <template #icon>
-          <icon-tabler-message-circle class="size-5" />
+          <icon-lucide-message-circle class="size-5" />
         </template>
         <ChatPromptSuggestions
           v-if="suggestions.length"
@@ -239,7 +239,7 @@ const { arrivedState, resumeFollowing } = useScrollFollowing(
           class="flex items-center justify-center gap-1.5 py-1 text-2xs text-muted"
           data-test-id="chat-compacting"
         >
-          <icon-tabler-loader-2
+          <icon-lucide-loader-circle
             class="size-3 animate-spin motion-reduce:animate-none"
             aria-hidden="true"
           />
@@ -252,7 +252,7 @@ const { arrivedState, resumeFollowing } = useScrollFollowing(
           class="flex items-center justify-center gap-1.5 py-1 text-2xs text-muted"
           data-test-id="chat-reviewing"
         >
-          <icon-tabler-loader-2
+          <icon-lucide-loader-circle
             class="size-3 animate-spin motion-reduce:animate-none"
             aria-hidden="true"
           />
@@ -302,7 +302,7 @@ const { arrivedState, resumeFollowing } = useScrollFollowing(
         <!-- Continue button when step limit reached -->
         <div v-if="showContinue" class="flex justify-center py-2">
           <AppButton color="primary" variant="soft" shape="pill" @click="emit('continue')">
-            <template #leading><icon-tabler-play class="size-3" /></template>
+            <template #leading><icon-lucide-play class="size-3" /></template>
             {{ ai.continueChat }}
           </AppButton>
         </div>
@@ -316,7 +316,7 @@ const { arrivedState, resumeFollowing } = useScrollFollowing(
       :label="ai.jumpToLatest"
       class="absolute inset-e-3 bottom-3 border border-border bg-panel shadow-sm"
       @click="resumeFollowing"
-      ><icon-tabler-arrow-down class="size-4"
+      ><icon-lucide-arrow-down class="size-4"
     /></IconButton>
   </ScrollAreaRoot>
 </template>

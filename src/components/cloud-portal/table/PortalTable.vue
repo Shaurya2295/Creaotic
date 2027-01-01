@@ -101,7 +101,7 @@ function countOf(value: string) {
           :aria-label="searchLabel"
           class="w-64 max-w-full"
         >
-          <template #leading><icon-tabler-search class="size-3.5" /></template>
+          <template #leading><icon-lucide-search class="size-3.5" /></template>
         </AppInput>
       </div>
     </div>

@@ -17,8 +17,8 @@ import IconOpenAI from '~icons/ai/openai'
 import IconOpenCode from '~icons/ai/opencode'
 import IconOpenRouter from '~icons/ai/openrouter'
 import IconZai from '~icons/ai/zai'
-import IconBot from '~icons/tabler/robot'
-import IconServer from '~icons/tabler/server'
+import IconBot from '~icons/lucide/bot'
+import IconServer from '~icons/lucide/server'
 
 /** A provider, agent, or server preset such as `ollama`. */
 const { provider } = defineProps<{ provider: string }>()

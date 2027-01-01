@@ -99,7 +99,7 @@ type MotionPatch = { duration?: number; easing?: Easing }
         data-test-id="animate-remove-transition"
         @click="store.setSlideTransition(slideIds, null)"
       >
-        <icon-tabler-minus class="size-3.5" />
+        <icon-lucide-minus class="size-3.5" />
       </IconButton>
       <IconButton
         v-else
@@ -107,7 +107,7 @@ type MotionPatch = { duration?: number; easing?: Easing }
         data-test-id="animate-add-transition"
         @click="edit((current) => current)"
       >
-        <icon-tabler-plus class="size-3.5" />
+        <icon-lucide-plus class="size-3.5" />
       </IconButton>
     </template>
     <div v-if="transition && motion" class="flex flex-col gap-2">
@@ -159,7 +159,7 @@ type MotionPatch = { duration?: number; easing?: Easing }
             data-property="animate-transition-delay"
             @commit="setDelay"
           >
-            <template #icon><icon-tabler-clock class="size-3.5" /></template>
+            <template #icon><icon-lucide-timer class="size-3.5" /></template>
           </NumberField>
         </div>
       </PanelFieldGroup>

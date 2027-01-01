@@ -43,10 +43,10 @@ const seconds = (value: number) => String(Math.round(value * 100) / 100)
         {{ panels.lottieModified }}
       </span>
       <IconButton v-if="modified && canReset" :label="panels.resetLottie" @click="reset">
-        <icon-tabler-rotate-2 class="size-3.5" />
+        <icon-lucide-rotate-ccw class="size-3.5" />
       </IconButton>
       <IconButton :label="panels.detachLottie" @click="detach">
-        <icon-tabler-unlink class="size-3.5" />
+        <icon-lucide-unlink class="size-3.5" />
       </IconButton>
     </template>
     <p class="text-xs text-surface" data-property="lottie-timing">

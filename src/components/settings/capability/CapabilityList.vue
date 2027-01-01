@@ -74,7 +74,7 @@ function isOpen(group: CapabilityGroup) {
               focusStyles.ring
             ]"
           >
-            <icon-tabler-chevron-right
+            <icon-lucide-chevron-right
               data-direction="reading"
               class="size-3 shrink-0 text-muted transition-transform group-data-[state=open]:rotate-90 rtl:group-data-[state=open]:-rotate-90 motion-reduce:transition-none"
               aria-hidden="true"
@@ -136,7 +136,7 @@ function isOpen(group: CapabilityGroup) {
                   >
                 </Tip>
                 <span v-if="item.note" class="shrink-0 text-2xs text-warning">{{ item.note }}</span>
-                <icon-tabler-chevron-right
+                <icon-lucide-chevron-right
                   data-direction="reading"
                   v-if="openLabel"
                   class="size-3.5 shrink-0 text-muted"

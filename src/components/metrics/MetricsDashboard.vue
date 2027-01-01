@@ -332,7 +332,7 @@ const sharingNote = computed(() => {
           />
         </template>
         <IconButton label="Refresh" :disabled="loading" @click="emit('refresh')">
-          <icon-tabler-refresh class="size-3.5" />
+          <icon-lucide-refresh-cw class="size-3.5" />
         </IconButton>
       </div>
     </header>
@@ -539,7 +539,7 @@ const sharingNote = computed(() => {
                 label="PostHog did not answer"
                 description="Usage and the retention curve of installs sharing stats come from PostHog; the rest of the page is current. Refresh to ask again."
               >
-                <template #icon><icon-tabler-cloud-off class="size-4" /></template>
+                <template #icon><icon-lucide-cloud-off class="size-4" /></template>
               </AppPlaceholder>
             </MetricsCard>
           </div>
@@ -626,7 +626,7 @@ const sharingNote = computed(() => {
                 label="Not recorded yet"
                 description="The nightly snapshot at 00:05 UTC reads Cloud's counts, its past days included."
               >
-                <template #icon><icon-tabler-cloud class="size-4" /></template>
+                <template #icon><icon-lucide-cloud class="size-4" /></template>
               </AppPlaceholder>
             </MetricsCard>
           </div>
@@ -665,7 +665,7 @@ const sharingNote = computed(() => {
               label="Not recorded yet"
               description="The nightly snapshot at 00:05 UTC reads npm's download counts, the last 18 months included."
             >
-              <template #icon><icon-tabler-package class="size-4" /></template>
+              <template #icon><icon-lucide-package class="size-4" /></template>
             </AppPlaceholder>
           </MetricsCard>
         </section>
@@ -766,7 +766,7 @@ const sharingNote = computed(() => {
               label="Not synced yet"
               description="The nightly snapshot at 00:05 UTC mirrors the repository's issues and pull requests; their whole history shows from then on."
             >
-              <template #icon><icon-tabler-git-pull-request class="size-4" /></template>
+              <template #icon><icon-lucide-git-pull-request class="size-4" /></template>
             </AppPlaceholder>
           </MetricsCard>
         </section>

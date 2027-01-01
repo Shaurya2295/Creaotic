@@ -141,7 +141,7 @@ const communityLibrary = computed(() => {
   >
     <PanelHeader>
       <template #icon>
-        <icon-tabler-stack-3 class="size-3.5" aria-hidden="true" />
+        <icon-lucide-layers-3 class="size-3.5" aria-hidden="true" />
       </template>
       <span role="heading" aria-level="2">
         {{ panels.selectedCount({ count: String(multiCount) }) }}
@@ -206,7 +206,7 @@ const communityLibrary = computed(() => {
             :disabled="!canAddVariant"
             @click="store.addVariant(node.id)"
           >
-            <icon-tabler-plus class="size-3.5" />
+            <icon-lucide-diamond-plus class="size-3.5" />
           </IconButton>
           <PropertyBindButton v-if="node.type === 'INSTANCE'" field="INSTANCE_SWAP" />
           <TextContentControl v-if="node.type === 'TEXT'" :node-id="node.id" :text="node.text" />
@@ -225,7 +225,7 @@ const communityLibrary = computed(() => {
               data-test-id="instance-view-library"
               @click="openLibraryBrowser({ libraryId: communityLibrary })"
             >
-              <icon-tabler-library class="size-3.5" />
+              <icon-lucide-library class="size-3.5" />
             </IconButton>
             <IconButton
               v-else
@@ -233,14 +233,14 @@ const communityLibrary = computed(() => {
               data-test-id="instance-go-to-main"
               @click="goToMainComponent.run()"
             >
-              <icon-tabler-crosshair class="size-3.5" />
+              <icon-lucide-crosshair class="size-3.5" />
             </IconButton>
             <IconButton
               :label="detachInstance.label"
               data-test-id="instance-detach"
               @click="detachInstance.run()"
             >
-              <icon-tabler-unlink class="size-3.5" />
+              <icon-lucide-unlink class="size-3.5" />
             </IconButton>
           </template>
         </template>

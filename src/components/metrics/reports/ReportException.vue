@@ -112,12 +112,12 @@ const unresolved = computed(() => exception.frames.some((frame) => frame.inApp &
             :aria-expanded="opened.has(group.index)"
             @click="toggle(group.index)"
           >
-            <icon-tabler-chevron-right
+            <icon-lucide-chevron-right
               v-if="!opened.has(group.index)"
               class="size-3"
               data-direction="reading"
             />
-            <icon-tabler-chevron-down v-else class="size-3" />
+            <icon-lucide-chevron-down v-else class="size-3" />
             {{ libraryLabel(group.frames.length) }}
           </button>
           <template v-if="opened.has(group.index)">

@@ -1,5 +1,5 @@
-import IconShare from '~icons/tabler/share-2'
-import IconUndo from '~icons/tabler/arrow-back-up'
+import IconShare from '~icons/lucide/share-2'
+import IconUndo from '~icons/lucide/undo-2'
 
 import preview from '#storybook/preview'
 

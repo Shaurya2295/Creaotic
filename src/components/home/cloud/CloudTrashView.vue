@@ -49,7 +49,7 @@ const files = useMessages('files')
         <p :class="ui.subtitle()">{{ t.homeTrashSubtitle }}</p>
       </div>
       <IconButton :label="common.refresh" class="size-7" @click="emit('refresh')">
-        <icon-tabler-refresh class="size-3.5" />
+        <icon-lucide-refresh-cw class="size-3.5" />
       </IconButton>
     </header>
 
@@ -76,7 +76,7 @@ const files = useMessages('files')
       :description="t.homeTrashEmptyDescription"
       :ui="{ root: 'rounded-lg border border-dashed border-border py-10' }"
     >
-      <template #icon><icon-tabler-trash class="size-5" /></template>
+      <template #icon><icon-lucide-trash-2 class="size-5" /></template>
     </AppPlaceholder>
 
     <ul v-else-if="documents.length > 0" :class="ui.list()">
@@ -92,7 +92,7 @@ const files = useMessages('files')
           :class="trash({ kind: document.kind }).icon()"
           aria-hidden="true"
         />
-        <icon-tabler-photo v-else :class="ui.icon()" />
+        <icon-lucide-file-image v-else :class="ui.icon()" />
         <span :class="ui.body()">
           <span :class="ui.name()">
             <span v-if="document.kind" class="sr-only">
@@ -126,7 +126,7 @@ const files = useMessages('files')
             class="size-7 text-error"
             @click="emit('purge', document)"
           >
-            <icon-tabler-trash class="size-3.5" />
+            <icon-lucide-trash-2 class="size-3.5" />
           </IconButton>
         </span>
       </li>

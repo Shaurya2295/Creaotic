@@ -35,13 +35,13 @@ function toggleAll() {
         data-test-id="motion-timeline-play"
         @click="playhead.togglePlay"
       >
-        <icon-tabler-pause v-if="playhead.playing.value" class="size-3.5" />
-        <icon-tabler-play v-else class="size-3.5" />
+        <icon-lucide-pause v-if="playhead.playing.value" class="size-3.5" />
+        <icon-lucide-play v-else class="size-3.5" />
       </IconButton>
     </ToolbarButton>
     <ToolbarButton as-child>
       <IconButton :label="text.addKeyframe" disabled>
-        <icon-tabler-plus class="size-3.5" />
+        <icon-lucide-diamond-plus class="size-3.5" />
       </IconButton>
     </ToolbarButton>
     <span :class="styles.timecode()" data-test-id="motion-timeline-timecode">
@@ -51,7 +51,7 @@ function toggleAll() {
     <span :class="styles.spacer()" />
     <ToolbarButton as-child>
       <IconButton :label="allCollapsed ? text.expandAll : text.collapseAll" @click="toggleAll">
-        <icon-tabler-layout-list class="size-3.5" />
+        <icon-lucide-list-collapse class="size-3.5" />
       </IconButton>
     </ToolbarButton>
   </ToolbarRoot>

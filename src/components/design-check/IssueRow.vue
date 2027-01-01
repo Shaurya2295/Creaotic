@@ -86,10 +86,10 @@ const actionCount = computed(() => {
         :class="styles.rowFix()"
         @click="emit('fix')"
       >
-        <icon-tabler-link v-if="row.action.kind === 'bind-variable'" class="size-3" />
-        <icon-tabler-frame v-else-if="row.action.kind === 'convert-to-frame'" class="size-3" />
-        <icon-tabler-trash v-else-if="row.action.kind === 'delete'" class="size-3" />
-        <icon-tabler-wand v-else class="size-3" />
+        <icon-lucide-link v-if="row.action.kind === 'bind-variable'" class="size-3" />
+        <icon-lucide-frame v-else-if="row.action.kind === 'convert-to-frame'" class="size-3" />
+        <icon-lucide-trash-2 v-else-if="row.action.kind === 'delete'" class="size-3" />
+        <icon-lucide-wand-sparkles v-else class="size-3" />
       </IconButton>
       <IconButton
         v-if="!row.missing"
@@ -98,8 +98,8 @@ const actionCount = computed(() => {
         :data-action="row.ignored ? 'restore' : 'ignore'"
         @click="row.ignored ? emit('restore') : emit('ignore')"
       >
-        <icon-tabler-eye v-if="row.ignored" class="size-3" />
-        <icon-tabler-eye-off v-else class="size-3" />
+        <icon-lucide-eye v-if="row.ignored" class="size-3" />
+        <icon-lucide-eye-off v-else class="size-3" />
       </IconButton>
     </div>
   </li>

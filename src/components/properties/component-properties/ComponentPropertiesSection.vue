@@ -50,7 +50,7 @@ const sectionLabel = computed(() =>
         data-test-id="component-properties-explore"
         @click="emit('explore')"
       >
-        <icon-tabler-external-link class="size-3.5" />
+        <icon-lucide-square-arrow-out-up-right class="size-3.5" />
       </IconButton>
     </template>
     <div class="flex flex-col gap-1">

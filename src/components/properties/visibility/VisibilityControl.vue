@@ -43,8 +43,8 @@ const targets = computed(() => (nodeId ? [{ nodeId, path: 'visible' }] : []))
             class="disabled:pointer-events-none"
             @click="emit('toggle')"
           >
-            <icon-tabler-eye v-if="visibility === 'visible'" class="size-3.5" />
-            <icon-tabler-eye-off v-else class="size-3.5" />
+            <icon-lucide-eye v-if="visibility === 'visible'" class="size-3.5" />
+            <icon-lucide-eye-off v-else class="size-3.5" />
           </IconButton>
         </span>
       </template>
@@ -56,8 +56,8 @@ const targets = computed(() => (nodeId ? [{ nodeId, path: 'visible' }] : []))
     :active="visibility === 'hidden'"
     @click="emit('toggle')"
   >
-    <icon-tabler-eye v-if="visibility === 'visible'" class="size-3.5" />
-    <icon-tabler-eye-off v-else-if="visibility === 'hidden'" class="size-3.5" />
-    <icon-tabler-eye v-else class="size-3.5 opacity-50" />
+    <icon-lucide-eye v-if="visibility === 'visible'" class="size-3.5" />
+    <icon-lucide-eye-off v-else-if="visibility === 'hidden'" class="size-3.5" />
+    <icon-lucide-eye v-else class="size-3.5 opacity-50" />
   </IconButton>
 </template>

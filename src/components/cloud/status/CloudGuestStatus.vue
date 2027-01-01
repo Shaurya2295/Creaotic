@@ -66,12 +66,12 @@ function act(action: 'signIn' | 'update') {
   <AppPopoverRoot v-model:open="popoverOpen">
     <Tip :label="label" as-child>
       <PopoverTrigger :class="ui.trigger()" data-state-sync="view" :aria-label="label">
-        <icon-tabler-device-desktop v-if="readOnly === 'storage-limit'" class="size-3.5" />
-        <icon-tabler-arrow-up-circle
+        <icon-lucide-hard-drive v-if="readOnly === 'storage-limit'" class="size-3.5" />
+        <icon-lucide-circle-fading-arrow-up
           v-else-if="readOnly === 'editor-outdated'"
           class="size-3.5"
         />
-        <icon-tabler-eye v-else class="size-3.5" />
+        <icon-lucide-eye v-else class="size-3.5" />
         <span :class="ui.triggerLabel()">{{ label }}</span>
       </PopoverTrigger>
     </Tip>
@@ -79,12 +79,12 @@ function act(action: 'signIn' | 'update') {
       <PopoverContent side="bottom" align="start" :side-offset="6" :class="popover.content">
         <div :class="ui.header()">
           <span :class="ui.headerIcon()" data-state-sync="view">
-            <icon-tabler-device-desktop v-if="readOnly === 'storage-limit'" class="size-4" />
-            <icon-tabler-arrow-up-circle
+            <icon-lucide-hard-drive v-if="readOnly === 'storage-limit'" class="size-4" />
+            <icon-lucide-circle-fading-arrow-up
               v-else-if="readOnly === 'editor-outdated'"
               class="size-4"
             />
-            <icon-tabler-eye v-else class="size-4" />
+            <icon-lucide-eye v-else class="size-4" />
           </span>
           <div class="min-w-0">
             <p :class="ui.title()">{{ label }}</p>

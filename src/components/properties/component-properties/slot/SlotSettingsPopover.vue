@@ -78,7 +78,7 @@ const candidates = computed<AppPickerItem[]>(() =>
   <AppPopoverRoot v-model:open="popupOpen">
     <PopoverTrigger as-child>
       <IconButton :label="panels.slotSettings" data-property="slot-settings">
-        <icon-tabler-adjustments-horizontal class="size-3.5" />
+        <icon-lucide-sliders-horizontal class="size-3.5" />
       </IconButton>
     </PopoverTrigger>
     <PopoverPortal v-if="portalActive">
@@ -91,11 +91,11 @@ const candidates = computed<AppPickerItem[]>(() =>
         @focus-outside.prevent
       >
         <div :class="styles.header">
-          <icon-tabler-square-dashed class="size-3.5 text-slot" />
+          <icon-lucide-square-dashed class="size-3.5 text-slot" />
           <h3 class="truncate text-xs font-semibold text-surface">{{ slot.name }}</h3>
           <PopoverClose as-child>
             <AppButton :aria-label="common.close" class="ms-auto">
-              <icon-tabler-x class="size-3.5" />
+              <icon-lucide-x class="size-3.5" />
             </AppButton>
           </PopoverClose>
         </div>
@@ -143,13 +143,13 @@ const candidates = computed<AppPickerItem[]>(() =>
                 :key="option.id"
                 class="flex h-7 items-center gap-1.5 rounded px-1 text-xs text-surface hover:bg-hover"
               >
-                <icon-tabler-diamond class="size-3.5 shrink-0 text-component" />
+                <icon-lucide-diamond class="size-3.5 shrink-0 text-component" />
                 <span class="min-w-0 flex-1 truncate">{{ option.name }}</span>
                 <IconButton
                   :label="panels.removePreferredInstance"
                   @click="emit('setPreferred', option.id, false)"
                 >
-                  <icon-tabler-minus class="size-3.5" />
+                  <icon-lucide-minus class="size-3.5" />
                 </IconButton>
               </li>
             </ul>
@@ -163,13 +163,13 @@ const candidates = computed<AppPickerItem[]>(() =>
             >
               <template #trigger>
                 <AppButton variant="soft" class="self-start" data-property="slot-add-preferred">
-                  <icon-tabler-plus class="size-3.5" />
+                  <icon-lucide-plus class="size-3.5" />
                   {{ panels.addPreferredInstances }}
                 </AppButton>
               </template>
               <template #leading="{ item }">
                 <slot name="thumbnail" :id="item.value">
-                  <icon-tabler-components class="size-3.5" />
+                  <icon-lucide-component class="size-3.5" />
                 </slot>
               </template>
             </AppPicker>

@@ -133,9 +133,9 @@ async function submit() {
           :label="files.openURLSize"
         >
           <template #option="{ option }">
-            <icon-tabler-device-desktop v-if="option.value === 'desktop'" class="size-3" />
-            <icon-tabler-device-tablet v-else-if="option.value === 'tablet'" class="size-3" />
-            <icon-tabler-device-mobile v-else class="size-3" />
+            <icon-lucide-monitor v-if="option.value === 'desktop'" class="size-3" />
+            <icon-lucide-tablet v-else-if="option.value === 'tablet'" class="size-3" />
+            <icon-lucide-smartphone v-else class="size-3" />
             <span class="truncate">{{ option.label }}</span>
           </template>
         </SegmentedControl>

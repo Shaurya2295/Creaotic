@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { createColumnHelper } from '@tanstack/vue-table'
 import { computed, h, ref } from 'vue'
-import IconKeyRound from '~icons/tabler/key'
+import IconKeyRound from '~icons/lucide/key-round'
 
 import { useMessages } from '@open-pencil/vue/i18n'
 
@@ -134,7 +134,7 @@ function confirm() {
       </template>
       <template #actions>
         <AppButton size="sm" variant="outline" :disabled="busy" @click="emit('create')">
-          <template #leading><icon-tabler-plus class="size-3.5" /></template>
+          <template #leading><icon-lucide-plus class="size-3.5" /></template>
           {{ tokenMessages.newAccessToken }}
         </AppButton>
       </template>
@@ -147,7 +147,7 @@ function confirm() {
       >
         <template #empty>
           <AppPlaceholder :label="tokenMessages.noAccessTokens">
-            <template #icon><icon-tabler-key class="size-5" /></template>
+            <template #icon><icon-lucide-key-round class="size-5" /></template>
           </AppPlaceholder>
         </template>
       </AppDataTable>

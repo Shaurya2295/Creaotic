@@ -123,7 +123,7 @@ function updateOpen(value: boolean): void {
             {{ selectedOption?.label ?? (modelValue || placeholder) }}
           </span>
         </slot>
-        <icon-tabler-chevron-down :class="styles.chevron({ class: ui?.chevron })" />
+        <icon-lucide-chevron-down :class="styles.chevron({ class: ui?.chevron })" />
       </ComboboxTrigger>
     </ComboboxAnchor>
 
@@ -135,7 +135,7 @@ function updateOpen(value: boolean): void {
         :class="styles.content({ class: ui?.content })"
       >
         <div :class="styles.search({ class: ui?.search })">
-          <icon-tabler-search :class="styles.searchIcon({ class: ui?.searchIcon })" />
+          <icon-lucide-search :class="styles.searchIcon({ class: ui?.searchIcon })" />
           <ComboboxInput
             v-model="searchTerm"
             :aria-label="searchPlaceholder ?? label"
@@ -169,7 +169,7 @@ function updateOpen(value: boolean): void {
               :class="styles.item({ class: ui?.item })"
             >
               <ComboboxItemIndicator :class="styles.indicator({ class: ui?.indicator })">
-                <icon-tabler-check class="size-3 text-primary" />
+                <icon-lucide-check class="size-3 text-primary" />
               </ComboboxItemIndicator>
               <slot name="option" :option="option">
                 <div class="min-w-0 flex-1">

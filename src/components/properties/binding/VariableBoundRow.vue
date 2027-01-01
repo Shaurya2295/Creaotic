@@ -52,7 +52,7 @@ function valueText(variableId: string) {
       </template>
       <template #actions>
         <IconButton :label="panels.detachVariable" @click="binding.actions.unbind()">
-          <icon-tabler-unlink class="size-3.5" />
+          <icon-lucide-unlink class="size-3.5" />
         </IconButton>
       </template>
     </BoundFieldRow>

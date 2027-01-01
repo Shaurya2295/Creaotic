@@ -58,6 +58,9 @@ const { tab } = defineProps<{ tab: Tab }>()
 const store = tab.store
 provideTabEditorStore(store)
 const { isMobile } = useViewportKind()
+if (isMobile.value && store.state.activeTool === 'SELECT') {
+  store.setTool('HAND')
+}
 /** Whether the AI chat floats over the canvas while the panels are hidden; Toggle AI chat opens it too. */
 const floatingChat = floatingChatOpen(store)
 const interfaceScale = computed(interfaceScaleFactor)
@@ -300,7 +303,7 @@ const { pending: roomPending } = useRoomActions()
                 :active="previewing"
                 @click="store.togglePlay()"
               >
-                <icon-tabler-play class="size-3.5" />
+                <icon-lucide-play class="size-3.5" />
               </IconButton>
             </template>
           </CollabPanel>

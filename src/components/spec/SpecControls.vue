@@ -95,7 +95,7 @@ function active(mark: SpecMark): boolean {
           data-property="spec-bold"
           @click="emit('toggle', 'bold')"
         >
-          <icon-tabler-bold class="size-3.5" />
+          <icon-lucide-bold class="size-3.5" />
         </IconButton>
         <IconButton
           toggle
@@ -105,7 +105,7 @@ function active(mark: SpecMark): boolean {
           data-property="spec-italic"
           @click="emit('toggle', 'italic')"
         >
-          <icon-tabler-italic class="size-3.5" />
+          <icon-lucide-italic class="size-3.5" />
         </IconButton>
         <IconButton
           toggle
@@ -115,7 +115,7 @@ function active(mark: SpecMark): boolean {
           data-property="spec-strikethrough"
           @click="emit('toggle', 'strikethrough')"
         >
-          <icon-tabler-strikethrough class="size-3.5" />
+          <icon-lucide-strikethrough class="size-3.5" />
         </IconButton>
         <IconButton
           toggle
@@ -125,7 +125,7 @@ function active(mark: SpecMark): boolean {
           data-property="spec-code"
           @click="emit('toggle', 'code')"
         >
-          <icon-tabler-code class="size-3.5" />
+          <icon-lucide-code class="size-3.5" />
         </IconButton>
       </PanelToolbar>
     </PanelFieldGroup>

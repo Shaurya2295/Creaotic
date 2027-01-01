@@ -32,7 +32,7 @@ function defaultTrackValue(sizing: GridTrackSizing): number {
           :label="trackProp === 'gridTemplateColumns' ? panels.addGridColumn : panels.addGridRow"
           @click="ctx.addTrack(trackProp)"
         >
-          <icon-tabler-plus class="size-3.5" />
+          <icon-lucide-plus class="size-3.5" />
         </IconButton>
       </div>
       <div class="flex flex-col gap-1">
@@ -65,7 +65,7 @@ function defaultTrackValue(sizing: GridTrackSizing): number {
             "
             @click="ctx.removeTrack(trackProp, i)"
           >
-            <icon-tabler-minus class="size-3.5" />
+            <icon-lucide-minus class="size-3.5" />
           </IconButton>
         </div>
       </div>

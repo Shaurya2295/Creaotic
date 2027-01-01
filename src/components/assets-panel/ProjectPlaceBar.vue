@@ -31,7 +31,7 @@ const messages = useMessages('panels/libraries/project-components')
       :aria-label="messages.clearSelection"
       @click="emit('clear')"
     >
-      <icon-tabler-x class="size-3.5" />
+      <icon-lucide-x class="size-3.5" />
     </AppButton>
   </div>
 </template>

@@ -91,7 +91,7 @@ function loadPreviewFont(family: string, source: string) {
         <span class="truncate" :class="{ 'text-muted': !modelValue }">{{
           modelValue || placeholder
         }}</span>
-        <icon-tabler-chevron-down :class="selectCls.chevron" />
+        <icon-lucide-chevron-down :class="selectCls.chevron" />
       </button>
     </template>
 
@@ -101,7 +101,7 @@ function loadPreviewFont(family: string, source: string) {
         class="flex min-w-0 flex-1 items-center gap-2"
         @vue:mounted="loadPreviewFont(family, source)"
       >
-        <icon-tabler-check v-if="selected" class="size-3 shrink-0 text-primary" />
+        <icon-lucide-check v-if="selected" class="size-3 shrink-0 text-primary" />
         <span v-else class="size-3 shrink-0" />
         <span dir="auto" class="truncate" :style="{ fontFamily: `'${family}', sans-serif` }">{{
           family

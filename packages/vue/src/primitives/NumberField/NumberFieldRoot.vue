@@ -276,36 +276,52 @@ function holdEscape() {
 function startScrub(event: PointerEvent) {
   // One pointer scrubs at a time; another's press leaves it alone.
   if (scrubPointerId != null || !canMutate()) return
-  event.preventDefault()
+  const isTouch = event.pointerType === 'touch'
+  if (!isTouch) event.preventDefault()
   beginInteraction()
 
   const startX = event.clientX
+  const startY = event.clientY
   let lastX = startX
   const startValue = numericValue.value
   let accumulated = startValue
   let hasMoved = false
+  let yieldedToScroll = false
   const target = event.currentTarget instanceof Element ? event.currentTarget : undefined
   scrubTarget = target
   scrubPointerId = event.pointerId
-  target?.setPointerCapture(event.pointerId)
-  const listenerTarget = target ?? document
+  if (!isTouch) target?.setPointerCapture(event.pointerId)
+  const listenerTarget = isTouch ? document : (target ?? document)
 
   stopMove = useEventListener(listenerTarget, 'pointermove', (moveEvent: PointerEvent) => {
-    if (moveEvent.pointerId !== event.pointerId) return
+    if (moveEvent.pointerId !== event.pointerId || yieldedToScroll) return
+    const totalDx = moveEvent.clientX - startX
+    const totalDy = moveEvent.clientY - startY
     const dx = moveEvent.clientX - lastX
     lastX = moveEvent.clientX
-    if (!hasMoved && Math.abs(moveEvent.clientX - startX) > 2) {
-      if (!requestMutation('scrub')) return
-      hasMoved = true
-      scrubbing.value = true
-      document.body.style.cursor = 'ew-resize'
+    if (!hasMoved) {
+      if (isTouch && Math.abs(totalDy) > 6 && Math.abs(totalDy) > Math.abs(totalDx)) {
+        yieldedToScroll = true
+        stopScrubListeners()
+        scrubbing.value = false
+        return
+      }
+      const threshold = isTouch ? 4 : 2
+      if (Math.abs(totalDx) > threshold && (!isTouch || Math.abs(totalDx) >= Math.abs(totalDy))) {
+        if (!requestMutation('scrub')) return
+        hasMoved = true
+        scrubbing.value = true
+        if (isTouch) target?.setPointerCapture(event.pointerId)
+        document.body.style.cursor = 'ew-resize'
+      }
     }
     if (!hasMoved) return
+    if (moveEvent.cancelable) moveEvent.preventDefault()
     accumulated += dx * stepValue.value * sensitivity
     // Pointer movement is fractional on high-density screens; the value moves in whole steps.
     const steps = Math.round((accumulated - startValue) / stepValue.value)
     updateValue(startValue + steps * stepValue.value)
-  })
+  }, { passive: !isTouch })
 
   const finish = (cancelled: boolean) => {
     stopScrubListeners()

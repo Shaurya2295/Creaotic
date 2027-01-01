@@ -103,7 +103,7 @@ function setupPageRowRef(
       <div :class="baseStyles.header()">
         <span data-test-id="pages-header" :class="baseStyles.title()">{{ panels.pages }}</span>
         <IconButton :label="panels.addPage" data-test-id="pages-add" @click="actions.add()">
-          <icon-tabler-plus class="size-3.5" />
+          <icon-lucide-plus class="size-3.5" />
         </IconButton>
       </div>
       <div :class="baseStyles.body()">
@@ -150,7 +150,7 @@ function setupPageRowRef(
                     @click="actions.switch(pg.id)"
                     @dblclick="startRename(pg, actions.rename)"
                   >
-                    <icon-tabler-file :class="pageStyles(pg, currentPageId).icon()" />
+                    <icon-lucide-file :class="pageStyles(pg, currentPageId).icon()" />
                     <span :class="pageStyles(pg, currentPageId).label()">{{ pg.name }}</span>
                     <span :class="pageStyles(pg, currentPageId).trailing()">
                       <PresenceMarkers :entries="pagePresence.get(pg.id) ?? []" />
@@ -173,7 +173,7 @@ function setupPageRowRef(
                     :class="menuCls.item"
                     @select="startRename(pg, actions.rename)"
                   >
-                    <icon-tabler-pencil :class="menuCls.icon" />
+                    <icon-lucide-pencil :class="menuCls.icon" />
                     <span>{{ pageMessages.rename }}</span>
                   </ContextMenuItem>
                   <ContextMenuItem
@@ -182,7 +182,7 @@ function setupPageRowRef(
                     :disabled="pages.length <= 1"
                     @select="actions.delete(pg.id)"
                   >
-                    <icon-tabler-trash :class="menuCls.icon" />
+                    <icon-lucide-trash-2 :class="menuCls.icon" />
                     <span>{{ pageMessages.delete }}</span>
                   </ContextMenuItem>
                 </MenuScrollArea>

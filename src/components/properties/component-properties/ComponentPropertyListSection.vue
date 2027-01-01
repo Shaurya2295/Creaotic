@@ -127,7 +127,7 @@ function valueLabel(type: ComponentPropertyType, value: string) {
                 :disabled="!editable"
                 data-property="create-property"
               >
-                <icon-tabler-plus class="size-3.5" />
+                <icon-lucide-plus class="size-3.5" />
               </IconButton>
             </DropdownMenuTrigger>
             <DropdownMenuPortal>
@@ -165,7 +165,7 @@ function valueLabel(type: ComponentPropertyType, value: string) {
                       data-property-type="nested"
                       @select="nestedRequested = true"
                     >
-                      <icon-tabler-components :class="menu.icon" />
+                      <icon-lucide-component :class="menu.icon" />
                       {{ panels.nestedInstances }}…
                     </DropdownMenuItem>
                   </template>
@@ -181,7 +181,7 @@ function valueLabel(type: ComponentPropertyType, value: string) {
           role="alert"
           class="flex items-start gap-1.5 rounded bg-warning/10 px-2 py-1.5 text-2xs leading-4 text-warning"
         >
-          <icon-tabler-alert-triangle class="mt-0.5 size-3 shrink-0" aria-hidden="true" />
+          <icon-lucide-triangle-alert class="mt-0.5 size-3 shrink-0" aria-hidden="true" />
           <span class="min-w-0 flex-1">
             {{
               panels.variantsShareValues({
@@ -278,7 +278,7 @@ function valueLabel(type: ComponentPropertyType, value: string) {
                 class="flex min-w-0 flex-1 items-center gap-1.5 text-start"
                 @click="authoring.select(node.id)"
               >
-                <icon-tabler-components class="size-3.5 shrink-0 text-component" />
+                <icon-lucide-component class="size-3.5 shrink-0 text-component" />
                 <span class="truncate text-surface">{{ node.name }}</span>
               </button>
               <IconButton
@@ -287,7 +287,7 @@ function valueLabel(type: ComponentPropertyType, value: string) {
                 class="opacity-0 group-hover/nested:opacity-100 focus-visible:opacity-100"
                 @click="authoring.setExposed(node.id, false)"
               >
-                <icon-tabler-minus class="size-3.5" />
+                <icon-lucide-minus class="size-3.5" />
               </IconButton>
             </div>
           </div>
@@ -305,7 +305,7 @@ function valueLabel(type: ComponentPropertyType, value: string) {
         <div :class="nestedStyles.header">
           <h3 class="text-xs font-semibold text-surface">{{ panels.nestedInstances }}</h3>
           <AppButton :aria-label="common.close" class="ms-auto" @click="nestedOpen = false">
-            <icon-tabler-x class="size-3.5" />
+            <icon-lucide-x class="size-3.5" />
           </AppButton>
         </div>
         <div :class="nestedStyles.body">
@@ -325,7 +325,7 @@ function valueLabel(type: ComponentPropertyType, value: string) {
                 :ariaLabel="node.name"
                 @update:model-value="authoring.setExposed(node.id, $event)"
               />
-              <icon-tabler-components class="size-3.5 shrink-0 text-component" />
+              <icon-lucide-component class="size-3.5 shrink-0 text-component" />
               <span class="truncate">{{ node.name }}</span>
             </label>
           </Tip>

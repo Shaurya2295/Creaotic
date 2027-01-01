@@ -1,1 +1,0 @@
-import{Jt as e,ln as t,qt as n}from"./dist-CwhHgASJ.js";var r=Symbol(`retained-activity`),i=Symbol(`retained-scopes-installed`);function a(e){e.provide(i,!0)}function o(n){if(!e(i,!1))throw Error(`Retained activity requires createRetainedScopePlugin`);t(r,n)}function s(){return n()?e(r,void 0):void 0}export{o as n,s as r,a as t};

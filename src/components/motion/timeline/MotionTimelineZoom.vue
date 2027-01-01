@@ -13,10 +13,10 @@ const ZOOM_STEP = 1.5
 <template>
   <div :class="styles.zoom()">
     <IconButton :label="labels.messages.value.zoomOut" @click="scale.zoomBy(1 / ZOOM_STEP)">
-      <icon-tabler-minus class="size-3.5" />
+      <icon-lucide-minus class="size-3.5" />
     </IconButton>
     <IconButton :label="labels.messages.value.zoomIn" @click="scale.zoomBy(ZOOM_STEP)">
-      <icon-tabler-plus class="size-3.5" />
+      <icon-lucide-plus class="size-3.5" />
     </IconButton>
   </div>
 </template>

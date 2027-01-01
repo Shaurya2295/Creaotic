@@ -318,14 +318,14 @@ function formattedDate(updatedAt: string): string {
               class="size-10 sm:size-7"
               @click="storageWorkspace.refresh"
             >
-              <icon-tabler-refresh class="size-3.5" />
+              <icon-lucide-refresh-cw class="size-3.5" />
             </IconButton>
             <IconButton
               :label="settings.title"
               class="size-10 sm:size-7"
               @click="openSettingsDialog('storage')"
             >
-              <icon-tabler-settings-2 class="size-3.5" />
+              <icon-lucide-settings-2 class="size-3.5" />
             </IconButton>
           </div>
         </div>

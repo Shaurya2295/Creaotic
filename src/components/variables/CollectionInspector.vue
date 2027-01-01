@@ -229,7 +229,7 @@ function attributeDone(event: KeyboardEvent) {
                 :label="variables.collectionActions"
                 data-test-id="variables-collection-menu"
               >
-                <icon-tabler-dots class="size-3.5" />
+                <icon-lucide-ellipsis class="size-3.5" />
               </IconButton>
             </DropdownMenuTrigger>
             <DropdownMenuPortal>
@@ -240,7 +240,7 @@ function attributeDone(event: KeyboardEvent) {
                     data-test-id="variables-delete-collection"
                     @select="emit('remove')"
                   >
-                    <icon-tabler-trash :class="menu.icon" />
+                    <icon-lucide-trash-2 :class="menu.icon" />
                     {{ variables.deleteCollection }}
                   </DropdownMenuItem>
                 </MenuScrollArea>
@@ -283,7 +283,7 @@ function attributeDone(event: KeyboardEvent) {
             data-test-id="variables-add-mode"
             @click="emit('addMode')"
           >
-            <icon-tabler-plus class="size-3.5" />
+            <icon-lucide-plus class="size-3.5" />
           </IconButton>
         </div>
         <div
@@ -307,7 +307,7 @@ function attributeDone(event: KeyboardEvent) {
             <AppDropdownMenuRoot>
               <DropdownMenuTrigger as-child>
                 <IconButton :label="variables.modeActions({ mode: item.name })">
-                  <icon-tabler-dots class="size-3.5" />
+                  <icon-lucide-ellipsis class="size-3.5" />
                 </IconButton>
               </DropdownMenuTrigger>
               <DropdownMenuPortal>
@@ -322,7 +322,7 @@ function attributeDone(event: KeyboardEvent) {
                       :class="menu.item"
                       @select="emit('duplicateMode', item.modeId)"
                     >
-                      <icon-tabler-copy :class="menu.icon" />
+                      <icon-lucide-copy :class="menu.icon" />
                       {{ variables.duplicateMode }}
                     </DropdownMenuItem>
                     <DropdownMenuItem
@@ -330,7 +330,7 @@ function attributeDone(event: KeyboardEvent) {
                       :class="menu.item"
                       @select="emit('setDefaultMode', item.modeId)"
                     >
-                      <icon-tabler-pin :class="menu.icon" />
+                      <icon-lucide-pin :class="menu.icon" />
                       {{ variables.setDefaultMode }}
                     </DropdownMenuItem>
                     <DropdownMenuSeparator :class="menu.separator" />
@@ -339,7 +339,7 @@ function attributeDone(event: KeyboardEvent) {
                       :disabled="collection.modes.length <= 1"
                       @select="emit('removeMode', item.modeId)"
                     >
-                      <icon-tabler-trash :class="menu.icon" />
+                      <icon-lucide-trash-2 :class="menu.icon" />
                       {{ variables.deleteMode }}
                     </DropdownMenuItem>
                   </MenuScrollArea>

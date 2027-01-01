@@ -79,7 +79,7 @@ const hasProperties = computed(() => {
           data-test-id="library-browser-reset"
           @click="emit('reset')"
         >
-          <icon-tabler-rotate-2 class="size-3.5" />
+          <icon-lucide-rotate-ccw class="size-3.5" />
         </IconButton>
       </div>
       <LibraryBrowserProperties
@@ -101,7 +101,7 @@ const hasProperties = computed(() => {
         data-test-id="library-browser-docs"
         @click="openExternalLink(link.uri)"
       >
-        <icon-tabler-book class="size-3" />
+        <icon-lucide-book-open class="size-3" />
         {{ link.displayName || panels.openDocs }}
       </AppButton>
     </section>

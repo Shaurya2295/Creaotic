@@ -45,6 +45,6 @@ const css = computed(() => swatches.value.find((swatch) => swatch.value === sele
     data-property="toolbar-author"
     @click="sticky.setAuthorVisible(!sticky.authorVisible.value)"
   >
-    <icon-tabler-user class="size-4" />
+    <icon-lucide-user-round class="size-4" />
   </IconButton>
 </template>

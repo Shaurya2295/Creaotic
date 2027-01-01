@@ -126,23 +126,23 @@ const summary = computed(() => {
         :data-state-sync="syncAttribute"
         :aria-label="summary.label"
       >
-        <icon-tabler-plug-off v-if="showsNotLive" class="size-3.5" />
-        <icon-tabler-device-desktop v-else-if="reason === 'storage-limit'" class="size-3.5" />
-        <icon-tabler-arrow-up-circle
+        <icon-lucide-unplug v-if="showsNotLive" class="size-3.5" />
+        <icon-lucide-hard-drive v-else-if="reason === 'storage-limit'" class="size-3.5" />
+        <icon-lucide-circle-fading-arrow-up
           v-else-if="reason === 'editor-outdated'"
           class="size-3.5"
         />
-        <icon-tabler-eye v-else-if="viewOnly" class="size-3.5" />
-        <icon-tabler-cloud-check v-else-if="state === 'synced'" class="size-3.5" />
-        <icon-tabler-loader-2
+        <icon-lucide-eye v-else-if="viewOnly" class="size-3.5" />
+        <icon-lucide-cloud-check v-else-if="state === 'synced'" class="size-3.5" />
+        <icon-lucide-loader-circle
           v-else-if="state === 'uploading'"
           class="size-3.5 animate-spin motion-reduce:animate-none"
         />
-        <icon-tabler-cloud-off v-else-if="state === 'offline'" class="size-3.5" />
-        <icon-tabler-cloud-upload v-else-if="state === 'pending'" class="size-3.5" />
-        <icon-tabler-git-compare v-else-if="state === 'conflict'" class="size-3.5" />
-        <icon-tabler-trash v-else-if="state === 'trashed'" class="size-3.5" />
-        <icon-tabler-alert-circle v-else class="size-3.5" />
+        <icon-lucide-cloud-off v-else-if="state === 'offline'" class="size-3.5" />
+        <icon-lucide-cloud-upload v-else-if="state === 'pending'" class="size-3.5" />
+        <icon-lucide-git-compare-arrows v-else-if="state === 'conflict'" class="size-3.5" />
+        <icon-lucide-trash-2 v-else-if="state === 'trashed'" class="size-3.5" />
+        <icon-lucide-circle-alert v-else class="size-3.5" />
         <span v-if="showsNotLive || viewOnly" :class="ui.triggerLabel()">{{ summary.label }}</span>
         <span v-else-if="state === 'conflict'" :class="ui.triggerLabel()">
           {{ t.statusResolve }}
@@ -153,18 +153,18 @@ const summary = computed(() => {
       <PopoverContent side="bottom" align="start" :side-offset="6" :class="popover.content">
         <div :class="ui.header()">
           <span :class="ui.headerIcon()" :data-state-sync="syncAttribute">
-            <icon-tabler-plug-off v-if="showsNotLive" class="size-4" />
-            <icon-tabler-device-desktop v-else-if="reason === 'storage-limit'" class="size-4" />
-            <icon-tabler-arrow-up-circle
+            <icon-lucide-unplug v-if="showsNotLive" class="size-4" />
+            <icon-lucide-hard-drive v-else-if="reason === 'storage-limit'" class="size-4" />
+            <icon-lucide-circle-fading-arrow-up
               v-else-if="reason === 'editor-outdated'"
               class="size-4"
             />
-            <icon-tabler-eye v-else-if="viewOnly" class="size-4" />
-            <icon-tabler-git-compare v-else-if="state === 'conflict'" class="size-4" />
-            <icon-tabler-alert-circle v-else-if="state === 'error'" class="size-4" />
-            <icon-tabler-trash v-else-if="state === 'trashed'" class="size-4" />
-            <icon-tabler-cloud-off v-else-if="state === 'offline'" class="size-4" />
-            <icon-tabler-cloud class="size-4" v-else />
+            <icon-lucide-eye v-else-if="viewOnly" class="size-4" />
+            <icon-lucide-git-compare-arrows v-else-if="state === 'conflict'" class="size-4" />
+            <icon-lucide-circle-alert v-else-if="state === 'error'" class="size-4" />
+            <icon-lucide-trash-2 v-else-if="state === 'trashed'" class="size-4" />
+            <icon-lucide-cloud-off v-else-if="state === 'offline'" class="size-4" />
+            <icon-lucide-cloud class="size-4" v-else />
           </span>
           <div class="min-w-0">
             <p :class="ui.title()">{{ summary.label }}</p>
@@ -232,7 +232,7 @@ const summary = computed(() => {
             {{ t.tryAgain }}
           </AppButton>
           <AppButton size="sm" variant="outline" @click="act('share')">
-            <template #leading><icon-tabler-user-plus class="size-3.5" /></template>
+            <template #leading><icon-lucide-user-plus class="size-3.5" /></template>
             {{ t.share }}
           </AppButton>
           <AppButton size="sm" variant="ghost" @click="act('openWorkspace')">{{

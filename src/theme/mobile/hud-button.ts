@@ -1,7 +1,7 @@
 export default {
   slots: {
-    base: 'border border-white/10 bg-panel/70 text-surface shadow-md backdrop-blur-xl hover:bg-panel/90 active:bg-hover',
-    icon: 'size-3.5 shrink-0'
+    base: 'border border-border/80 bg-panel/90 text-surface backdrop-blur-xl transition-colors active:bg-hover',
+    icon: 'size-[18px] shrink-0'
   },
-  variants: { iconOnly: { true: { base: 'size-8 p-0' }, false: {} } }
+  variants: { iconOnly: { true: { base: 'size-10 p-0' }, false: { base: 'h-10 px-4 text-sm' } } }
 } as const

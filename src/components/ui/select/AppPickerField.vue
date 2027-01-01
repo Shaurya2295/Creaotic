@@ -47,7 +47,7 @@ const current = computed(() => items.find((item) => item.value === value.value))
         :class="styles.trigger()"
       >
         <span :class="styles.value()">{{ current?.label ?? placeholder ?? value }}</span>
-        <icon-tabler-chevron-down :class="styles.chevron()" />
+        <icon-lucide-chevron-down :class="styles.chevron()" />
       </button>
     </template>
     <template v-if="$slots.leading" #leading="{ item }">

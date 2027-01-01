@@ -16,6 +16,6 @@ const messages = useMessages('cloud/portal')
     :description="messages.verifiedDescription"
     tone="success"
   >
-    <template #icon><icon-tabler-circle-check class="size-6" /></template>
+    <template #icon><icon-lucide-circle-check class="size-6" /></template>
   </PortalNotice>
 </template>

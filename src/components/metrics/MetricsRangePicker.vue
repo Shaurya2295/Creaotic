@@ -51,10 +51,10 @@ function choose(preset: Exclude<MetricsRangePreset, 'custom'>) {
   <AppPopoverRoot v-model:open="open">
     <PopoverTrigger as-child>
       <AppButton variant="outline" size="sm">
-        <icon-tabler-calendar class="size-3.5" />
+        <icon-lucide-calendar class="size-3.5" />
         <span>{{ label }}</span>
         <span v-if="range.preset !== 'custom'" :class="ui.triggerSpan()">{{ span }}</span>
-        <icon-tabler-chevron-down class="size-3 text-muted" />
+        <icon-lucide-chevron-down class="size-3 text-muted" />
       </AppButton>
     </PopoverTrigger>
     <PopoverPortal>
@@ -69,7 +69,7 @@ function choose(preset: Exclude<MetricsRangePreset, 'custom'>) {
                 @click="choose(preset.value)"
               >
                 <span>{{ preset.label }}</span>
-                <icon-tabler-check v-if="range.preset === preset.value" class="size-3.5" />
+                <icon-lucide-check v-if="range.preset === preset.value" class="size-3.5" />
               </button>
             </li>
           </ul>

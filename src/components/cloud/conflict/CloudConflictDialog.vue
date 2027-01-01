@@ -95,7 +95,7 @@ const confirmLabel = computed(
         >
           <span :class="ui.preview()">
             <img v-if="version.previewURL" :src="version.previewURL" alt="" :class="ui.image()" />
-            <icon-tabler-photo v-else class="size-6 text-muted/40" />
+            <icon-lucide-file-image v-else class="size-6 text-muted/40" />
           </span>
           <figcaption :class="ui.caption()">
             <span :class="ui.versionLabel()">{{ version.label }}</span>

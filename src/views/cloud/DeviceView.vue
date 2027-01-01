@@ -72,7 +72,7 @@ const {
     :heading="messages.deviceApprovedTitle"
     :description="messages.deviceApprovedDescription"
   >
-    <template #icon><icon-tabler-check class="size-6" /></template>
+    <template #icon><icon-lucide-check class="size-6" /></template>
   </PortalNotice>
   <PortalNotice
     v-else-if="state === 'denied'"
@@ -80,7 +80,7 @@ const {
     :heading="messages.deviceDeniedTitle"
     :description="messages.deviceDeniedDescription"
   >
-    <template #icon><icon-tabler-device-desktop-off class="size-6" /></template>
+    <template #icon><icon-lucide-monitor-x class="size-6" /></template>
     <template #actions>
       <AppButton
         size="lg"
@@ -98,7 +98,7 @@ const {
     :heading="messages.errorTitle"
     :description="lookupError"
   >
-    <template #icon><icon-tabler-cloud-off class="size-6" /></template>
+    <template #icon><icon-lucide-cloud-off class="size-6" /></template>
     <template #actions>
       <AppButton size="lg" variant="outline" class="w-full" @click="look">
         {{ messages.tryAgain }}
@@ -111,6 +111,6 @@ const {
     :heading="messages.deviceExpiredTitle"
     :description="messages.deviceExpiredDescription"
   >
-    <template #icon><icon-tabler-clock-off class="size-6" /></template>
+    <template #icon><icon-lucide-timer-off class="size-6" /></template>
   </PortalNotice>
 </template>

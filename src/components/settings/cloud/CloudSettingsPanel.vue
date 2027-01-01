@@ -69,7 +69,7 @@ const title = (server: CloudServerEntry) =>
           variant="outline"
           @click="emit('connect', listed ? undefined : 'self-hosted')"
         >
-          <template #leading><icon-tabler-plus class="size-3.5" /></template>
+          <template #leading><icon-lucide-plus class="size-3.5" /></template>
           {{ t.settingsConnectServer }}
         </AppButton>
       </template>
@@ -79,22 +79,22 @@ const title = (server: CloudServerEntry) =>
       <div v-if="!servers.length" :class="ui.choices()">
         <AppActionRow v-if="listed" @click="emit('connect', 'official')">
           <template #leading>
-            <span :class="ui.choiceIcon()"><icon-tabler-cloud class="size-4" /></span>
+            <span :class="ui.choiceIcon()"><icon-lucide-cloud class="size-4" /></span>
           </template>
           {{ t.productName }}
           <template #description>{{ t.settingsOfficialDescription }}</template>
           <template #trailing
-            ><icon-tabler-chevron-right data-direction="reading" class="size-3.5"
+            ><icon-lucide-chevron-right data-direction="reading" class="size-3.5"
           /></template>
         </AppActionRow>
         <AppActionRow @click="emit('connect', 'self-hosted')">
           <template #leading>
-            <span :class="ui.choiceIcon()"><icon-tabler-server class="size-4" /></span>
+            <span :class="ui.choiceIcon()"><icon-lucide-server class="size-4" /></span>
           </template>
           {{ t.selfHostedLabel }}
           <template #description>{{ t.settingsSelfHostedDescription }}</template>
           <template #trailing
-            ><icon-tabler-chevron-right data-direction="reading" class="size-3.5"
+            ><icon-lucide-chevron-right data-direction="reading" class="size-3.5"
           /></template>
         </AppActionRow>
       </div>
@@ -102,8 +102,8 @@ const title = (server: CloudServerEntry) =>
       <SettingsGroup v-else>
         <div v-for="server in servers" :key="server.id" :class="ui.row()">
           <span :class="ui.icon()">
-            <icon-tabler-cloud v-if="server.kind === 'official'" class="size-4" />
-            <icon-tabler-server v-else class="size-4" />
+            <icon-lucide-cloud v-if="server.kind === 'official'" class="size-4" />
+            <icon-lucide-server v-else class="size-4" />
           </span>
           <div :class="ui.body()">
             <div :class="ui.titleRow()">
@@ -112,7 +112,7 @@ const title = (server: CloudServerEntry) =>
               <span v-if="server.onHome" :class="ui.badge()">{{ t.settingsOnHome }}</span>
             </div>
             <p v-if="server.session === 'expired'" :class="ui.expired()">
-              <icon-tabler-alert-circle class="size-3 shrink-0" />
+              <icon-lucide-circle-alert class="size-3 shrink-0" />
               {{
                 server.account
                   ? t.settingsSignInExpiredFor({ email: server.account.email })
@@ -120,19 +120,19 @@ const title = (server: CloudServerEntry) =>
               }}
             </p>
             <p v-else-if="server.session === 'pending'" :class="ui.expired()">
-              <icon-tabler-clock class="size-3 shrink-0" />
+              <icon-lucide-clock class="size-3 shrink-0" />
               {{ t.settingsWaitingForApproval }}
             </p>
             <p v-else-if="server.session === 'closed'" :class="ui.expired()">
-              <icon-tabler-circle-x class="size-3 shrink-0" />
+              <icon-lucide-circle-x class="size-3 shrink-0" />
               {{ t.settingsAccessClosed }}
             </p>
             <p v-else-if="server.session === 'two-step'" :class="ui.expired()">
-              <icon-tabler-shield-check class="size-3 shrink-0" />
+              <icon-lucide-shield-check class="size-3 shrink-0" />
               {{ t.settingsConfirmTwoStep }}
             </p>
             <p v-else-if="server.session === 'terms'" :class="ui.expired()">
-              <icon-tabler-file-text class="size-3 shrink-0" />
+              <icon-lucide-scroll-text class="size-3 shrink-0" />
               {{ t.settingsAcceptTerms }}
             </p>
             <p v-else-if="server.account && server.session === 'signed-in'" :class="ui.account()">
@@ -175,7 +175,7 @@ const title = (server: CloudServerEntry) =>
             <AppDropdownMenuRoot :modal="false">
               <DropdownMenuTrigger as-child>
                 <IconButton :label="t.settingsOptionsFor({ host: server.host })">
-                  <icon-tabler-dots class="size-3.5" />
+                  <icon-lucide-ellipsis class="size-3.5" />
                 </IconButton>
               </DropdownMenuTrigger>
               <DropdownMenuPortal>
@@ -190,7 +190,7 @@ const title = (server: CloudServerEntry) =>
                     :class="menuUI.item({ justify: 'start' })"
                     @select="emit('manageAccount', server.id)"
                   >
-                    <icon-tabler-external-link :class="menuUI.icon()" />
+                    <icon-lucide-external-link :class="menuUI.icon()" />
                     {{ t.settingsAccountAndSecurity }}
                   </DropdownMenuItem>
                   <DropdownMenuItem
@@ -198,7 +198,7 @@ const title = (server: CloudServerEntry) =>
                     :class="menuUI.item({ justify: 'start' })"
                     @select="emit('showOnHome', server.id)"
                   >
-                    <icon-tabler-home :class="menuUI.icon()" />
+                    <icon-lucide-house :class="menuUI.icon()" />
                     {{ t.settingsShowOnHome }}
                   </DropdownMenuItem>
                   <DropdownMenuItem
@@ -206,7 +206,7 @@ const title = (server: CloudServerEntry) =>
                     :class="menuUI.item({ justify: 'start' })"
                     @select="emit('signOut', server.id)"
                   >
-                    <icon-tabler-logout-2 :class="menuUI.icon()" />
+                    <icon-lucide-log-out :class="menuUI.icon()" />
                     {{ t.signOut }}
                   </DropdownMenuItem>
                   <DropdownMenuSeparator :class="menuUI.separator()" />
@@ -214,7 +214,7 @@ const title = (server: CloudServerEntry) =>
                     :class="menuUI.item({ justify: 'start' })"
                     @select="emit('remove', server.id)"
                   >
-                    <icon-tabler-plug-off :class="menuUI.icon()" />
+                    <icon-lucide-unplug :class="menuUI.icon()" />
                     {{ t.settingsDisconnectServer }}
                   </DropdownMenuItem>
                 </DropdownMenuContent>

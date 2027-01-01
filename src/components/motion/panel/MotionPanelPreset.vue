@@ -88,7 +88,7 @@ function setTiming(patch: { duration?: number; easing?: Easing }) {
           @commit="setDelay"
           @cancel="liveDelay = null"
         >
-          <template #icon><icon-tabler-clock class="size-3.5" /></template>
+          <template #icon><icon-lucide-timer class="size-3.5" /></template>
         </NumberField>
       </PanelFieldGroup>
       <PanelFieldGroup :label="slides.durationAndEasing">

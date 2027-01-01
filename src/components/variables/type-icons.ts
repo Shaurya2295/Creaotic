@@ -1,10 +1,10 @@
 import type { Component } from 'vue'
-import IconClock from '~icons/tabler/clock'
-import IconHash from '~icons/tabler/hash'
-import IconPalette from '~icons/tabler/palette'
-import IconSpline from '~icons/tabler/vector-spline'
-import IconToggleLeft from '~icons/tabler/toggle-left'
-import IconType from '~icons/tabler/typography'
+import IconClock from '~icons/lucide/clock'
+import IconHash from '~icons/lucide/hash'
+import IconPalette from '~icons/lucide/palette'
+import IconSpline from '~icons/lucide/spline'
+import IconToggleLeft from '~icons/lucide/toggle-left'
+import IconType from '~icons/lucide/type'
 
 import type { VariableType } from '@open-pencil/scene-graph'
 

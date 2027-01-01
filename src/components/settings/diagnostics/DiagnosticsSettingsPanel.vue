@@ -135,7 +135,7 @@ async function saveDiagnostics() {
           @failed="toast.error(diagnosticMessages.copyFailed)"
         />
         <AppButton size="xs" color="neutral" variant="ghost" @click="saveDiagnostics"
-          ><template #leading><icon-tabler-download /></template
+          ><template #leading><icon-lucide-download /></template
           >{{ diagnosticMessages.save }}</AppButton
         >
         <AppButton
@@ -144,7 +144,7 @@ async function saveDiagnostics() {
           variant="ghost"
           :disabled="diagnosticsCount === 0"
           @click="clearOpen = true"
-          ><template #leading><icon-tabler-trash /></template
+          ><template #leading><icon-lucide-trash-2 /></template
           >{{ diagnosticMessages.clear }}</AppButton
         >
       </div>

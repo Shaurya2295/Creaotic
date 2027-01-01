@@ -231,14 +231,14 @@ async function publish() {
           :label="libraryMessages.noLibraryAssetChanges"
           size="compact"
         >
-          <template #icon><icon-tabler-package /></template>
+          <template #icon><icon-lucide-package-check /></template>
         </AppPlaceholder>
         <AppPlaceholder
           v-else-if="visibleChanges.length === 0"
           :label="libraryMessages.noLibraryChangesFound"
           size="compact"
         >
-          <template #icon><icon-tabler-zoom-cancel /></template>
+          <template #icon><icon-lucide-search-x /></template>
         </AppPlaceholder>
         <div v-else class="min-h-0 overflow-y-auto">
           <label
@@ -254,16 +254,16 @@ async function publish() {
             <div
               class="flex size-10 shrink-0 items-center justify-center rounded-md border border-border bg-canvas text-muted"
             >
-              <icon-tabler-template
+              <icon-lucide-layout-template
                 v-if="change.asset.type === 'COMPONENT_SET'"
                 class="size-4"
               />
-              <icon-tabler-palette v-else-if="change.asset.type === 'STYLE'" class="size-4" />
-              <icon-tabler-braces
+              <icon-lucide-palette v-else-if="change.asset.type === 'STYLE'" class="size-4" />
+              <icon-lucide-braces
                 v-else-if="change.asset.type === 'VARIABLE_COLLECTION'"
                 class="size-4"
               />
-              <icon-tabler-components v-else class="size-4" />
+              <icon-lucide-component v-else class="size-4" />
             </div>
             <span class="min-w-0 flex-1 truncate text-xs">{{ change.asset.name }}</span>
             <span class="text-3xs text-muted">{{ changeLabels[change.kind] }}</span>

@@ -158,7 +158,7 @@ defineExpose({ reload: requests.reload })
     "
     :empty-description="requestMessages.requestsEmptyDescription"
   >
-    <template #icon><icon-tabler-inbox class="size-5" /></template>
+    <template #icon><icon-lucide-inbox class="size-5" /></template>
   </PortalTable>
   <AppConfirmationDialog
     :open="confirming !== null"

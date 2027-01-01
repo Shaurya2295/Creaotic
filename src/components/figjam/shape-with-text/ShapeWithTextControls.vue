@@ -85,7 +85,7 @@ const selectedTypeface = typefaceModel(
         >
           <component :is="SHAPE_KIND_ICONS[kind]" class="me-1.5 size-4 text-muted" />
           <span :class="select.value()">{{ label(kind) }}</span>
-          <icon-tabler-chevron-down class="ms-1 size-3 shrink-0 text-muted" />
+          <icon-lucide-chevron-down class="ms-1 size-3 shrink-0 text-muted" />
         </button>
       </template>
     </ShapeKindPicker>
@@ -99,7 +99,7 @@ const selectedTypeface = typefaceModel(
           data-property="shape-fill-transparent"
           @click="emit('update:fillMode', fillMode === 'transparent' ? 'fill' : 'transparent')"
         >
-          <icon-tabler-contrast class="size-3.5" />
+          <icon-lucide-contrast class="size-3.5" />
         </IconButton>
       </div>
       <FigJamPalette
@@ -121,7 +121,7 @@ const selectedTypeface = typefaceModel(
           data-property="shape-line-dashed"
           @click="emit('update:lineStyle', lineStyle === 'dashed' ? 'solid' : 'dashed')"
         >
-          <icon-tabler-circle-dashed class="size-3.5" />
+          <icon-lucide-circle-dashed class="size-3.5" />
         </IconButton>
       </div>
       <FigJamPalette

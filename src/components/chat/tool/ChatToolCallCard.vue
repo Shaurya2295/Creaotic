@@ -143,22 +143,22 @@ function json(value: unknown): string {
       @focus="loadCodeViewer"
     >
       <span :class="ui.status()" :data-state="state" :aria-label="stateLabel" role="img">
-        <icon-tabler-loader-2
+        <icon-lucide-loader-circle
           v-if="state === 'pending'"
           :class="[ui.statusIcon(), 'animate-spin motion-reduce:animate-none']"
         />
-        <icon-tabler-shield-question v-else-if="state === 'approval'" :class="ui.statusIcon()" />
-        <icon-tabler-ban v-else-if="state === 'denied'" :class="ui.statusIcon()" />
-        <icon-tabler-check v-else-if="state === 'done'" :class="ui.statusIcon()" />
-        <icon-tabler-alert-triangle v-else :class="ui.statusIcon()" />
+        <icon-lucide-shield-question v-else-if="state === 'approval'" :class="ui.statusIcon()" />
+        <icon-lucide-ban v-else-if="state === 'denied'" :class="ui.statusIcon()" />
+        <icon-lucide-check v-else-if="state === 'done'" :class="ui.statusIcon()" />
+        <icon-lucide-triangle-alert v-else :class="ui.statusIcon()" />
       </span>
       <span :class="ui.name()">{{ name }}</span>
       <span :class="ui.summary()">{{ summary }}</span>
       <span v-if="undone" :class="ui.undone()" data-slot="chat-tool-undone">
-        <icon-tabler-arrow-back-up :class="ui.undoneIcon()" aria-hidden="true" />
+        <icon-lucide-undo-2 :class="ui.undoneIcon()" aria-hidden="true" />
         {{ ai.toolUndone }}
       </span>
-      <icon-tabler-chevron-down v-if="expandable" :class="ui.chevron()" aria-hidden="true" />
+      <icon-lucide-chevron-down v-if="expandable" :class="ui.chevron()" aria-hidden="true" />
     </CollapsibleTrigger>
     <div v-if="approvalId" :class="ui.approval()" data-slot="chat-tool-approval">
       <PermissionFields

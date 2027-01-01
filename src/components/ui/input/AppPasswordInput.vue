@@ -36,8 +36,8 @@ const common = useMessages('common')
         :aria-pressed="shown"
         @click="shown = !shown"
       >
-        <icon-tabler-eye-off v-if="shown" class="size-3.5" />
-        <icon-tabler-eye v-else class="size-3.5" />
+        <icon-lucide-eye-off v-if="shown" class="size-3.5" />
+        <icon-lucide-eye v-else class="size-3.5" />
       </button>
     </template>
   </AppInput>

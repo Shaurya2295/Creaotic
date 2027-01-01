@@ -88,14 +88,14 @@ useEventListener(window, 'keydown', (event: KeyboardEvent) => {
       <span :class="ui.meta()">{{ clock }}</span>
       <span :class="ui.timer()" data-test-id="presenter-timer">{{ elapsed }}</span>
       <IconButton :label="messages.restartTimer" @click="timerStart = Date.now()">
-        <icon-tabler-clock-bolt class="size-3.5" />
+        <icon-lucide-timer-reset class="size-3.5" />
       </IconButton>
       <IconButton
         :label="messages.exitPresentation"
         :disabled="!status || ended"
         @click="send({ type: 'stop' })"
       >
-        <icon-tabler-x class="size-3.5" />
+        <icon-lucide-x class="size-3.5" />
       </IconButton>
     </header>
 
@@ -115,10 +115,10 @@ useEventListener(window, 'keydown', (event: KeyboardEvent) => {
           </div>
           <div :class="ui.controls()">
             <IconButton :label="messages.previous" @click="send({ type: 'previous' })">
-              <icon-tabler-chevron-left data-direction="reading" class="size-4" />
+              <icon-lucide-chevron-left data-direction="reading" class="size-4" />
             </IconButton>
             <IconButton :label="messages.next" @click="send({ type: 'next' })">
-              <icon-tabler-chevron-right data-direction="reading" class="size-4" />
+              <icon-lucide-chevron-right data-direction="reading" class="size-4" />
             </IconButton>
           </div>
         </section>
@@ -135,14 +135,14 @@ useEventListener(window, 'keydown', (event: KeyboardEvent) => {
               :disabled="notesSize === 0"
               @click="notesSize--"
             >
-              <icon-tabler-minus class="size-3.5" />
+              <icon-lucide-minus class="size-3.5" />
             </IconButton>
             <IconButton
               :label="messages.largerNotes"
               :disabled="notesSize === NOTES_SIZES.length - 1"
               @click="notesSize++"
             >
-              <icon-tabler-plus class="size-3.5" />
+              <icon-lucide-plus class="size-3.5" />
             </IconButton>
           </div>
           <div

@@ -33,7 +33,7 @@ function createFrame(preset: FramePreset) {
       <CollapsibleTrigger
         class="flex h-9 w-full items-center gap-1.5 px-3 text-start text-2xs text-surface hover:bg-hover"
       >
-        <icon-tabler-chevron-right
+        <icon-lucide-chevron-right
           data-direction="reading"
           class="size-3 shrink-0 transition-transform data-[open]:rotate-90 rtl:data-[open]:-rotate-90"
           :data-open="open || undefined"

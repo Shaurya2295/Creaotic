@@ -81,7 +81,7 @@ function clear() {
         >
           <StatusDot :color="state.color" />
           <span class="flex-1 text-start">{{ state.name }}</span>
-          <icon-tabler-check v-if="stateId === state.id" :class="styles.icon()" />
+          <icon-lucide-check v-if="stateId === state.id" :class="styles.icon()" />
         </button>
         <div :class="styles.separator()" />
         <button type="button" :class="styles.item()" @click="clear">

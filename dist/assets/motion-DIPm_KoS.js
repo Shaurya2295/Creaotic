@@ -1,0 +1,1 @@
+import{I as e,jt as t}from"./dist-0w2Q1jr-.js";import{B as n,U as r}from"./theme-1EkBp8az.js";var i=e(),a=t({get:()=>n.value.appearance.animations,set:r}),o=t(()=>a.value===`system`&&i.value!==`reduce`);export{o as n,a as t};

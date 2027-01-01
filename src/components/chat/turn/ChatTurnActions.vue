@@ -60,7 +60,7 @@ const inlineUsage = computed(() =>
       class="inline-flex items-center gap-1 px-2 text-2xs text-muted"
       data-slot="chat-turn-stopped"
     >
-      <icon-tabler-circle-stop class="size-3" aria-hidden="true" />
+      <icon-lucide-circle-stop class="size-3" aria-hidden="true" />
       {{ ai.turnStopped }}
     </span>
     <!-- What is undone shows whether or not Redo can still bring it back. -->
@@ -69,7 +69,7 @@ const inlineUsage = computed(() =>
       class="inline-flex items-center gap-1 px-2 text-2xs text-muted"
       data-slot="chat-turn-undone"
     >
-      <icon-tabler-arrow-back-up class="size-3" aria-hidden="true" />
+      <icon-lucide-undo-2 class="size-3" aria-hidden="true" />
       {{ ai.turnPartlyUndone({ undone, total: edits }) }}
     </span>
     <span
@@ -77,7 +77,7 @@ const inlineUsage = computed(() =>
       class="inline-flex items-center gap-1 px-2 text-2xs text-muted"
       data-slot="chat-turn-reverted"
     >
-      <icon-tabler-arrow-back-up class="size-3" aria-hidden="true" />
+      <icon-lucide-undo-2 class="size-3" aria-hidden="true" />
       {{ ai.turnReverted }}
     </span>
     <AppButton
@@ -87,7 +87,7 @@ const inlineUsage = computed(() =>
       data-test-id="chat-restore-turn"
       @click="emit('restore')"
     >
-      <template #leading><icon-tabler-arrow-forward-up aria-hidden="true" /></template>
+      <template #leading><icon-lucide-redo-2 aria-hidden="true" /></template>
       {{ ai.restoreTurn }}
     </AppButton>
     <AppButton
@@ -97,7 +97,7 @@ const inlineUsage = computed(() =>
       data-test-id="chat-revert-turn"
       @click="emit('revert')"
     >
-      <template #leading><icon-tabler-arrow-back-up aria-hidden="true" /></template>
+      <template #leading><icon-lucide-undo-2 aria-hidden="true" /></template>
       {{ ai.revertTurn }}
     </AppButton>
     <AppButton
@@ -107,7 +107,7 @@ const inlineUsage = computed(() =>
       data-test-id="chat-regenerate"
       @click="emit('regenerate')"
     >
-      <template #leading><icon-tabler-refresh aria-hidden="true" /></template>
+      <template #leading><icon-lucide-refresh-cw aria-hidden="true" /></template>
       {{ empty ? ai.retryRequest : revertable ? ai.revertAndRegenerate : ai.regenerate }}
     </AppButton>
     <span v-if="inlineUsage" :class="ui.usage()" data-slot="chat-turn-usage">

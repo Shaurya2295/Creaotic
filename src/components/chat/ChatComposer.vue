@@ -118,7 +118,7 @@ defineExpose({
               class="border border-border"
               @click="emit('stop')"
             >
-              <icon-tabler-square class="size-3" />
+              <icon-lucide-square class="size-3" />
             </IconButton>
             <IconButton
               v-else
@@ -129,7 +129,7 @@ defineExpose({
               class="bg-accent text-on-accent hover:bg-accent/90 hover:text-on-accent"
               :disabled="!text.trim()"
             >
-              <icon-tabler-send class="size-3.5" />
+              <icon-lucide-send class="size-3.5" />
             </IconButton>
           </template>
         </InputGroup>

@@ -15,7 +15,7 @@ const styles = menuCheckItem()
     @update:model-value="checked = $event === true"
   >
     <DropdownMenuItemIndicator :class="styles.indicator">
-      <icon-tabler-check class="size-3.5" />
+      <icon-lucide-check class="size-3.5" />
     </DropdownMenuItemIndicator>
     <slot />
   </DropdownMenuCheckboxItem>

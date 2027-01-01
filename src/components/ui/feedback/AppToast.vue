@@ -58,7 +58,7 @@ const styles = computed(() => {
     "
   >
     <!-- A plain notice needs no icon; work in progress and problems do. -->
-    <icon-tabler-loader-2 v-if="state !== 'none'" :class="styles.icon" aria-hidden="true" />
+    <icon-lucide-loader-2 v-if="state !== 'none'" :class="styles.icon" aria-hidden="true" />
     <SeverityIcon v-else-if="variant !== 'default'" :severity="variant" :class="styles.icon" />
     <div :class="styles.content" data-slot="toast-content">
       <ToastDescription :class="styles.message">
@@ -84,12 +84,12 @@ const styles = computed(() => {
     </AppButton>
     <div v-if="copyable" :class="styles.controls">
       <IconButton size="sm" :label="copied ? copiedLabel : copyLabel" @click="copy(message)">
-        <icon-tabler-check v-if="copied" class="size-3.5" aria-hidden="true" />
-        <icon-tabler-copy v-else class="size-3.5" aria-hidden="true" />
+        <icon-lucide-check v-if="copied" class="size-3.5" aria-hidden="true" />
+        <icon-lucide-copy v-else class="size-3.5" aria-hidden="true" />
       </IconButton>
       <ToastClose as-child>
         <IconButton size="sm" :label="closeLabel">
-          <icon-tabler-x class="size-3.5" aria-hidden="true" />
+          <icon-lucide-x class="size-3.5" aria-hidden="true" />
         </IconButton>
       </ToastClose>
     </div>

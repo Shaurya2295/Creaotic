@@ -18,7 +18,7 @@ const states = useSceneComputed(() => store.statusWorkflow().states)
   <PanelSection :label="messages.statuses" data-test-id="statuses-section">
     <template #actions>
       <IconButton :label="messages.editStatuses" @click="openStatusesDialog(store)">
-        <icon-tabler-external-link class="size-3.5" />
+        <icon-lucide-square-arrow-out-up-right class="size-3.5" />
       </IconButton>
     </template>
     <ul class="mt-1 flex flex-wrap gap-x-3 gap-y-1 text-2xs text-muted">

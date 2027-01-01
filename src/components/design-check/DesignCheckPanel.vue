@@ -88,9 +88,9 @@ const scopeModel = computed({
       data-test-id="design-check-empty"
     >
       <template #icon>
-        <icon-tabler-circle-check v-if="emptyState.kind === 'clean'" class="size-4 text-success" />
-        <icon-tabler-filter v-else-if="emptyState.kind === 'filtered'" class="size-4" />
-        <icon-tabler-pointer v-else class="size-4" />
+        <icon-lucide-circle-check v-if="emptyState.kind === 'clean'" class="size-4 text-success" />
+        <icon-lucide-list-filter v-else-if="emptyState.kind === 'filtered'" class="size-4" />
+        <icon-lucide-mouse-pointer-2 v-else class="size-4" />
       </template>
       <template v-if="emptyState.kind === 'filtered'" #action>
         <AppButton color="primary" size="xs" @click="clearFilters">

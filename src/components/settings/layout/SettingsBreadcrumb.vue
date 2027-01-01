@@ -25,7 +25,7 @@ const styles = tv(theme)()
       >
         {{ step }}
       </button>
-      <icon-tabler-chevron-right
+      <icon-lucide-chevron-right
         data-direction="reading"
         :class="styles.separator()"
         aria-hidden="true"

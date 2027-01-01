@@ -180,14 +180,14 @@ function effectPreview(effect: Effect): Fill {
         >
           <template #trigger
             ><IconButton :label="panels.effectStyle" data-property="effect-style"
-              ><icon-tabler-layout-grid class="size-3.5" /></IconButton
+              ><icon-lucide-layout-grid class="size-3.5" /></IconButton
           ></template>
         </AppSelect>
         <IconButton
           :label="panels.addEffect"
           @click="actions.add(effectsCtx.createDefaultEffect())"
         >
-          <icon-tabler-plus class="size-3.5" />
+          <icon-lucide-plus class="size-3.5" />
         </IconButton>
       </template>
 
@@ -243,23 +243,23 @@ function effectPreview(effect: Effect): Fill {
                       :fill="effectPreview(effect)"
                       class="size-full border-0"
                     />
-                    <icon-tabler-diamond
+                    <icon-lucide-gem
                       v-else-if="effect.type === 'GLASS'"
                       class="size-3 text-muted"
                     />
-                    <icon-tabler-square-dashed
+                    <icon-lucide-square-dashed
                       v-else-if="effect.type === 'NOISE'"
                       class="size-3 text-muted"
                     />
-                    <icon-tabler-grip-horizontal
+                    <icon-lucide-grip
                       v-else-if="effect.type === 'TEXTURE'"
                       class="size-3 text-muted"
                     />
-                    <icon-tabler-stack-2
+                    <icon-lucide-layers-2
                       v-else-if="effect.type === 'BACKGROUND_BLUR'"
                       class="size-3 text-muted"
                     />
-                    <icon-tabler-droplets v-else class="size-3 text-muted" />
+                    <icon-lucide-droplets v-else class="size-3 text-muted" />
                   </button>
                 </Tip>
 
@@ -350,7 +350,7 @@ function effectPreview(effect: Effect): Fill {
                     @commit="effectsCtx.commitEffect(index, { radius: $event })"
                     @cancel="effectsCtx.cancelEffect"
                   >
-                    <template #icon><icon-tabler-droplet class="size-3" /></template>
+                    <template #icon><icon-lucide-droplet class="size-3" /></template>
                   </VariableNumberField>
                 </PanelFieldGroup>
                 <!-- Disabled where the selection would ignore it, with Figma's reason; a layer
@@ -372,7 +372,7 @@ function effectPreview(effect: Effect): Fill {
                       @commit="effectsCtx.commitEffect(index, { spread: $event })"
                       @cancel="effectsCtx.cancelEffect"
                     >
-                      <template #icon><icon-tabler-arrows-maximize class="size-3" /></template>
+                      <template #icon><icon-lucide-expand class="size-3" /></template>
                     </VariableNumberField>
                   </Tip>
                 </PanelFieldGroup>
@@ -477,7 +477,7 @@ function effectPreview(effect: Effect): Fill {
                     @commit="effectsCtx.commitEffect(index, glassChange('lightAngle', $event))"
                     @cancel="effectsCtx.cancelEffect"
                   >
-                    <template #icon><icon-tabler-rotate-clockwise-2 class="size-3" /></template>
+                    <template #icon><icon-lucide-rotate-cw class="size-3" /></template>
                   </NumberField>
                 </PanelFieldGroup>
                 <PanelFieldGroup :label="panels.glassLightIntensity">
@@ -500,7 +500,7 @@ function effectPreview(effect: Effect): Fill {
                     "
                     @cancel="effectsCtx.cancelEffect"
                   >
-                    <template #icon><icon-tabler-sun class="size-3" /></template>
+                    <template #icon><icon-lucide-sun class="size-3" /></template>
                   </NumberField>
                 </PanelFieldGroup>
               </PanelGrid>
@@ -522,7 +522,7 @@ function effectPreview(effect: Effect): Fill {
                     "
                     @cancel="effectsCtx.cancelEffect"
                   >
-                    <template #icon><icon-tabler-wave-sine class="size-3" /></template>
+                    <template #icon><icon-lucide-waves class="size-3" /></template>
                   </NumberField>
                 </PanelFieldGroup>
                 <PanelFieldGroup :label="panels.glassDepth">
@@ -539,7 +539,7 @@ function effectPreview(effect: Effect): Fill {
                     @commit="effectsCtx.commitEffect(index, glassChange('depth', $event))"
                     @cancel="effectsCtx.cancelEffect"
                   >
-                    <template #icon><icon-tabler-arrow-bar-to-down class="size-3" /></template>
+                    <template #icon><icon-lucide-arrow-down-to-line class="size-3" /></template>
                   </NumberField>
                 </PanelFieldGroup>
               </PanelGrid>
@@ -561,7 +561,7 @@ function effectPreview(effect: Effect): Fill {
                     "
                     @cancel="effectsCtx.cancelEffect"
                   >
-                    <template #icon><icon-tabler-rainbow class="size-3" /></template>
+                    <template #icon><icon-lucide-rainbow class="size-3" /></template>
                   </NumberField>
                 </PanelFieldGroup>
                 <PanelFieldGroup :label="panels.glassFrost">
@@ -577,7 +577,7 @@ function effectPreview(effect: Effect): Fill {
                     @commit="effectsCtx.commitEffect(index, { radius: $event })"
                     @cancel="effectsCtx.cancelEffect"
                   >
-                    <template #icon><icon-tabler-snowflake class="size-3" /></template>
+                    <template #icon><icon-lucide-snowflake class="size-3" /></template>
                   </VariableNumberField>
                 </PanelFieldGroup>
               </PanelGrid>
@@ -625,7 +625,7 @@ function effectPreview(effect: Effect): Fill {
                     @commit="effectsCtx.commitEffect(index, startRadiusChange($event))"
                     @cancel="effectsCtx.cancelEffect"
                   >
-                    <template #icon><icon-tabler-droplet class="size-3" /></template>
+                    <template #icon><icon-lucide-droplet class="size-3" /></template>
                   </NumberField>
                 </PanelFieldGroup>
                 <PanelFieldGroup :label="effect.progressive ? panels.blurEnd : panels.blur">
@@ -640,7 +640,7 @@ function effectPreview(effect: Effect): Fill {
                     @commit="effectsCtx.commitEffect(index, { radius: $event })"
                     @cancel="effectsCtx.cancelEffect"
                   >
-                    <template #icon><icon-tabler-droplet class="size-3" /></template>
+                    <template #icon><icon-lucide-droplet class="size-3" /></template>
                   </VariableNumberField>
                 </PanelFieldGroup>
               </PanelGrid>

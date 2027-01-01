@@ -73,7 +73,7 @@ function radiusChange(radius: number): Partial<Effect> {
       @commit="emit('commit', radiusChange($event))"
       @cancel="emit('cancel')"
     >
-      <template #icon><icon-tabler-sun class="size-3" /></template>
+      <template #icon><icon-lucide-sun class="size-3" /></template>
     </VariableNumberField>
   </PanelFieldGroup>
   <label class="flex cursor-pointer items-center gap-2 text-xs text-surface">

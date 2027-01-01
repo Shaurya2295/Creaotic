@@ -127,7 +127,7 @@ const boundEasing = computed(() => {
     @commit="commitDuration"
     @cancel="live = null"
   >
-    <template #icon><icon-tabler-clock class="size-3.5" /></template>
+    <template #icon><icon-lucide-clock class="size-3.5" /></template>
     <template v-if="bindable" #suffix><VariablePicker v-bind="durationPicker" /></template>
   </NumberField>
   <PaintField v-if="motion.easingVariable" :data-test-id="`${name}-easing`">

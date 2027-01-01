@@ -100,7 +100,7 @@ watch(
       :description="personMessages.personNotFoundDescription"
       :ui="{ root: 'rounded-lg border border-dashed border-border' }"
     >
-      <template #icon><icon-tabler-user-x class="size-5" /></template>
+      <template #icon><icon-lucide-user-x class="size-5" /></template>
       <template #action>
         <AppButton size="sm" variant="outline" @click="emit('back')">
           {{ personMessages.backToPeople }}

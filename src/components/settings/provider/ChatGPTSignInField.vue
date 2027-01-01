@@ -39,7 +39,7 @@ const failure = computed(() => {
     <p class="text-2xs text-muted">{{ ai.aiSetupChatGPTUsage }}</p>
     <div v-if="status === 'waiting'" class="flex flex-wrap items-center gap-2">
       <p role="status" class="flex items-center gap-1.5 text-2xs text-muted">
-        <icon-tabler-loader-2 class="size-3.5 animate-spin" aria-hidden="true" />
+        <icon-lucide-loader-2 class="size-3.5 animate-spin" aria-hidden="true" />
         {{ ai.aiSetupChatGPTWaiting }}
       </p>
       <AppButton class="ms-auto" size="xs" variant="outline" @click="emit('reopen')">
@@ -49,7 +49,7 @@ const failure = computed(() => {
     </div>
     <div v-else-if="signedIn || saved" class="flex flex-wrap items-center gap-2">
       <p role="status" class="flex items-center gap-1.5 text-2xs text-surface">
-        <icon-tabler-circle-check class="size-3.5 text-success" aria-hidden="true" />
+        <icon-lucide-circle-check class="size-3.5 text-success" aria-hidden="true" />
         {{ ai.aiSetupChatGPTSignedInTitle }}
         <span v-if="email" class="text-muted">{{ email }}</span>
       </p>

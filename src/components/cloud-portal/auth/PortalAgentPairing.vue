@@ -40,25 +40,25 @@ const layout = portalPublic()
     :description="appMessages.pairDescription"
   >
     <template #icon>
-      <span :class="layout.tile()" aria-hidden="true"><icon-tabler-plug class="size-6" /></span>
+      <span :class="layout.tile()" aria-hidden="true"><icon-lucide-plug class="size-6" /></span>
     </template>
     <ul class="flex flex-col gap-2 rounded-lg bg-panel-field px-4 py-3 text-sm">
       <li v-if="app.host" class="flex items-start gap-2.5">
-        <icon-tabler-globe class="mt-0.5 size-4 shrink-0 text-muted" aria-hidden="true" />
+        <icon-lucide-globe class="mt-0.5 size-4 shrink-0 text-muted" aria-hidden="true" />
         <span class="min-w-0 break-words">{{
           appMessages.authorizeAddress({ host: app.host })
         }}</span>
       </li>
       <li class="flex items-start gap-2.5">
-        <icon-tabler-pencil class="mt-0.5 size-4 shrink-0 text-muted" aria-hidden="true" />
+        <icon-lucide-pencil class="mt-0.5 size-4 shrink-0 text-muted" aria-hidden="true" />
         <span>{{ appMessages.pairAccess }}</span>
       </li>
       <li class="flex items-start gap-2.5">
-        <icon-tabler-clock class="mt-0.5 size-4 shrink-0 text-muted" aria-hidden="true" />
+        <icon-lucide-clock class="mt-0.5 size-4 shrink-0 text-muted" aria-hidden="true" />
         <span>{{ appMessages.authorizeOffline }}</span>
       </li>
       <li class="flex items-start gap-2.5">
-        <icon-tabler-corner-down-left
+        <icon-lucide-corner-down-left
           class="mt-0.5 size-4 shrink-0 text-muted"
           aria-hidden="true"
         />
